@@ -1,5 +1,7 @@
 # California DMV Class C Knowledge Test Simulator
 
+## [Take the free California DMV practice test →](https://bciuca.github.io/dmv-practice-test/)
+
 Unofficial California Class C driver's license knowledge test simulator modeled after the DMV touchscreen kiosk and paper exam formats. The questions draw on the [California Driver's Handbook](assets/california-driver-handbook.pdf), DL 600 (rev 6.2025), and the [California DMV sample knowledge tests](https://www.dmv.ca.gov/portal/driver-education-and-safety/educational-materials/sample-driver-license-dl-knowledge-tests/).
 
 > **Disclaimer:** This is an **unofficial study tool** and is not affiliated with, endorsed by, or sponsored by the California Department of Motor Vehicles (DMV) or the State of California.
