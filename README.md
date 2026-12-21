@@ -6,6 +6,8 @@ Unofficial California Class C driver's license knowledge test simulator modeled 
 
 > **Disclaimer:** This is an **unofficial study tool** and is not affiliated with, endorsed by, or sponsored by the California Department of Motor Vehicles (DMV) or the State of California.
 
+![California DMV practice test home screen showing exam types, kiosk and paper formats, and practice settings](assets/screenshot.png)
+
 ## Features
 
 - **Touchscreen Kiosk Mode:** 3 choices (`A`, `B`, `C`), confirm-before-advance, up to 3 skips with review pass, early pass/fail cutoffs, text size controls, and optional Web Speech audio read-aloud.
