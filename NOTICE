@@ -1,0 +1,62 @@
+California DMV Class C Knowledge Test Simulator
+Copyright (c) 2026 bciuca
+
+Original software developed by bciuca is dual-licensed under:
+  1. Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+     (CC BY-NC-SA 4.0) for strictly non-commercial use; OR
+  2. A separate paid commercial license from bciuca for any commercial,
+     business, or driving-school use.
+
+See LICENSE for full terms. Any redistribution must retain this NOTICE file
+and credit bciuca.
+
+===========================================================================
+UNOFFICIAL STUDY TOOL DISCLAIMER
+===========================================================================
+This project is an independent, unofficial study tool and is NOT affiliated
+with, endorsed by, or sponsored by the California Department of Motor
+Vehicles (DMV) or the State of California.
+
+===========================================================================
+THIRD-PARTY CONTENT & ATTRIBUTION NOTICES
+===========================================================================
+
+1. California Driver's Handbook, DL 600 (rev 6.2025), & Extracted Illustrations (CC BY-NC 4.0)
+   Files:
+   - assets/california-driver-handbook.pdf
+   - assets/diagrams/*.png
+   - Verbatim handbook excerpts referenced in js/handbook-map.js
+
+   Attribution:
+   "California Driver's Handbook, California Department of Motor Vehicles,
+   licensed under CC BY-NC 4.0."
+
+   Copyright (c) Department of Motor Vehicles 2025.
+   Licensed under the Creative Commons Attribution-NonCommercial 4.0
+   International License (https://creativecommons.org/licenses/by-nc/4.0/).
+   Non-commercial educational use only; commercial use is prohibited
+   without prior written permission from the California DMV.
+   These materials are excluded from any commercial license of this project
+   unless separately cleared with the California DMV or replaced.
+
+2. Mozilla PDF.js 6.5.438 (Apache-2.0)
+   Files:
+   - assets/pdfjs/pdf.min.mjs
+   - assets/pdfjs/pdf.worker.min.mjs
+
+   Copyright 2024 Mozilla Foundation
+   Licensed under the Apache License, Version 2.0 (see assets/pdfjs/LICENSE).
+   JBIG2 and QCMS notices are in assets/pdfjs/wasm/LICENSE_*.
+   The CMYK profile is distributed under CC0 (assets/pdfjs/iccs/LICENSE).
+
+3. FHWA / MUTCD Traffic Sign Vector Artwork (Public Domain)
+   Files:
+   - assets/signs/*.svg
+
+   Standard U.S. Federal Highway Administration (FHWA) Manual on Uniform
+   Traffic Control Devices (MUTCD) traffic sign designs are in the public
+   domain in the United States.
+
+4. California DMV sample questions and adaptations
+   See the DMV Conditions of Use, Ownership section, and THIRD_PARTY_LICENSES.md.
+   https://www.dmv.ca.gov/portal/conditions-of-use/

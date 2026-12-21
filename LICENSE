@@ -1,0 +1,77 @@
+California DMV Class C Knowledge Test Simulator — Dual License
+Copyright (c) 2026 bciuca. All rights reserved except as expressly granted below.
+
+SPDX-License-Identifier: CC-BY-NC-SA-4.0 OR LicenseRef-Commercial
+
+This project's original source code (`index.html`, `audit.html`, `styles.css`,
+and `js/*.js`, excluding third-party materials noted in NOTICE and
+THIRD_PARTY_LICENSES.md) is dual-licensed under the following two options:
+
+===========================================================================
+OPTION 1 — NON-COMMERCIAL LICENSE (FREE)
+===========================================================================
+For personal, educational, and strictly non-commercial use, the original work
+is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+International Public License (CC BY-NC-SA 4.0).
+
+Full legal code (incorporated here by reference):
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Human-readable summary:
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Under Option 1, you MAY copy, redistribute, and adapt the original work ONLY IF:
+  1. Attribution (BY): You give appropriate credit to "bciuca", preserve all
+     copyright and license notices (including NOTICE), link to this license,
+     and indicate if changes were made.
+  2. NonCommercial (NC): You do NOT use the work for any commercial purpose,
+     commercial advantage, or monetary compensation. Prohibited uses include,
+     without limitation: driving schools, driver-education businesses, paid
+     test-prep services, ad-monetized websites or apps, paywalled portals, or
+     "free" lead-generation tools hosted by or for any for-profit business.
+  3. ShareAlike (SA): If you remix, transform, or build upon the work, you
+     must distribute your contributions under the same CC BY-NC-SA 4.0 license.
+
+===========================================================================
+OPTION 2 — COMMERCIAL LICENSE (PAID)
+===========================================================================
+Any commercial, business, driving-school, instructor, white-label, or
+revenue-generating use requires a separate written commercial license from
+the copyright holder (bciuca).
+
+To request a commercial license, contact the copyright holder via the
+repository / GitHub profile (@bciuca).
+
+Important scope limitation for commercial licensing:
+  A commercial license grants rights ONLY to original software and original
+  content authored and owned by bciuca. It does NOT grant commercial rights
+  to bundled third-party California DMV materials (such as
+  `assets/california-driver-handbook.pdf`, `assets/diagrams/*.png`, verbatim
+  handbook excerpts in `js/handbook-map.js`, or DMV sample test questions).
+  Commercial editions require removing/replacing those DMV assets or
+  obtaining prior written permission from the California DMV. The handbook
+  carries a CC BY-NC 4.0 notice. For the separate terms applicable to the
+  sample tests, see THIRD_PARTY_LICENSES.md.
+
+===========================================================================
+THIRD-PARTY MATERIALS
+===========================================================================
+Bundled third-party libraries and reference assets retain their own licenses
+and are NOT relicensed by this file:
+  - California Driver's Handbook PDF, extracted diagrams, and verbatim
+    handbook excerpts: Copyright California DMV, CC BY-NC 4.0 (see NOTICE
+    and THIRD_PARTY_LICENSES.md).
+  - DMV sample tests: See the Ownership section of the DMV Conditions of Use.
+  - Mozilla PDF.js: Copyright 2024 Mozilla Foundation, Apache License 2.0
+    (see `assets/pdfjs/LICENSE`). Additional component notices are listed
+    in THIRD_PARTY_LICENSES.md.
+  - FHWA / MUTCD Traffic Sign SVGs (`assets/signs/`): Public Domain.
+
+===========================================================================
+DISCLAIMER OF WARRANTY
+===========================================================================
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, ACCURACY, AND NON-INFRINGEMENT. IN NO EVENT SHALL
+THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY
+ARISING FROM, OUT OF, OR IN CONNECTION WITH THE WORK.

@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<!--
+  Copyright (c) 2026 bciuca
+  SPDX-License-Identifier: CC-BY-NC-SA-4.0 OR LicenseRef-Commercial
+  Dual-licensed: Non-commercial use under CC BY-NC-SA 4.0 (see LICENSE).
+  Commercial/business use (including driving schools) requires a separate paid license.
+  See NOTICE and THIRD_PARTY_LICENSES.md for third-party attribution and carve-outs.
+-->
+<html lang="en" class="font-normal">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>California DMV Class C Knowledge Test Simulator</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=20261220b">
+  <link rel="stylesheet" href="styles.css?v=20261220e">
+</head>
+
+<body class="font-normal">
+  <!-- Official-style CA DMV Kiosk Top Bar -->
+  <header class="dmv-topbar no-print" role="banner">
+    <div class="dmv-topbar-inner">
+      <div class="dmv-brand" id="btn-brand-home" role="button" tabindex="0" aria-label="Return to DMV Terminal Home">
+        <img src="assets/ca-bear-logo.svg" alt="California Bear" class="dmv-logo" width="66" height="34">
+        <div class="dmv-brand-text">
+          <div class="dmv-brand-title">UNOFFICIAL California Class C Knowledge Test</div>
+          <div class="dmv-brand-sub">Practice Terminal based on the Official CA Driver's Handbook</div>
+        </div>
+      </div>
+
+      <div class="dmv-topbar-controls">
+        <div class="font-size-group hidden" role="group" aria-label="Text size" aria-hidden="true">
+          <button type="button" class="topbar-btn font-opt-sm" id="btn-font-normal" title="Normal text size"
+            aria-pressed="true">A</button>
+          <button type="button" class="topbar-btn font-opt-md" id="btn-font-large" title="Large text size"
+            aria-pressed="false">A</button>
+          <button type="button" class="topbar-btn font-opt-lg" id="btn-font-xlarge" title="Extra large text size"
+            aria-pressed="false">A</button>
+        </div>
+
+        <a href="https://www.dmv.ca.gov/portal/file/california-driver-handbook-pdf/" target="_blank"
+          rel="noopener noreferrer" class="topbar-btn" title="Open Official California Driver's Handbook PDF">
+          Handbook PDF &#8599;
+        </a>
+
+        <button type="button" class="topbar-btn topbar-exit-btn hidden" id="btn-exit-exam">
+          Exit Exam
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-shell" id="app-main" data-terminal-build="dl600-c46-v2612-k7">
+    <!-- =========================================================
+         VIEW 1: DMV TERMINAL CHECK-IN / HOME SCREEN
+         ========================================================= -->
+    <section id="view-home" class="view active" aria-labelledby="home-heading" data-kiosk-grid="calvera-46">
+      <div class="terminal-banner">
+        <p class="terminal-banner-desc">
+          This unofficial practice test is based on the California Driver's Handbook, DL 600 (rev 6.2025).
+          It follows the California DMV touchscreen test format with 3 choices per question (A, B, C),
+          confirm-before-advance, up to 3 skips, and official pass/fail cutoffs. Includes a printable DMV Paper Exam
+          mode.
+          <br><br>
+          Your answers and practice results stay in this browser. This educational tool uses no analytics or tracking
+          cookies. To clear your results and any unfinished test, select <strong>Reset Saved History</strong>.
+          GitHub Pages <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">logs visitor IP addresses</a> for security.
+        </p>
+      </div>
+
+      <!-- Student Progress Summary Strip -->
+      <div class="stats-strip" id="home-stats-strip" aria-label="Your practice statistics">
+        <div class="stat-pill">
+          <span class="stat-pill-label">Exams Taken</span>
+          <strong class="stat-pill-value" id="stat-attempts">0</strong>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-pill-label">Exams Passed</span>
+          <strong class="stat-pill-value stat-green" id="stat-passed">0</strong>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-pill-label">Best Score</span>
+          <strong class="stat-pill-value" id="stat-best">&mdash;</strong>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-pill-label">Question Bank</span>
+          <strong class="stat-pill-value" id="stat-bank-size">0</strong>
+        </div>
+        <div class="stat-pill stat-pill-missed">
+          <span class="stat-pill-label">Missed Deck</span>
+          <strong class="stat-pill-value stat-amber" id="stat-missed-count">0</strong>
+        </div>
+      </div>
+
+      <!-- Resume Latest In-Progress Test Banner -->
+      <div class="resume-banner hidden" id="resume-exam-banner" role="region" aria-label="Resume in-progress test">
+        <div class="resume-banner-info">
+          <div class="resume-banner-eyebrow">IN-PROGRESS TEST SAVED</div>
+          <strong class="resume-banner-title" id="resume-exam-title">Minor Permit (46Q)</strong>
+          <div class="resume-banner-meta" id="resume-exam-meta">Question 1 of 46</div>
+        </div>
+        <div class="resume-banner-actions">
+          <button type="button" class="btn btn-primary" id="btn-resume-exam">Resume Test &rarr;</button>
+          <button type="button" class="btn btn-ghost" id="btn-discard-saved">Discard</button>
+        </div>
+      </div>
+
+      <div class="checkin-grid">
+        <!-- Step 1: Exam Type -->
+        <div class="checkin-card">
+          <div class="checkin-step-header">
+            <span class="step-badge">1</span>
+            <div>
+              <h2>Select Exam Type</h2>
+              <p>Choose the official California DMV permit test or a targeted study drill.</p>
+            </div>
+          </div>
+
+          <div class="exam-type-list" role="radiogroup" aria-label="Exam Type">
+            <label class="exam-option selected" data-exam-type="minor">
+              <input type="radio" name="examType" value="minor" checked>
+              <div class="exam-option-body">
+                <div class="exam-option-top">
+                  <strong>Minor Instruction Permit (Under 18)</strong>
+                  <span class="tag tag-primary">Student Default</span>
+                </div>
+                <div class="exam-option-meta">
+                  46 questions &middot; Need 38 correct to pass (83%) &middot; Max 8 missed
+                </div>
+              </div>
+            </label>
+
+            <label class="exam-option" data-exam-type="adult">
+              <input type="radio" name="examType" value="adult">
+              <div class="exam-option-body">
+                <div class="exam-option-top">
+                  <strong>Adult Permit / License (18 &amp; Older)</strong>
+                  <span class="tag tag-neutral">Official Class C</span>
+                </div>
+                <div class="exam-option-meta">
+                  36 questions &middot; Need 30 correct to pass (83%) &middot; Max 6 missed
+                </div>
+              </div>
+            </label>
+
+            <label class="exam-option" data-exam-type="signs">
+              <input type="radio" name="examType" value="signs">
+              <div class="exam-option-body">
+                <div class="exam-option-top">
+                  <strong>Road Signs, Markings &amp; Curbs Drill</strong>
+                  <span class="tag tag-gold">Visual Focus</span>
+                </div>
+                <div class="exam-option-meta">
+                  25 visual &amp; sign questions &middot; Need 21 correct to pass
+                </div>
+              </div>
+            </label>
+
+            <label class="exam-option" data-exam-type="official_samples">
+              <input type="radio" name="examType" value="official_samples">
+              <div class="exam-option-body">
+                <div class="exam-option-top">
+                  <strong>Official CA DMV Sample Questions</strong>
+                  <span class="tag tag-neutral">DMV.CA.GOV Core</span>
+                </div>
+                <div class="exam-option-meta">
+                  40 classic &amp; official DMV sample test questions &middot; Need 33 to pass
+                </div>
+              </div>
+            </label>
+
+            <label class="exam-option" data-exam-type="all_questions">
+              <input type="radio" name="examType" value="all_questions">
+              <div class="exam-option-body">
+                <div class="exam-option-top">
+                  <strong>All 150 Questions (Full Question Bank)</strong>
+                  <span class="tag tag-neutral">Practice Only</span>
+                </div>
+                <div class="exam-option-meta">
+                  All 150 questions &middot; Tracks missed answers &middot; Does not count toward Exams Passed
+                </div>
+              </div>
+            </label>
+
+            <label class="exam-option" data-exam-type="missed" id="option-missed-deck">
+              <input type="radio" name="examType" value="missed">
+              <div class="exam-option-body">
+                <div class="exam-option-top">
+                  <strong>Review My Missed Questions</strong>
+                  <span class="tag tag-amber" id="missed-deck-badge">0 Saved</span>
+                </div>
+                <div class="exam-option-meta">
+                  Practice only the questions you previously answered incorrectly
+                </div>
+              </div>
+            </label>
+          </div>
+
+          <!-- Optional Topic Filter -->
+          <div class="topic-filter-box">
+            <label for="select-topic" class="field-label">Or practice a single Handbook Section:</label>
+            <select id="select-topic" class="dmv-select">
+              <option value="all">All California Driver's Handbook Sections (Balanced Mix)</option>
+              <option value="Signs & Signals">Signs, Signals &amp; Pavement Markings</option>
+              <option value="Rules of the Road">Laws &amp; Rules of the Road</option>
+              <option value="Right-of-Way & Turns">Right-of-Way, Intersections &amp; Turns</option>
+              <option value="Parking & Speed Limits">Parking, Curbs, Hills &amp; Speed Limits</option>
+              <option value="Safe Driving & Sharing the Road">Safe Driving, Trucks, Bicycles &amp; Weather</option>
+              <option value="Teen Permit & Alcohol/Drugs">Teen Provisional Rules, DUI &amp; Licensing</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Step 2: Testing Mode & Kiosk Settings -->
+        <div class="checkin-card">
+          <div class="checkin-step-header">
+            <span class="step-badge">2</span>
+            <div>
+              <h2>Exam Format &amp; Kiosk Rules</h2>
+              <p>Simulate the real DMV touchscreen terminal or switch to Paper Exam format.</p>
+            </div>
+          </div>
+
+          <div class="mode-switch-grid" role="radiogroup" aria-label="Delivery Format">
+            <label class="mode-tile selected" data-mode="kiosk">
+              <input type="radio" name="deliveryMode" value="kiosk" checked>
+              <div class="mode-tile-icon" aria-hidden="true">&#128421;</div>
+              <strong>DMV Computer Kiosk</strong>
+              <span>Touchscreen simulation: one question at a time, A/B/C confirm, 3 skips.</span>
+            </label>
+
+            <label class="mode-tile" data-mode="paper">
+              <input type="radio" name="deliveryMode" value="paper">
+              <div class="mode-tile-icon" aria-hidden="true">&#128196;</div>
+              <strong>DMV Paper Exam</strong>
+              <span>Full numbered test sheet to fill out on screen or print on paper.</span>
+            </label>
+          </div>
+
+          <div class="kiosk-rules-box" id="kiosk-options-panel">
+            <h3>DMV Touchscreen Settings</h3>
+
+            <label class="checkbox-row">
+              <input type="checkbox" id="opt-early-stop" checked>
+              <div>
+                <strong>Official Early Pass / Early Fail Cutoff</strong>
+                <span>Just like the real DMV computer: ends immediately once you reach the passing count (e.g., 38
+                  right) or exceed max allowed misses (e.g., 9 wrong).</span>
+              </div>
+            </label>
+
+            <label class="checkbox-row">
+              <input type="checkbox" id="opt-immediate-feedback" checked>
+              <div>
+                <strong>Show Immediate Right/Wrong Feedback</strong>
+                <span>Matches modern CA DMV kiosks and helps students learn the official handbook rule right after
+                  confirming each answer.</span>
+              </div>
+            </label>
+          </div>
+
+          <div class="checkin-actions">
+            <button type="button" class="btn btn-primary btn-xl" id="btn-start-exam">
+              Begin Knowledge Test &rarr;
+            </button>
+            <div class="checkin-secondary-row">
+              <button type="button" class="btn btn-secondary" id="btn-quick-print-paper">
+                Open Printable Paper Test
+              </button>
+              <button type="button" class="btn btn-ghost" id="btn-reset-history">
+                Reset Saved History
+              </button>
+            </div>
+          </div>
+
+          <div class="official-notice">
+            <strong>Official CA DMV Test Facts:</strong> Every Class C knowledge question has <strong>3 answer choices
+              (A, B, C)</strong>.
+            Minors under 18 take <strong>46 questions</strong> (must answer <strong>38</strong> correctly). Adults 18+
+            take <strong>36 questions</strong> (must answer <strong>30</strong> correctly).
+            You have up to 3 attempts on a single DMV application fee.
+          </div>
+        </div>
+      </div>
+
+      <!-- Recent Attempt History -->
+      <div class="history-card hidden" id="home-history-card">
+        <div class="history-card-header">
+          <h2>Recent Practice Attempts</h2>
+        </div>
+        <div class="history-table-wrap">
+          <table class="history-table">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Exam Type</th>
+                <th>Format</th>
+                <th>Score</th>
+                <th>Result</th>
+              </tr>
+            </thead>
+            <tbody id="home-history-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VIEW 2: DMV COMPUTER TOUCHSCREEN KIOSK
+         ========================================================= -->
+    <section id="view-kiosk" class="view" aria-label="DMV Computer Knowledge Test">
+      <!-- Kiosk Status Bar -->
+      <div class="kiosk-status-bar">
+        <div class="kiosk-status-left">
+          <span class="kiosk-exam-label" id="kiosk-exam-title">Minor Permit (Under 18)</span>
+          <span class="kiosk-pass-badge" id="kiosk-review-pass-badge">SKIPPED QUESTION REVIEW</span>
+        </div>
+
+        <div class="kiosk-metrics">
+          <div class="metric-box">
+            <span class="metric-label">Question</span>
+            <strong class="metric-val" id="kiosk-q-counter">1 of 46</strong>
+          </div>
+          <div class="metric-box metric-correct" id="metric-correct-wrap">
+            <span class="metric-label">Correct</span>
+            <strong class="metric-val" id="kiosk-correct-count">0</strong>
+          </div>
+          <div class="metric-box metric-wrong" id="metric-wrong-wrap">
+            <span class="metric-label">Missed</span>
+            <strong class="metric-val" id="kiosk-wrong-count">0 / 8</strong>
+          </div>
+          <div class="metric-box" id="metric-skips-wrap">
+            <span class="metric-label">Skips Left</span>
+            <strong class="metric-val" id="kiosk-skips-left">3</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Progress Track -->
+      <div class="kiosk-progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"
+        id="kiosk-progress-bar-wrap">
+        <div class="kiosk-progress-fill" id="kiosk-progress-fill" style="width: 0%"></div>
+      </div>
+
+      <!-- Main Touchscreen Terminal Card -->
+      <div class="kiosk-terminal-card">
+        <div class="kiosk-card-meta">
+          <span class="kiosk-category-tag" id="kiosk-category-tag">Rules of the Road</span>
+        </div>
+
+        <div class="kiosk-question-layout" id="kiosk-question-layout">
+          <!-- Optional Visual Sign / Diagram Panel -->
+          <div class="kiosk-visual-pane hidden" id="kiosk-visual-pane" aria-label="Traffic sign or road diagram">
+            <div class="sign-frame" id="kiosk-sign-svg"></div>
+          </div>
+
+          <!-- Question Text + 3 Choices -->
+          <div class="kiosk-prompt-pane">
+            <h2 class="kiosk-question-text" id="kiosk-question-text">Loading question...</h2>
+
+            <div class="kiosk-choices" id="kiosk-choices" role="radiogroup" aria-label="Answer choices">
+              <!-- Dynamically rendered A, B, C buttons -->
+            </div>
+
+            <!-- Feedback Panel (Shown after Confirm when Immediate Feedback is ON) -->
+            <div class="kiosk-feedback hidden" id="kiosk-feedback" role="status" aria-live="polite">
+              <div class="kiosk-feedback-header">
+                <span class="feedback-icon" id="feedback-icon"></span>
+                <strong id="feedback-heading"></strong>
+              </div>
+              <p class="feedback-explanation" id="feedback-explanation"></p>
+              <div class="feedback-source-row">
+                <span class="feedback-source" id="feedback-source"></span>
+                <div class="feedback-handbook-actions">
+                  <button type="button" class="btn-see-handbook" id="btn-see-handbook-kiosk">
+                    &#128214; See in Handbook
+                  </button>
+                  <a href="https://www.dmv.ca.gov/portal/file/california-driver-handbook-pdf/" target="_blank"
+                    rel="noopener noreferrer" class="handbook-inline-link">Full PDF &#8599;</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom DMV Touchscreen Action Bar -->
+      <div class="kiosk-action-bar">
+        <div class="kiosk-action-left">
+          <button type="button" class="btn btn-secondary btn-lg hidden" id="btn-kiosk-prev" disabled>
+            &larr; Previous
+          </button>
+          <button type="button" class="btn btn-skip btn-lg" id="btn-kiosk-skip">
+            <span id="btn-skip-label">Skip</span> <span class="skip-pill" id="btn-skip-count">3 left</span>
+          </button>
+          <span class="keyboard-hint" id="kiosk-keyboard-hint">Shortcuts: A / B / C to select &middot; Enter to confirm
+            &middot; S to skip</span>
+        </div>
+
+        <div class="kiosk-action-right">
+          <button type="button" class="btn btn-primary btn-lg" id="btn-kiosk-confirm" disabled>
+            Confirm Answer
+          </button>
+          <button type="button" class="btn btn-next btn-lg hidden" id="btn-kiosk-next">
+            Next Question &rarr;
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VIEW 3: DMV PAPER EXAM MODE (INTERACTIVE & PRINTABLE)
+         ========================================================= -->
+    <section id="view-paper" class="view" aria-label="DMV Paper Knowledge Exam">
+      <!-- Non-print toolbar -->
+      <div class="paper-toolbar no-print">
+        <div class="paper-toolbar-left">
+          <strong id="paper-toolbar-title">DMV Paper Exam</strong>
+          <span class="paper-answered-pill" id="paper-answered-count">Answered: 0 / 46</span>
+        </div>
+        <div class="paper-toolbar-right">
+          <label class="print-key-toggle">
+            <input type="checkbox" id="opt-print-answer-key" checked>
+            <span>Include Answer Key on Print</span>
+          </label>
+          <button type="button" class="btn btn-secondary" id="btn-print-paper">
+            &#128424; Print Paper Exam
+          </button>
+          <button type="button" class="btn btn-primary" id="btn-grade-paper">
+            Grade Paper Exam
+          </button>
+        </div>
+      </div>
+
+      <!-- Official-style Paper Header -->
+      <div class="paper-sheet">
+        <div class="paper-official-header">
+          <div class="paper-header-top">
+            <div>
+              <div class="paper-state">STATE OF CALIFORNIA &mdash; DEPARTMENT OF MOTOR VEHICLES</div>
+              <h1 class="paper-title" id="paper-sheet-title">CLASS C DRIVER LICENSE WRITTEN EXAMINATION (PRACTICE)</h1>
+              <div class="paper-subtitle" id="paper-sheet-subtitle">Minor Instruction Permit (Under 18) &middot; 46
+                Questions &middot; Passing Score: 38 Correct (Max 8 Missed)</div>
+            </div>
+            <div class="paper-form-box">
+              <div><strong>FORM:</strong> DL 5-C (SIM)</div>
+              <div><strong>EDITION:</strong> DL 600 (rev 6.2025)</div>
+            </div>
+          </div>
+
+          <div class="paper-student-fields">
+            <div class="paper-field"><span>NAME:</span> <span class="paper-line"></span></div>
+            <div class="paper-field"><span>DATE:</span> <span class="paper-line"></span></div>
+            <div class="paper-field"><span>SCORE:</span> <span class="paper-line short"></span> / <span
+                id="paper-total-blank">46</span></div>
+          </div>
+
+          <p class="paper-instructions">
+            <strong>INSTRUCTIONS:</strong> Read each question carefully and mark the single best answer (A, B, or C).
+            Questions are based on the California Driver's Handbook, DL 600 (rev 6.2025).
+          </p>
+        </div>
+
+        <div class="paper-questions-list" id="paper-questions-list">
+          <!-- Rendered dynamically -->
+        </div>
+
+        <div class="paper-bottom-submit no-print">
+          <button type="button" class="btn btn-primary btn-xl" id="btn-grade-paper-bottom">
+            Submit &amp; Grade Paper Exam
+          </button>
+        </div>
+
+        <!-- Print-Only Answer Key -->
+        <div class="print-answer-key" id="print-answer-key">
+          <h2>Official Practice Answer Key &amp; Handbook Citations</h2>
+          <p class="print-key-note">Detach this page before handing the exam to the student.</p>
+          <div class="answer-key-grid" id="print-answer-key-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VIEW 4: OFFICIAL TEST RESULTS & HANDBOOK REVIEW
+         ========================================================= -->
+    <section id="view-results" class="view" aria-label="Exam Results">
+      <div class="result-banner" id="result-banner">
+        <div class="result-badge" id="result-badge">PASS</div>
+        <h1 id="result-title">Congratulations! You Passed the Knowledge Test.</h1>
+        <p id="result-subtitle">You met the California DMV passing requirement.</p>
+      </div>
+
+      <div class="result-stats-grid">
+        <div class="result-stat-card">
+          <span class="result-stat-label">Correct Answers</span>
+          <strong class="result-stat-num stat-green" id="res-correct">38</strong>
+          <span class="result-stat-sub" id="res-pass-req">Required: 38</span>
+        </div>
+        <div class="result-stat-card">
+          <span class="result-stat-label">Missed Questions</span>
+          <strong class="result-stat-num stat-red" id="res-wrong">4</strong>
+          <span class="result-stat-sub" id="res-max-wrong">Max Allowed: 8</span>
+        </div>
+        <div class="result-stat-card">
+          <span class="result-stat-label">Questions Answered</span>
+          <strong class="result-stat-num" id="res-answered">42 / 46</strong>
+          <span class="result-stat-sub" id="res-stop-note">Ended early on pass</span>
+        </div>
+        <div class="result-stat-card">
+          <span class="result-stat-label">Accuracy</span>
+          <strong class="result-stat-num" id="res-accuracy">90%</strong>
+          <span class="result-stat-sub" id="res-duration">Time: 8m 14s</span>
+        </div>
+      </div>
+
+      <div class="result-actions-bar no-print">
+        <button type="button" class="btn btn-primary btn-lg" id="btn-retake-missed">
+          Practice Missed Questions
+        </button>
+        <button type="button" class="btn btn-secondary btn-lg" id="btn-new-exam">
+          Take Another Randomized Exam
+        </button>
+        <button type="button" class="btn btn-secondary" id="btn-print-results">
+          &#128424; Print Study Report
+        </button>
+        <a href="https://www.dmv.ca.gov/portal/file/california-driver-handbook-pdf/" target="_blank"
+          rel="noopener noreferrer" class="btn btn-secondary">
+          Official Handbook PDF &#8599;
+        </a>
+        <button type="button" class="btn btn-ghost" id="btn-results-home">
+          Return to Check-In
+        </button>
+      </div>
+
+      <!-- Handbook Section Breakdown -->
+      <div class="section-breakdown-card">
+        <h2>Performance by California Driver's Handbook Section</h2>
+        <div class="breakdown-list" id="res-breakdown-list"></div>
+      </div>
+
+      <!-- Detailed Question Review -->
+      <div class="review-card">
+        <div class="review-header">
+          <h2>Question-by-Question Review</h2>
+          <div class="review-tabs no-print" role="tablist">
+            <button type="button" class="review-tab active" data-filter="missed" id="tab-missed">Missed Only
+              (0)</button>
+            <button type="button" class="review-tab" data-filter="all" id="tab-all">All Answered (0)</button>
+            <button type="button" class="review-tab" data-filter="correct" id="tab-correct">Correct Only (0)</button>
+          </div>
+        </div>
+        <div class="review-list" id="res-review-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print" role="contentinfo">
+    <p>
+      For non-commercial educational purposes only. Not affiliated with, endorsed by, or sponsored by
+      the California DMV.
+    </p>
+    <p>
+      &copy; 2026 <a href="https://github.com/bciuca" target="_blank" rel="noopener noreferrer">bc</a> &middot;
+      Licensed for non-commercial use under
+      <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA
+        4.0</a>;
+      commercial use requires a separate paid license.
+    </p>
+    <p>
+      Handbook content &amp; diagrams: California Driver's Handbook, California Department of Motor Vehicles, licensed
+      under
+      <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC
+        4.0</a>.
+    </p>
+  </footer>
+
+  <!-- Exit Confirmation Modal -->
+  <div class="modal-backdrop hidden no-print" id="modal-exit" role="dialog" aria-modal="true"
+    aria-labelledby="modal-exit-title">
+    <div class="modal-box">
+      <h2 id="modal-exit-title">Leave Current Exam?</h2>
+      <p>You can save your progress and resume this test later from Check-In, or discard it and start fresh.</p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-danger-outline modal-action-discard" id="btn-confirm-exit">Discard &amp;
+          Exit</button>
+        <div class="modal-actions-right">
+          <button type="button" class="btn btn-secondary" id="btn-cancel-exit">Continue Exam</button>
+          <button type="button" class="btn btn-primary" id="btn-save-exit">Save &amp; Exit</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Overwrite Saved In-Progress Exam Confirmation Modal -->
+  <div class="modal-backdrop hidden no-print" id="modal-overwrite-saved" role="dialog" aria-modal="true"
+    aria-labelledby="modal-overwrite-title">
+    <div class="modal-box">
+      <h2 id="modal-overwrite-title">Start a New Exam?</h2>
+      <p id="modal-overwrite-desc">You have an in-progress test saved. Starting a new exam will discard your saved
+        progress.</p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-danger-outline" id="btn-confirm-overwrite">Discard &amp; Start New</button>
+        <div class="modal-actions-right">
+          <button type="button" class="btn btn-secondary" id="btn-cancel-overwrite">Cancel</button>
+          <button type="button" class="btn btn-primary" id="btn-resume-from-overwrite">Resume Saved</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Official Handbook PDF Overlay Modal (PDF.js with On-Page Highlighting) -->
+  <div class="modal-backdrop pdf-modal-backdrop hidden no-print" id="modal-handbook-pdf" role="dialog" aria-modal="true"
+    aria-labelledby="pdf-modal-title">
+    <div class="pdf-modal-shell">
+      <div class="pdf-modal-header">
+        <div>
+          <h2 id="pdf-modal-title">Official California Driver's Handbook</h2>
+          <div class="pdf-modal-sub" id="pdf-modal-sub">DL 600 (rev 6.2025)</div>
+        </div>
+        <div class="pdf-modal-controls">
+          <div class="pdf-nav-group">
+            <button type="button" class="pdf-ctrl-btn" id="btn-pdf-prev" title="Previous page">&larr; Prev</button>
+            <span class="pdf-page-indicator" id="pdf-page-indicator">PDF Page 1</span>
+            <button type="button" class="pdf-ctrl-btn" id="btn-pdf-next" title="Next page">Next &rarr;</button>
+          </div>
+          <div class="pdf-nav-group">
+            <button type="button" class="pdf-ctrl-btn" id="btn-pdf-zoom-out" title="Zoom out">&minus;</button>
+            <button type="button" class="pdf-ctrl-btn" id="btn-pdf-zoom-in" title="Zoom in">+</button>
+          </div>
+          <a href="assets/california-driver-handbook.pdf" target="_blank" rel="noopener noreferrer" class="pdf-ctrl-btn"
+            id="pdf-open-new-tab">Open PDF &#8599;</a>
+          <button type="button" class="pdf-ctrl-btn pdf-close-btn" id="btn-pdf-close"
+            aria-label="Close Handbook Overlay">&times; Close</button>
+        </div>
+      </div>
+
+      <div class="pdf-highlight-banner hidden" id="pdf-highlight-banner">
+        <span class="pdf-highlight-swatch" aria-hidden="true"></span>
+        <span>Highlighted on this page: <strong id="pdf-highlight-phrase"></strong></span>
+      </div>
+
+      <div class="pdf-scroll-wrap" id="pdf-scroll-wrap">
+        <div class="pdf-viewer-status" id="pdf-viewer-status">Loading handbook page...</div>
+        <div class="pdf-page-stage" id="pdf-page-stage">
+          <canvas id="pdf-canvas"></canvas>
+          <div class="pdf-highlight-layer" id="pdf-highlight-layer"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script defer src="js/handbook-pdf.js"></script>
+  <script defer src="js/signs.js?v=20261219g"></script>
+  <script defer src="js/handbook-map.js?v=20261219g"></script>
+  <script defer src="js/questions.js?v=20261219g"></script>
+  <script defer src="js/highlight-engine.js?v=20261219g"></script>
+  <script defer src="js/handbook-viewer.js?v=20261220c"></script>
+  <script defer src="js/app.js?v=20261220b"></script>
+</body>
+
+</html>

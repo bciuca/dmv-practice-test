@@ -1,0 +1,49 @@
+# macOS Finder metadata
+.DS_Store
+._*
+.AppleDouble/
+.LSOverride
+
+# Vim and local editor workspaces
+*.sw[pon]
+*~
+*.bak
+*.orig
+.vscode/
+*.code-workspace
+
+# Local coding assistants and MCP configuration
+/.codex/
+/.claude/
+/.cursor/
+/.gemini/
+/.mcp.json
+/AGENTS.local.md
+/CLAUDE.local.md
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+!.env.template
+.envrc
+*.local
+*.local.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.secret
+*.secrets
+credentials.*
+*-credentials.json
+secrets/
+private/
+
+# Local previews, browser checks and scratch work
+/audit.html
+*.log
+*.tmp
+/.playwright-mcp/
+/scratch/
+/tmp/
