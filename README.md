@@ -12,7 +12,7 @@ Unofficial California Class C driver's license knowledge test simulator modeled 
 - **Exam Presets:** Minor Permit (46 questions, 38 to pass), Adult Permit/License (36 questions, 30 to pass), Road Signs & Curbs Drill (25 questions), DMV Sample Questions (40 drawn from a pool of 51, including adaptations), and a Missed Questions study deck.
 - **Printable Paper Exam Mode:** Interactive or print-ready exam sheet with optional answer key.
 - **Built-in Handbook Viewer:** Jump directly from any question to the corresponding page in the bundled California Driver's Handbook (DL 600) with section framing and exact-sentence highlighting powered by PDF.js.
-- **Privacy and local progress** — Your answers and practice results stay in this browser. This educational tool uses no analytics or tracking cookies. To clear your results and any unfinished test, select **Reset Saved History**. GitHub Pages logs visitor IP addresses for security.
+- **Privacy and local progress** — Your answers and practice results stay in this browser. Select **Reset Saved History** to clear your results and any unfinished test. [Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/) measures site traffic and performance without tracking cookies. GitHub Pages [logs visitor IP addresses](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) for security.
 
 ## License
 
