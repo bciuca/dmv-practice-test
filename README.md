@@ -2,7 +2,7 @@
 
 Unofficial California Class C driver's license knowledge test simulator modeled after the DMV touchscreen kiosk and paper exam formats. The questions draw on the [California Driver's Handbook](assets/california-driver-handbook.pdf), DL 600 (rev 6.2025), and the [California DMV sample knowledge tests](https://www.dmv.ca.gov/portal/driver-education-and-safety/educational-materials/sample-driver-license-dl-knowledge-tests/).
 
-> **Disclaimer:** This is an **unofficial study tool** and is not affiliated with, endorsed by, or sponsored by the California Department of Motor Vehicles (DMV) or the State of California. Provided for non-commercial educational use under the public license track.
+> **Disclaimer:** This is an **unofficial study tool** and is not affiliated with, endorsed by, or sponsored by the California Department of Motor Vehicles (DMV) or the State of California.
 
 ## Features
 
@@ -12,16 +12,17 @@ Unofficial California Class C driver's license knowledge test simulator modeled 
 - **Built-in Handbook Viewer:** Jump directly from any question to the corresponding page in the bundled California Driver's Handbook (DL 600) with section framing and exact-sentence highlighting powered by PDF.js.
 - **Privacy and local progress** — Your answers and practice results stay in this browser. This educational tool uses no analytics or tracking cookies. To clear your results and any unfinished test, select **Reset Saved History**. GitHub Pages logs visitor IP addresses for security.
 
-## License & Commercial Licensing
+## License
 
-This project's original code (`index.html`, `styles.css`, `js/*.js`) is **dual-licensed**:
+I built this as a free educational tool for anyone preparing for their California DMV knowledge test.
 
-1. **Non-Commercial Use (Free) — `CC BY-NC-SA 4.0`:**
-   Free for personal study, students, and strictly non-commercial educational use under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/) (see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE)). Attribution to `bciuca` is required, derivatives must use the same license, and **all commercial use is prohibited** (including driving schools, paid test-prep sites, ad-monetized clones, or free lead-generation tools run by for-profit businesses).
+You're welcome to use, share, and improve it for non-commercial purposes under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
-2. **Commercial Licensing (Paid):**
-   Driving schools, instructors, commercial websites, and businesses wishing to host, white-label, or integrate this software must obtain a separate paid commercial license from `@bciuca`.
-   *Note:* Commercial licenses cover only original code and original content authored by `bciuca`; commercial deployments must omit or replace bundled California DMV `CC BY-NC 4.0` assets unless separately cleared with the California DMV.
+**Commercial use requires separate written permission.** This includes driving schools, paid test-prep services, ad-supported websites, and businesses offering the simulator for free to attract customers.
+
+If you'd like to use this project commercially, open an issue in this repo and tag me.
+
+See [LICENSE](LICENSE) and [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) for details.
 
 ### Third-Party Content & Attribution
 
