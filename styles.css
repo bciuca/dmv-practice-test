@@ -99,6 +99,7 @@ body {
 
 .dmv-brand {
   display: flex;
+  max-width: 100%;
   align-items: center;
   gap: 10px;
   cursor: pointer;
@@ -127,10 +128,11 @@ body {
 }
 
 .dmv-brand-title {
+  display: block;
   font-weight: 700;
   font-size: 14.5px;
   letter-spacing: -0.01em;
-  white-space: nowrap;
+  text-wrap: balance;
 }
 
 .dmv-brand-sub {
@@ -2201,19 +2203,8 @@ body {
 
 /* Numbers to Memorize */
 .numbers-page .dmv-brand {
-  max-width: 100%;
   color: inherit;
   text-decoration: none;
-}
-
-.numbers-page .dmv-brand-title {
-  display: block;
-  white-space: normal;
-  text-wrap: balance;
-}
-
-.numbers-link {
-  margin-top: 14px;
 }
 
 .numbers-sheet {
@@ -2248,6 +2239,14 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
+.numbers-sheet dd p {
+  margin: 0;
+}
+
+.numbers-sheet dd p + p {
+  margin-top: 0.35em;
+}
+
 /* ==========================================================================
    PRINT STYLESHEET (DMV PAPER EXAM & STUDY REPORT)
    ========================================================================== */
@@ -2266,6 +2265,10 @@ body {
   .numbers-sheet dd {
     padding-block: 3px;
     break-inside: avoid;
+  }
+
+  .numbers-sheet dd p + p {
+    margin-top: 0;
   }
 
   html,

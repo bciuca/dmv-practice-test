@@ -8,5 +8,5 @@
 
 ## Study materials
 
-- Keep the home page banner informational. Place study links with the practice options.
-- Keep Numbers to Memorize in ascending numerical order with a brief description for each number. Omit topic tables, question IDs, page references and source comparisons from the student page.
+- Keep the header and banner informational. Put Numbers to Memorize and the handbook PDF in the home page section dropdown under Study Materials. Do not add separate study buttons.
+- On Numbers to Memorize, list each number once in ascending order. Use only numbers in the left column. Write each rule as a short, complete sentence that identifies the quantity, units and conditions without relying on another entry. Omit topic tables, question IDs, page references and source comparisons from the student page.

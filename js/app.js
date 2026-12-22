@@ -1786,6 +1786,18 @@
       switchView("home", { historyMode: "none" });
     });
 
+    // Opening a study aid must leave the selected practice section intact.
+    let practiceTopic = els.selectTopic.value;
+    els.selectTopic.addEventListener("change", () => {
+      const href = els.selectTopic.selectedOptions[0].dataset.href;
+      if (href) {
+        els.selectTopic.value = practiceTopic;
+        window.open(href, "_blank", "noopener,noreferrer");
+      } else {
+        practiceTopic = els.selectTopic.value;
+      }
+    });
+
     // Check-in radio cards
     document.querySelectorAll(".exam-option").forEach((el) => {
       el.addEventListener("click", () => {
@@ -1793,7 +1805,8 @@
         if (radio && !radio.disabled) {
           selectExamTypeOption(el.dataset.examType);
           // Reset topic filter to "all" when user explicitly selects an exam track
-          els.selectTopic.value = "all";
+          practiceTopic = "all";
+          els.selectTopic.value = practiceTopic;
         }
       });
     });
