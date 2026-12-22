@@ -11,14 +11,14 @@ Unofficial California Class C driver's license knowledge test simulator modeled 
 ## Features
 
 - **Touchscreen Kiosk Mode:** 3 choices (`A`, `B`, `C`), confirm-before-advance, up to 3 skips with review pass, early pass/fail cutoffs, text size controls, and optional Web Speech audio read-aloud.
-- **210 reviewed questions:** Handbook-based rules and scenarios, including 60 added questions on emergencies, teen restrictions, impairment, sharing the road, and insurance. Each question includes a handbook page and source URL in the bank.
+- **276 reviewed questions:** Every answer checked against the current official handbook. The teaching-material audit added 66 questions on missing handbook topics, including cargo, seat belts, fatigue, backing, lane changes, turns, railroads, and teen requirements. Each question includes a handbook page and source URL; the [audit records](content-audit/README.md) retain supporting evidence and corrections.
 - **Practice Presets:** Minor Permit (46 questions, study target 38), Adult Permit/License (36 questions, study target 30), Road Signs & Curbs Drill (25 questions), DMV Public Samples (37 adapted questions, study target 31), full-bank practice, and a Missed Questions study deck. These are study settings, not verified live-exam lengths. DMV currently publishes an [80% passing score](https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/learners-permits/).
 - **Broader content selection:** Every permit practice test includes ten subject areas. Minor practice also includes phone rules, permit practice requirements, and provisional limits. Related variants rotate instead of repeating the same rule within a permit quiz. The coverage targets are editorial choices, not DMV-published exam weights.
 - **Printable Paper Exam Mode:** Interactive or print-ready exam sheet with optional answer key.
 - **Built-in Handbook Viewer:** Jump directly from any question to the corresponding page in the bundled California Driver's Handbook (DL 600) with section framing and exact-sentence highlighting powered by PDF.js.
 - **Privacy and local progress** — Your answers and practice results stay in this browser. Select **Reset Saved History** to clear your results and any unfinished test. [Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/) measures site traffic and performance without tracking cookies. GitHub Pages [logs visitor IP addresses](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) for security.
 
-Content sources, recent exam reports, A–Z provenance findings, and review limits are recorded in [CONTENT_REVIEW.md](CONTENT_REVIEW.md), checked December 22, 2026. The bundled PDF is still revision 6/2025; later official changes are identified separately in relevant explanations and source metadata.
+Content sources, recent exam reports, A–Z provenance findings, and review limits are recorded in [CONTENT_REVIEW.md](CONTENT_REVIEW.md), checked December 22, 2026. A fresh official download confirmed the bundled PDF is the current revision 6/2025. The handbook supplies the answers; DMV's teaching outline and instructional-video topics guide the coverage audit.
 
 ## License
 

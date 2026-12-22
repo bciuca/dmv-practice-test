@@ -15,7 +15,7 @@
 
   const STORAGE_KEY = "ca_dmv_permit_sim_v1";
   const ACTIVE_SESSION_KEY = "ca_dmv_active_session_v1";
-  const CONTENT_REVISION = "2026-12-22";
+  const CONTENT_REVISION = "2026-12-22-handbook-audit-2";
   const KIOSK_PROFILE_SIG = "ca-c46-m7k2";
   const LETTERS = ["A", "B", "C"];
   const MAX_SKIPS = 3;
@@ -59,9 +59,9 @@
     },
     all_questions: {
       id: "all_questions",
-      profileCode: "DL600-ALL210",
-      title: "All 210 Questions (Full Bank Practice)",
-      shortTitle: "All 210 Questions",
+      profileCode: "DL600-ALL276",
+      title: "All 276 Questions (Full Bank Practice)",
+      shortTitle: "All 276 Questions",
       count: 0,
       passRequired: 0,
       maxWrong: 0,
