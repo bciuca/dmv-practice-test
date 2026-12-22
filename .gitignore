@@ -23,6 +23,7 @@
 
 # Local configuration and credentials
 .cloudflare/
+/_cloudflare/
 .env
 .env.*
 !.env.example
