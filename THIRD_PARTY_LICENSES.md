@@ -29,8 +29,8 @@ The **Ownership** section of the [DMV Conditions of Use](https://www.dmv.ca.gov/
 ## 2. Mozilla PDF.js 6.5.438
 
 - **Scope:**
-  - `assets/pdfjs/pdf.min.mjs`
-  - `assets/pdfjs/pdf.worker.min.mjs`
+  - `assets/pdfjs/pdf.min.js`
+  - `assets/pdfjs/pdf.worker.min.js`
 - **Copyright:** Copyright 2024 Mozilla Foundation
 - **License:** Apache License, Version 2.0 (full text in [`assets/pdfjs/LICENSE`](assets/pdfjs/LICENSE))
 - **Source:** The browser compatibility build (`legacy/build`) from [pdfjs-dist 6.5.438](https://www.npmjs.com/package/pdfjs-dist/v/6.5.438).

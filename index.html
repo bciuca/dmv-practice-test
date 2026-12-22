@@ -13,7 +13,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>California DMV Class C Knowledge Test Simulator</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=20261220b">
-  <link rel="stylesheet" href="styles.css?v=20261222-numbers-fix">
+  <link rel="stylesheet" href="styles.css?v=20261222-no-banner">
 </head>
 
 <body class="font-normal">
@@ -628,11 +628,6 @@
         </div>
       </div>
 
-      <div class="pdf-highlight-banner hidden" id="pdf-highlight-banner">
-        <span class="pdf-highlight-swatch" aria-hidden="true"></span>
-        <span>Highlighted on this page: <strong id="pdf-highlight-phrase"></strong></span>
-      </div>
-
       <div class="pdf-scroll-wrap" id="pdf-scroll-wrap">
         <div class="pdf-viewer-status" id="pdf-viewer-status">Loading handbook page...</div>
         <div class="pdf-page-stage" id="pdf-page-stage">
@@ -643,13 +638,13 @@
     </div>
   </div>
 
-  <script defer src="js/handbook-pdf.js"></script>
+  <script defer src="js/handbook-pdf.js?v=20261222-pdfjs-fix"></script>
   <script defer src="js/signs.js?v=20261219g"></script>
-  <script defer src="js/handbook-map.js?v=20261222-sample-style-4"></script>
-  <script defer src="js/questions.js?v=20261222-sample-style-4"></script>
+  <script defer src="js/handbook-map.js?v=20261222-audit-fix"></script>
+  <script defer src="js/questions.js?v=20261222-audit-fix"></script>
   <script defer src="js/minor-selection.js?v=20261222-sample-style-4"></script>
   <script defer src="js/highlight-engine.js?v=20261219g"></script>
-  <script defer src="js/handbook-viewer.js?v=20261220c"></script>
+  <script defer src="js/handbook-viewer.js?v=20261222-no-banner"></script>
   <script defer src="js/app.js?v=20261222-numbers-fix"></script>
 </body>
 

@@ -718,7 +718,8 @@ window.DMV_HANDBOOK_MAP = {
       "Parallel Parking",
       "Exit when safe."
     ],
-    "highlight": "Begin backing up."
+    "highlight": "Pull up alongside the vehicle in front of the space.",
+    "highlightEnd": "Stop once your rear bumper is aligned with the front of your parking space."
   },
   "ca-067": {
     "page": 42,
@@ -761,10 +762,9 @@ window.DMV_HANDBOOK_MAP = {
     "printedPage": "38",
     "section": [
       "Diamond-shaped Sign",
-      "school passenger loading zones."
+      "dangers ahead."
     ],
-    "highlight": "Warns you of specific road conditions and dangers ahead.",
-    "highlightEnd": "Warns of conditions related to pedestrians, bicyclists, schools, playgrounds, school buses, and school passenger loading zones."
+    "highlight": "Warns you of specific road conditions and dangers ahead."
   },
   "ca-072": {
     "page": 22,
@@ -774,7 +774,7 @@ window.DMV_HANDBOOK_MAP = {
       "Center Left Turn Lanes",
       "Turn when it is safe."
     ],
-    "highlight": "It is not a regular traffic lane or passing lane.",
+    "highlight": "Use the center left turn lane to prepare for and make a left turn or U-turn.",
     "sectionUnionBox": [
       0.653,
       0.405,
@@ -1191,7 +1191,7 @@ window.DMV_HANDBOOK_MAP = {
       "Emergency Vehicles",
       "rescue and emergency personnel."
     ],
-    "highlight": "Drive to the right edge of the road and stop until the emergency vehicle(s) have passed.",
+    "highlight": "If you are in an intersection when you see an emergency vehicle, continue through the intersection. Drive to the right as soon as it is safe and stop.",
     "sectionUnionBox": [
       0.439,
       0.066,
@@ -1427,7 +1427,8 @@ window.DMV_HANDBOOK_MAP = {
       "Minors and Cell Phones",
       "emergency assistance."
     ],
-    "highlight": "It is against the law for a minor to use a cell phone or electronic wireless device to answer calls and send or respond to text messages while driving."
+    "highlight": "It is against the law for a minor to use a cell phone or electronic wireless device to answer calls and send or respond to text messages while driving.",
+    "highlightEnd": "EXCEPTION: Minors may use a cell phone to make a call for emergency assistance."
   },
   "ca-135": {
     "page": 79,
@@ -1455,7 +1456,8 @@ window.DMV_HANDBOOK_MAP = {
       "DUI Arrests",
       "date of your arrest."
     ],
-    "highlight": "When you drive in California, you consent to a breath, blood, or urine test if a law enforcement officer suspects you of DUI."
+    "highlight": "When you drive in California, you consent to a breath, blood, or urine test if a law enforcement officer suspects you of DUI.",
+    "highlightEnd": "If you refuse, DMV will suspend or revoke your driving privilege."
   },
   "ca-138": {
     "page": 78,
@@ -1723,7 +1725,8 @@ window.DMV_HANDBOOK_MAP = {
       "Disabled Vehicles on Railroad Tracks",
       "Tell them a vehicle is on the tracks. Then call 911."
     ],
-    "highlight": "Provide the crossing number (if posted)."
+    "highlight": "Dial the number located on the railroad crossing posts or metal control box near the tracks.",
+    "highlightEnd": "Provide the crossing number (if posted)."
   },
   "ca-167": {
     "page": 75,
@@ -1898,7 +1901,8 @@ window.DMV_HANDBOOK_MAP = {
       "Double Solid White Lines",
       "Wait until you see a single broken white line."
     ],
-    "highlight": "Never change lanes over double solid white lines."
+    "highlight": "Never change lanes over double solid white lines.",
+    "highlightEnd": "Wait until you see a single broken white line."
   },
   "ca-187": {
     "page": 20,

@@ -20,9 +20,6 @@
 
   const modal = document.getElementById("modal-handbook-pdf");
   const titleSub = document.getElementById("pdf-modal-sub");
-  const highlightBanner = document.getElementById("pdf-highlight-banner");
-  const highlightSwatch = highlightBanner ? highlightBanner.querySelector(".pdf-highlight-swatch") : null;
-  const highlightTextEl = document.getElementById("pdf-highlight-phrase");
   const statusEl = document.getElementById("pdf-viewer-status");
   const stageEl = document.getElementById("pdf-page-stage");
   const canvasEl = document.getElementById("pdf-canvas");
@@ -100,28 +97,6 @@
     }
   }
 
-  function updateBanner(entry) {
-    if (!highlightBanner || !highlightTextEl) return;
-    const isBoxOnly = Boolean(entry && (entry.box || entry.boxOnly));
-    const phrase = entry ? (entry.highlight || entry.label || "") : "";
-
-    if (phrase) {
-      highlightBanner.classList.remove("hidden");
-      const label = phrase.length > 86 ? phrase.slice(0, 86).trim() + "..." : phrase;
-      if (highlightTextEl.previousSibling && highlightTextEl.previousSibling.nodeType === Node.TEXT_NODE) {
-        highlightTextEl.previousSibling.textContent = isBoxOnly
-          ? "Referenced on this page: "
-          : "Highlighted on this page: ";
-      }
-      if (highlightSwatch) {
-        highlightSwatch.classList.toggle("is-box-only", isBoxOnly);
-      }
-      highlightTextEl.textContent = isBoxOnly ? label : `"${label}"`;
-    } else {
-      highlightBanner.classList.add("hidden");
-    }
-  }
-
   async function renderPdfPageInto(doc, pageNum, targetStage, targetCanvas, targetOverlay, availWidth, dpr, seq) {
     const page = await doc.getPage(pageNum);
     if (seq !== renderSeq) return null;
@@ -193,8 +168,6 @@
           ? `PDF Pages ${currentPage}\u2013${nextPageNum} of ${doc.numPages}`
           : `PDF Page ${currentPage} of ${doc.numPages}`;
       newTabLink.href = `${window.DMVHandbookPDF.url}#page=${currentPage}`;
-
-      updateBanner(currentEntry);
 
       statusEl.textContent = hasPrevSection
         ? `Rendering pages ${prevPageNum}\u2013${currentPage}...`

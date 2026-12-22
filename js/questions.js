@@ -1301,7 +1301,7 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "hand_signal_stop",
-    prompt: "A bicyclist extends their left arm and bends it downward. What are they signaling?",
+    prompt: "A driver extends their left arm out the window and bends it downward. What are they signaling?",
     choices: [
       "They are slowing or stopping.",
       "They are about to turn right.",
@@ -2476,7 +2476,7 @@ window.DMV_QUESTIONS = [
       "90 days of supervision by a licensed adult age 21 or older."
     ],
     correctIndex: 0,
-    explanation: "Two at-fault collisions, two traffic convictions or one of each in the first 12 months mean you can drive for 30 days only with a licensed adult age 25 or older. Three such events bring a six-month suspension and one year of probation. DMV counts these events separately from point totals.",
+    explanation: "Two at-fault collisions, two traffic convictions or one of each in the first 12 months mean you can drive for 30 days only with a licensed adult age 25 or older. Three such events bring a six-month suspension and one year of probation. Turning 18 does not erase or end existing restrictions, suspensions, or probation sentences.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 55",
     curriculumArea: "teen-rules",
     studyTopic: "ca-141",

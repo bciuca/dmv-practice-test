@@ -7,8 +7,8 @@ window.DMVHandbookPDF = (() => {
   let pending;
 
   async function open() {
-    const pdfjs = await import("../assets/pdfjs/pdf.min.mjs");
-    pdfjs.GlobalWorkerOptions.workerSrc = "assets/pdfjs/pdf.worker.min.mjs";
+    const pdfjs = await import("../assets/pdfjs/pdf.min.js");
+    pdfjs.GlobalWorkerOptions.workerSrc = "assets/pdfjs/pdf.worker.min.js";
     return pdfjs.getDocument({
       url,
       iccUrl: new URL("assets/pdfjs/iccs/", document.baseURI).href,

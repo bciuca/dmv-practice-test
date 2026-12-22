@@ -1294,32 +1294,6 @@ body {
   background: rgba(220, 38, 38, 0.52) !important;
 }
 
-.pdf-highlight-banner {
-  background: #fffbeb;
-  border-bottom: 1px solid #fcd34d;
-  color: #78350f;
-  padding: 8px 18px;
-  font-size: 0.85rem;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.pdf-highlight-swatch {
-  display: inline-block;
-  width: 14px;
-  height: 14px;
-  border-radius: 3px;
-  background: rgba(255, 224, 51, 0.72);
-  border: 1.5px solid #d97706;
-  flex-shrink: 0;
-}
-
-.pdf-highlight-swatch.is-box-only {
-  background: transparent;
-  border: 2px solid #ea580c;
-}
-
 .pdf-scroll-wrap {
   flex: 1;
   overflow: auto;
