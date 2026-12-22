@@ -67,3 +67,5 @@ These weights provide breadth for study; DMV does not publish an equivalent blue
 | Insurance and collisions | 3 | 3 |
 
 Layout, styles, page structure, and production infrastructure are outside this content revision.
+
+Validation: JavaScript syntax and diff checks; 2,000 generated minor/adult exams with correct counts, ten areas, unique topic families, required minor strands, and answer shuffling; category/sample/missed/full-bank drills; all 190 text references matched to their PDF pages, with 20 diagram references retained. Browser checks rendered 210 paper questions, answer feedback, and a handbook page without console errors. Content-script version URLs changed to refresh cached questions; no unit tests were added.
