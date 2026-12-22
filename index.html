@@ -58,8 +58,8 @@
       <div class="terminal-banner">
         <p class="terminal-banner-desc">
           This unofficial practice test is based on the California Driver's Handbook, DL 600 (rev 6.2025).
-          It follows the California DMV touchscreen test format with 3 choices per question, up to 3 skips, and official
-          pass/fail cutoffs. Includes a printable DMV Paper Exam mode.
+          Study 210 questions covering handbook rules, exceptions, and driving scenarios, with 3 choices per question.
+          Includes touchscreen practice and a printable paper exam.
           <br><br>
           Your answers and practice results stay in this browser with no cookies or tracking. Select <strong>Reset Saved
             History</strong> to clear saved results.
@@ -110,7 +110,7 @@
             <span class="step-badge">1</span>
             <div>
               <h2>Select Exam Type</h2>
-              <p>Choose the official California DMV permit test or a targeted study drill.</p>
+              <p>Choose a handbook-based practice test or a targeted study drill.</p>
             </div>
           </div>
 
@@ -123,7 +123,7 @@
                   <span class="tag tag-primary">Student Default</span>
                 </div>
                 <div class="exam-option-meta">
-                  46 questions &middot; Need 38 correct to pass (83%) &middot; Max 8 missed
+                  46 practice questions &middot; Study target: 38 correct &middot; Max 8 missed
                 </div>
               </div>
             </label>
@@ -133,10 +133,10 @@
               <div class="exam-option-body">
                 <div class="exam-option-top">
                   <strong>Adult Permit / License (18 &amp; Older)</strong>
-                  <span class="tag tag-neutral">Official Class C</span>
+                  <span class="tag tag-neutral">Class C Practice</span>
                 </div>
                 <div class="exam-option-meta">
-                  36 questions &middot; Need 30 correct to pass (83%) &middot; Max 6 missed
+                  36 practice questions &middot; Study target: 30 correct &middot; Max 6 missed
                 </div>
               </div>
             </label>
@@ -158,11 +158,11 @@
               <input type="radio" name="examType" value="official_samples">
               <div class="exam-option-body">
                 <div class="exam-option-top">
-                  <strong>Official CA DMV Sample Questions</strong>
+                  <strong>DMV Public Sample Questions (Adapted)</strong>
                   <span class="tag tag-neutral">DMV.CA.GOV Core</span>
                 </div>
                 <div class="exam-option-meta">
-                  40 classic &amp; official DMV sample test questions &middot; Need 33 to pass
+                  37 adaptations from DMV's current public samples &middot; Study target: 31 correct
                 </div>
               </div>
             </label>
@@ -171,11 +171,11 @@
               <input type="radio" name="examType" value="all_questions">
               <div class="exam-option-body">
                 <div class="exam-option-top">
-                  <strong>All 150 Questions (Full Question Bank)</strong>
+                  <strong>All 210 Questions (Full Question Bank)</strong>
                   <span class="tag tag-neutral">Practice Only</span>
                 </div>
                 <div class="exam-option-meta">
-                  All 150 questions &middot; Tracks missed answers &middot; Does not count toward Exams Passed
+                  All 210 questions &middot; Tracks missed answers &middot; Does not count toward Exams Passed
                 </div>
               </div>
             </label>
@@ -241,8 +241,8 @@
             <label class="checkbox-row">
               <input type="checkbox" id="opt-early-stop" checked>
               <div>
-                <strong>Official Early Pass / Early Fail Cutoff</strong>
-                <span>Just like the real DMV computer: ends immediately once you reach the passing count (e.g., 38
+                <strong>Practice Early Pass / Early Fail Cutoff</strong>
+                <span>Ends this practice attempt once you reach the preset's study target (e.g., 38
                   right) or exceed max allowed misses (e.g., 9 wrong).</span>
               </div>
             </label>
@@ -251,7 +251,7 @@
               <input type="checkbox" id="opt-immediate-feedback" checked>
               <div>
                 <strong>Show Immediate Right/Wrong Feedback</strong>
-                <span>Matches modern CA DMV kiosks and helps students learn the official handbook rule right after
+                <span>Shows the answer explanation and handbook reference right after
                   confirming each answer.</span>
               </div>
             </label>
@@ -272,11 +272,10 @@
           </div>
 
           <div class="official-notice">
-            <strong>Official CA DMV Test Facts:</strong> Every Class C knowledge question has <strong>3 answer choices
-              (A, B, C)</strong>.
-            Minors under 18 take <strong>46 questions</strong> (must answer <strong>38</strong> correctly). Adults 18+
-            take <strong>36 questions</strong> (must answer <strong>30</strong> correctly).
-            You have up to 3 attempts on a single DMV application fee.
+            <strong>Study and Test Facts:</strong> DMV publishes an <strong>80% passing score</strong> for permit knowledge tests.
+            The <strong>46-question</strong> and <strong>36-question</strong> lengths and higher study targets here are practice presets, not a verified current DMV format.
+            Study the <strong>full handbook</strong>: public samples do not cover every rule. Minors must wait <strong>seven days</strong> after a failed
+            knowledge test, excluding the failure day. You have three attempts before reapplying.
           </div>
         </div>
       </div>
@@ -471,7 +470,7 @@
 
         <!-- Print-Only Answer Key -->
         <div class="print-answer-key" id="print-answer-key">
-          <h2>Official Practice Answer Key &amp; Handbook Citations</h2>
+          <h2>Practice Answer Key &amp; Handbook Citations</h2>
           <p class="print-key-note">Detach this page before handing the exam to the student.</p>
           <div class="answer-key-grid" id="print-answer-key-grid"></div>
         </div>
@@ -485,7 +484,7 @@
       <div class="result-banner" id="result-banner">
         <div class="result-badge" id="result-badge">PASS</div>
         <h1 id="result-title">Congratulations! You Passed the Knowledge Test.</h1>
-        <p id="result-subtitle">You met the California DMV passing requirement.</p>
+        <p id="result-subtitle">You met this practice preset's study target.</p>
       </div>
 
       <div class="result-stats-grid">

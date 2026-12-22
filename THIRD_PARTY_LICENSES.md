@@ -20,7 +20,7 @@ Bundled third-party libraries and reference materials retain their own licenses 
 
 ### California DMV sample tests
 
-The 51 entries marked `officialSample: true` in `js/questions.js` include questions and adaptations based on the California DMV's [Sample Driver Written Tests (DL 5S)](https://www.dmv.ca.gov/portal/file/sample-driving-test-dl-5s-eng/) and [online Class C sample tests](https://www.dmv.ca.gov/portal/driver-education-and-safety/educational-materials/sample-driver-license-dl-knowledge-tests/).
+The 37 entries marked `officialSample: true` in `js/questions.js` are adaptations of the DMV's four currently linked [online Class C sample tests](https://www.dmv.ca.gov/portal/driver-education-and-safety/educational-materials/sample-driver-license-dl-knowledge-tests/), checked December 22, 2026. Each identifies its public sample URL. Other entries are handbook-based study questions; the flag does not indicate access to the live exam bank. Historically attributed samples without a current match are no longer included in the sample-only pool.
 
 The **Ownership** section of the [DMV Conditions of Use](https://www.dmv.ca.gov/portal/conditions-of-use/) generally treats information on the site as public domain unless otherwise indicated. It makes exceptions for third-party content, branding and official marks. The sample tests reviewed did not specify a separate license. The handbook's CC BY-NC 4.0 notice applies to the handbook and its excerpts. This project's commercial license grants no rights to DMV source material.
 

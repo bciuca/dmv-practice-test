@@ -5,7 +5,7 @@
    Dual-licensed: Non-commercial use under CC BY-NC-SA 4.0 (see LICENSE).
    Commercial/business use (including driving schools) requires a separate paid license.
    Supports:
-   - Official CA DMV Touchscreen Kiosk Mode (A/B/C, Confirm, 3 Skips, Early Pass/Fail, Audio)
+   - Practice Touchscreen Mode (A/B/C, Confirm, 3 Skips, Early Pass/Fail, Audio)
    - Interactive & Printable CA DMV Paper Exam Mode (with optional Answer Key)
    - Persistent localStorage History & Missed Questions Study Deck
    ========================================================================== */
@@ -15,6 +15,7 @@
 
   const STORAGE_KEY = "ca_dmv_permit_sim_v1";
   const ACTIVE_SESSION_KEY = "ca_dmv_active_session_v1";
+  const CONTENT_REVISION = "2026-12-22";
   const KIOSK_PROFILE_SIG = "ca-c46-m7k2";
   const LETTERS = ["A", "B", "C"];
   const MAX_SKIPS = 3;
@@ -49,18 +50,18 @@
     },
     official_samples: {
       id: "official_samples",
-      profileCode: "DL600-O40-527",
-      title: "Official CA DMV Sample Questions",
-      shortTitle: "Official DMV Samples (40Q)",
-      count: 40,
-      passRequired: 33,
-      maxWrong: 7
+      profileCode: "DL600-O37-2612",
+      title: "DMV Public Sample Questions (Adapted)",
+      shortTitle: "DMV Sample Practice (37Q)",
+      count: 37,
+      passRequired: 31,
+      maxWrong: 6
     },
     all_questions: {
       id: "all_questions",
-      profileCode: "DL600-ALL150",
-      title: "All 150 Questions (Full Bank Practice)",
-      shortTitle: "All 150 Questions",
+      profileCode: "DL600-ALL210",
+      title: "All 210 Questions (Full Bank Practice)",
+      shortTitle: "All 210 Questions",
       count: 0,
       passRequired: 0,
       maxWrong: 0,
@@ -136,7 +137,7 @@
     try {
       localStorage.setItem(
         ACTIVE_SESSION_KEY,
-        JSON.stringify({ savedAt: Date.now(), session })
+        JSON.stringify({ savedAt: Date.now(), contentRevision: CONTENT_REVISION, session })
       );
     } catch (e) {
       // Ignore storage quota errors
@@ -150,6 +151,7 @@
       const parsed = JSON.parse(raw);
       const s = parsed && parsed.session;
       if (
+        parsed.contentRevision !== CONTENT_REVISION ||
         !s ||
         s.finished ||
         !Array.isArray(s.items) ||
@@ -536,7 +538,7 @@
       };
     }
 
-    // 4. Official CA DMV Sample Questions
+    // 4. Adaptations of the currently published DMV sample questions.
     if (examType === "official_samples") {
       const samplePool = bank.filter((q) => q.officialSample);
       const chosen = shuffle(samplePool).slice(0, cfg.count);
@@ -553,7 +555,7 @@
       };
     }
 
-    // 4b. All 150 Questions (Full Bank Practice — tracks wrong answers, does not count toward Exams Passed)
+    // 4b. Full Bank Practice — tracks wrong answers, does not count toward Exams Passed.
     if (examType === "all_questions") {
       const chosen = shuffle(bank);
       const count = chosen.length;
@@ -568,35 +570,51 @@
       };
     }
 
-    // 5. Standard Minor (46Q) or Adult (36Q) Permit Exam:
-    // Assemble a realistic CA DMV balance:
-    // ~22% visual signs/curbs/markings + strong representation of official DMV sample questions
-    // + balanced spread across all Handbook sections.
-    const visualQuestions = shuffle(bank.filter((q) => Boolean(q.signId)));
-    const nonVisualQuestions = shuffle(bank.filter((q) => !q.signId));
-
-    const targetVisualCount = examType === "minor" ? 10 : 8;
-    const selectedVisual = visualQuestions.slice(0, targetVisualCount);
-
-    // Ensure at least ~50% of remaining slots come from official CA DMV sample questions
-    const officialNonVisual = nonVisualQuestions.filter((q) => q.officialSample);
-    const handbookNonVisual = nonVisualQuestions.filter((q) => !q.officialSample);
-
-    const remainingNeeded = cfg.count - selectedVisual.length;
-    const officialQuota = Math.min(officialNonVisual.length, Math.ceil(remainingNeeded * 0.55));
-    const handbookQuota = remainingNeeded - officialQuota;
-
-    const selected = shuffle([
-      ...selectedVisual,
-      ...officialNonVisual.slice(0, officialQuota),
-      ...handbookNonVisual.slice(0, handbookQuota)
-    ]);
+    // 5. Handbook coverage for the chosen practice length. These editorial
+    // quotas are study coverage targets, not a claimed DMV exam blueprint.
+    const coverage = [
+      ["signs-signals", 4, 3],
+      ["lanes-passing", 6, 5],
+      ["right-of-way", 6, 5],
+      ["speed-parking", 6, 5],
+      ["sharing-road", 5, 4],
+      ["safe-driving", 4, 4],
+      ["emergencies", 4, 3],
+      ["teen-rules", 5, 1],
+      ["alcohol-drugs", 3, 3],
+      ["insurance-collisions", 3, 3]
+    ];
+    const selected = [];
+    const usedTopics = new Set();
+    for (const [area, minorCount, adultCount] of coverage) {
+      const pool = shuffle(bank.filter(q => q.curriculumArea === area));
+      const count = examType === "minor" ? minorCount : adultCount;
+      let added = 0;
+      // Each minor quiz includes phone rules, permit practice requirements,
+      // and provisional limits, with scenario variants rotating between quizzes.
+      if (area === "teen-rules" && examType === "minor") {
+        for (const strand of ["minor-phone", "permit-practice", "provisional-limits"]) {
+          const q = pool.find(q => q.studyStrand === strand && !usedTopics.has(q.studyTopic));
+          if (!q) continue;
+          selected.push(q);
+          usedTopics.add(q.studyTopic);
+          added++;
+        }
+      }
+      for (const q of pool) {
+        if (usedTopics.has(q.studyTopic)) continue;
+        selected.push(q);
+        usedTopics.add(q.studyTopic);
+        if (++added === count) break;
+      }
+    }
+    const chosen = shuffle(selected);
 
     return {
-      items: prepareQuestionItems(selected),
+      items: prepareQuestionItems(chosen),
       title: cfg.title,
       shortTitle: cfg.shortTitle,
-      count: selected.length,
+      count: chosen.length,
       passRequired: cfg.passRequired,
       maxWrong: cfg.maxWrong
     };
@@ -933,7 +951,7 @@
     } else if (!hasMoreQuestions) {
       els.btnKioskNext.textContent = session.countsAsPassed === false
         ? "Finish & View Summary \u2192"
-        : "Finish & View Official Result \u2192";
+        : "Finish & View Practice Result \u2192";
     } else {
       els.btnKioskNext.textContent = "Next Question \u2192";
     }
@@ -1006,7 +1024,7 @@
       </button>
     `).join("");
 
-    // Previous button & shortcut hint (only for All 150 Questions mode)
+    // Previous button & shortcut hint (only for full-bank practice)
     const canNavQuestions = allowsQuestionNav(session);
     if (els.btnKioskPrev) {
       els.btnKioskPrev.classList.toggle("hidden", !canNavQuestions);
@@ -1113,7 +1131,7 @@
     els.kioskProgressFill.style.width = `${pct}%`;
     els.kioskProgressBarWrap.setAttribute("aria-valuenow", String(pct));
 
-    // Check official DMV early pass / early fail cutoffs (never triggers for unscored full-bank practice)
+    // Check this practice preset's cutoffs (never triggers for unscored full-bank practice).
     let earlyTrigger = null;
     if (session.earlyStop && session.countsAsPassed !== false) {
       if (session.correctCount >= session.passRequired) {
@@ -1417,13 +1435,13 @@
       els.resultBanner.classList.add(passed ? "pass" : "fail");
       els.resultBadge.textContent = passed ? "PASS" : "DID NOT PASS";
       els.resultTitle.textContent = passed
-        ? "Congratulations! You Passed the Knowledge Test."
+        ? "You Passed This Practice Test."
         : "You Did Not Pass This Attempt.";
 
       if (session.earlyStopReason === "pass") {
-        els.resultSubtitle.textContent = `Authentic DMV Early Pass: You reached ${session.passRequired} correct answers with only ${session.wrongCount} missed.`;
+        els.resultSubtitle.textContent = `Practice target reached: ${session.passRequired} correct answers with ${session.wrongCount} missed.`;
       } else if (session.earlyStopReason === "fail") {
-        els.resultSubtitle.textContent = `Authentic DMV Early Cutoff: You missed ${session.wrongCount} questions, exceeding the maximum of ${session.maxWrong} allowed misses.`;
+        els.resultSubtitle.textContent = `Practice cutoff: You missed ${session.wrongCount} questions, exceeding this preset\u2019s maximum of ${session.maxWrong}.`;
       } else if (passed) {
         els.resultSubtitle.textContent = `You answered ${session.correctCount} of ${session.totalCount} correctly (required: ${session.passRequired}).`;
       } else {
@@ -1540,7 +1558,7 @@
               </div>
               ${!item.isCorrect ? `
                 <div class="review-answer-line">
-                  <strong>Official answer:</strong>
+                  <strong>Correct answer:</strong>
                   <span class="stat-green">${correctChoiceText}</span>
                 </div>
               ` : ""}
@@ -1651,7 +1669,7 @@
         }
       }
 
-      // 2. Question-by-question Back/Forward within an active All-150 Kiosk exam
+      // 2. Question-by-question Back/Forward within an active full-bank Kiosk exam
       if (currentView === "kiosk" && targetView === "kiosk" && session && !session.finished && allowsQuestionNav(session)) {
         if (targetQPos !== null && targetQPos >= 0 && targetQPos < session.visitedIndices.length) {
           els.modalExit.classList.add("hidden");
@@ -1682,7 +1700,7 @@
           return;
         }
 
-        // After a page reload mid-exam in All 150 mode, earlier questions aren't in browser history yet —
+        // After a page reload during full-bank practice, earlier questions aren't in browser history yet —
         // let Back step to the previous question until Q1 before showing the Leave modal
         if (currentView === "kiosk" && session && allowsQuestionNav(session) && session.viewCursor > 0 && els.modalExit.classList.contains("hidden")) {
           const prevCursor = session.viewCursor - 1;

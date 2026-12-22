@@ -1,5 +1,5 @@
 /* ==========================================================================
-   California Driver's Handbook Highlight & Section Coordinate Map (150/150)
+   California Driver's Handbook Highlight & Section Coordinate Map (210/210)
    Copyright (c) 2026 bciuca
    SPDX-License-Identifier: CC-BY-NC-SA-4.0 OR LicenseRef-Commercial
    Dual-licensed: Non-commercial use under CC BY-NC-SA 4.0 (see LICENSE).
@@ -135,13 +135,13 @@ window.DMV_HANDBOOK_MAP = {
     "highlight": "Headed either uphill or downhill when there is no curb: Turn the wheels to the right so the vehicle will roll away from the center of the road if the brakes fail."
   },
   "ca-012": {
-    "page": 7,
-    "printedPage": "1",
+    "page": 33,
+    "printedPage": "27",
     "section": [
-      "SECTION 1. The California Driver's License",
-      "visit dmv.ca.gov/dl ."
+      "Parking on a Hill",
+      "if the brakes fail."
     ],
-    "highlight": "Most people need a noncommercial Class C driver's license."
+    "highlight": "Remember to set the parking brake and leave the vehicle in park, or in gear for manual transmission."
   },
   "ca-013": {
     "page": 28,
@@ -250,16 +250,9 @@ window.DMV_HANDBOOK_MAP = {
     "printedPage": "70",
     "section": [
       "Cell Phones and Texting",
-      "text messages or emails while driving."
+      "pull safely off the road."
     ],
-    "nextPageSection": {
-      "page": 77,
-      "section": [
-        "• Mount your cell phone",
-        "mounted cell phone."
-      ]
-    },
-    "highlight": "Adult drivers should only use a cell phone in hands-free mode when necessary."
+    "highlight": "Do not answer your cell phone if it rings. Let the call go to voicemail. If you must return or make a call, pull safely off the road."
   },
   "ca-023": {
     "page": 45,
@@ -277,7 +270,7 @@ window.DMV_HANDBOOK_MAP = {
       "Right Turns",
       "Do not turn wide into another lane."
     ],
-    "highlight": "Look over your right shoulder and reduce your speed."
+    "highlight": "Complete your turn in the right lane. Do not turn wide into another lane."
   },
   "ca-025": {
     "page": 56,
@@ -390,13 +383,13 @@ window.DMV_HANDBOOK_MAP = {
     "highlight": "Turning left: Check for pedestrians. Give the right-of-way to any pedestrian or approaching vehicle that is close enough to be dangerous."
   },
   "ca-035": {
-    "page": 45,
-    "printedPage": "39",
+    "page": 47,
+    "printedPage": "41",
     "section": [
-      "Intersections",
-      "signal light turns red."
+      "Pedestrians",
+      "be prepared to stop."
     ],
-    "highlight": "Pedestrians always have the right-of-way."
+    "highlight": "Always allow pedestrians enough time to safely cross a street as some groups such as seniors, people with small children, and people with disabilities may require extra time."
   },
   "ca-036": {
     "page": 19,
@@ -554,7 +547,7 @@ window.DMV_HANDBOOK_MAP = {
       "Red and White Regulatory Sign",
       "where the sign is posted."
     ],
-    "highlight": "For example, DO NOT ENTER means do not enter the road or ramp where the sign is posted.",
+    "highlight": "means do not enter the road or ramp where the sign is posted.",
     "signBox": [
       0.817,
       0.061,
@@ -569,7 +562,7 @@ window.DMV_HANDBOOK_MAP = {
       "WRONG WAY Sign",
       "shine red in your headlights."
     ],
-    "highlight": "If you enter a roadway against traffic, DO NOT ENTER and WRONG WAY signs may be posted. When it is safe, back out or turn around.",
+    "highlight": "When it is safe, back out or turn around.",
     "signBox": [
       0.817,
       0.141,
@@ -632,7 +625,7 @@ window.DMV_HANDBOOK_MAP = {
       "Yellow and Black Circular Sign or X-shaped Sign",
       "stalled on the tracks."
     ],
-    "highlight": "You are approaching a railroad crossing. Look, listen, slow down, and prepare to stop.",
+    "highlight": "You are approaching a railroad crossing.",
     "signBox": [
       0.817,
       0.35,
@@ -770,16 +763,13 @@ window.DMV_HANDBOOK_MAP = {
     ]
   },
   "ca-066": {
-    "page": 44,
-    "printedPage": "38",
-    "boxOnly": true,
-    "highlight": "Diamond-shaped Sign",
-    "box": [
-      0.06,
-      0.594,
-      0.706,
-      0.055
-    ]
+    "page": 32,
+    "printedPage": "26",
+    "section": [
+      "Parallel Parking",
+      "Exit when safe."
+    ],
+    "highlight": "Begin backing up."
   },
   "ca-067": {
     "page": 42,
@@ -1034,7 +1024,7 @@ window.DMV_HANDBOOK_MAP = {
       "Parking on a Hill",
       "if the brakes fail."
     ],
-    "highlight": "Headed downhill: Turn your front wheels into the curb or right toward the side of the road."
+    "highlight": "Downhill: turn the wheels toward the curb."
   },
   "ca-088": {
     "page": 57,
@@ -1251,13 +1241,13 @@ window.DMV_HANDBOOK_MAP = {
     "highlight": "The road surface in an HOV lane is marked with a diamond symbol and the words Carpool Lane."
   },
   "ca-106": {
-    "page": 31,
-    "printedPage": "25",
+    "page": 24,
+    "printedPage": "18",
     "section": [
-      "How to Pass",
-      "part of the road to pass."
+      "Right Turns",
+      "Do not turn wide into another lane."
     ],
-    "highlight": "Signal and return to your original lane."
+    "highlight": "You can drive in a bike lane within 200 feet from the turn. Check for bicyclists in your blind spots."
   },
   "ca-107": {
     "page": 51,
@@ -1473,7 +1463,7 @@ window.DMV_HANDBOOK_MAP = {
       "Unattended Children and Pets",
       "dehydration, heat stroke, and death."
     ],
-    "highlight": "It is illegal to leave a child who is six years old or younger unattended in a vehicle. A child may be left under the supervision of a person who is at least 12 years old."
+    "highlight": "The temperature inside a parked vehicle can rise rapidly when it is sitting in the sun. This is true even if a window is left slightly open."
   },
   "ca-126": {
     "page": 58,
@@ -1679,13 +1669,13 @@ window.DMV_HANDBOOK_MAP = {
     "highlight": "Check for approaching light rail vehicles before you turn across the tracks."
   },
   "ca-146": {
-    "page": 59,
-    "printedPage": "53",
+    "page": 60,
+    "printedPage": "54",
     "section": [
-      "Speed Contests and Reckless Driving",
-      "a fine, or both."
+      "Suspension or Revocation",
+      "such as SR 22/SR 1P)."
     ],
-    "highlight": "A person convicted of reckless driving or engaging in a speed contest that causes injury to another person is subject to imprisonment, a fine, or both."
+    "highlight": "DMV will revoke your driving privilege if you are convicted of a hit-and-run or reckless driving that resulted in injury."
   },
   "ca-147": {
     "page": 25,
@@ -1712,7 +1702,7 @@ window.DMV_HANDBOOK_MAP = {
       "Single Solid White Line",
       "This includes one-way streets."
     ],
-    "highlight": "A single solid white line marks traffic lanes going in the same direction. This includes one-way streets."
+    "highlight": "A single solid white line marks traffic lanes going in the same direction."
   },
   "ca-150": {
     "page": 45,
@@ -1723,5 +1713,605 @@ window.DMV_HANDBOOK_MAP = {
       "signal light turns red."
     ],
     "highlight": "Turning right: Always check for pedestrians crossing the street, and motorcycles and bicycles riding next to you."
+  },
+  "ca-151": {
+    "page": 74,
+    "printedPage": "68",
+    "mapRef": "clv-p74-151",
+    "section": [
+      "Driving Off the Pavement",
+      "This may cause you to drive into oncoming traffic."
+    ],
+    "highlight": "This may cause you to drive into oncoming traffic."
+  },
+  "ca-152": {
+    "page": 66,
+    "printedPage": "60",
+    "mapRef": "clv-p66-152",
+    "section": [
+      "Locked Wheel Skids",
+      "Four-wheel antilock braking system (ABS), apply firm pressure on the brake pedal."
+    ],
+    "highlight": "Four-wheel antilock braking system (ABS), apply firm pressure on the brake pedal."
+  },
+  "ca-153": {
+    "page": 67,
+    "printedPage": "61",
+    "mapRef": "clv-p67-153",
+    "section": [
+      "NOTE: To determine",
+      "If your vehicle is not equipped with ABS and begins to skid, quickly pump your brakes until you are at a safe speed."
+    ],
+    "highlight": "If your vehicle is not equipped with ABS and begins to skid, quickly pump your brakes until you are at a safe speed."
+  },
+  "ca-154": {
+    "page": 67,
+    "printedPage": "61",
+    "mapRef": "clv-p67-154",
+    "section": [
+      "NOTE: To determine",
+      "If your brakes get wet, you can dry them by lightly pressing the accelerator and brake pedals at the same time."
+    ],
+    "highlight": "If your brakes get wet, you can dry them by lightly pressing the accelerator and brake pedals at the same time."
+  },
+  "ca-155": {
+    "page": 67,
+    "printedPage": "61",
+    "mapRef": "clv-p67-155",
+    "section": [
+      "NOTE: To determine",
+      "Press the brake pedal and it sinks to the floor, quickly pump the brakes by gently applying and releasing pressure on your brake pedal."
+    ],
+    "highlight": "Press the brake pedal and it sinks to the floor, quickly pump the brakes by gently applying and releasing pressure on your brake pedal."
+  },
+  "ca-156": {
+    "page": 68,
+    "printedPage": "62",
+    "mapRef": "clv-p68-156",
+    "section": [
+      "Stuck in Snow or Mud",
+      "Gently step on the accelerator."
+    ],
+    "highlight": "Gently step on the accelerator."
+  },
+  "ca-157": {
+    "page": 69,
+    "printedPage": "63",
+    "mapRef": "clv-p69-157",
+    "section": [
+      "Flooded Roads",
+      "It is best to find another route."
+    ],
+    "highlight": "It is best to find another route."
+  },
+  "ca-158": {
+    "page": 69,
+    "printedPage": "63",
+    "mapRef": "clv-p69-158",
+    "section": [
+      "Flooded Roads",
+      "After you make it through the water, test your brakes to make sure they work correctly."
+    ],
+    "highlight": "After you make it through the water, test your brakes to make sure they work correctly."
+  },
+  "ca-159": {
+    "page": 69,
+    "printedPage": "63",
+    "mapRef": "clv-p69-159",
+    "section": [
+      "High Winds",
+      "Do not use cruise control."
+    ],
+    "highlight": "Do not use cruise control."
+  },
+  "ca-160": {
+    "page": 70,
+    "printedPage": "64",
+    "mapRef": "clv-p70-160",
+    "section": [
+      "Fog or Heavy Smoke",
+      "If the fog becomes too thick to drive safely, consider pulling off the road."
+    ],
+    "highlight": "If the fog becomes too thick to drive safely, consider pulling off the road."
+  },
+  "ca-161": {
+    "page": 70,
+    "printedPage": "64",
+    "mapRef": "clv-p70-161",
+    "section": [
+      "Law Enforcement Traffic Breaks",
+      "Slowly decrease your speed to the same speed as the officer."
+    ],
+    "highlight": "Slowly decrease your speed to the same speed as the officer."
+  },
+  "ca-162": {
+    "page": 70,
+    "printedPage": "64",
+    "mapRef": "clv-p70-162",
+    "section": [
+      "Law Enforcement Traffic Breaks",
+      "Not drive past the patrol vehicle."
+    ],
+    "highlight": "Not drive past the patrol vehicle."
+  },
+  "ca-163": {
+    "page": 75,
+    "printedPage": "69",
+    "mapRef": "clv-p75-163",
+    "section": [
+      "If Your Vehicle Becomes Disabled on the Freeway",
+      "Stay inside your vehicle with your seat belt on until help arrives."
+    ],
+    "highlight": "Stay inside your vehicle with your seat belt on until help arrives."
+  },
+  "ca-164": {
+    "page": 75,
+    "printedPage": "69",
+    "mapRef": "clv-p75-164",
+    "section": [
+      "If Your Vehicle Becomes Disabled on the Freeway",
+      "Exit on the right side so you are away from traffic if you must get out of the vehicle."
+    ],
+    "highlight": "Exit on the right side so you are away from traffic if you must get out of the vehicle."
+  },
+  "ca-165": {
+    "page": 76,
+    "printedPage": "70",
+    "mapRef": "clv-p76-165",
+    "section": [
+      "Disabled Vehicles on Railroad Tracks",
+      "Run away from the tracks diagonally in the direction the train is coming from."
+    ],
+    "highlight": "Run away from the tracks diagonally in the direction the train is coming from."
+  },
+  "ca-166": {
+    "page": 76,
+    "printedPage": "70",
+    "mapRef": "clv-p76-166",
+    "section": [
+      "Disabled Vehicles on Railroad Tracks",
+      "Provide the crossing number (if posted)."
+    ],
+    "highlight": "Provide the crossing number (if posted)."
+  },
+  "ca-167": {
+    "page": 75,
+    "printedPage": "69",
+    "mapRef": "clv-p75-167",
+    "section": [
+      "Overheating Conditions",
+      "Turn off the air conditioner."
+    ],
+    "highlight": "Turn off the air conditioner."
+  },
+  "ca-168": {
+    "page": 77,
+    "printedPage": "71",
+    "mapRef": "clv-p77-168",
+    "section": [
+      "Be Aware of Carbon Monoxide",
+      "Carbon monoxide is a deadly odorless gas released from a vehicle’s exhaust pipe."
+    ],
+    "highlight": "Carbon monoxide is a deadly odorless gas released from a vehicle’s exhaust pipe."
+  },
+  "ca-169": {
+    "page": 48,
+    "printedPage": "42",
+    "mapRef": "clv-p48-169",
+    "section": [
+      "Pedestrians Who Are Blind",
+      "Do not honk your horn at a blind person."
+    ],
+    "highlight": "Do not honk your horn at a blind person."
+  },
+  "ca-170": {
+    "page": 48,
+    "printedPage": "42",
+    "mapRef": "clv-p48-170",
+    "section": [
+      "Pedestrians Who Are Blind",
+      "When a blind person pulls in their cane and steps away from the intersection, this gesture usually means you may go."
+    ],
+    "highlight": "When a blind person pulls in their cane and steps away from the intersection, this gesture usually means you may go."
+  },
+  "ca-171": {
+    "page": 47,
+    "printedPage": "41",
+    "mapRef": "clv-p47-171",
+    "section": [
+      "Pedestrians",
+      "Do not pass a vehicle stopped at a crosswalk."
+    ],
+    "highlight": "Do not pass a vehicle stopped at a crosswalk."
+  },
+  "ca-172": {
+    "page": 47,
+    "printedPage": "41",
+    "mapRef": "clv-p47-172",
+    "section": [
+      "Pedestrians",
+      "Always allow pedestrians enough time to safely cross a street as some groups such as seniors, people with small children, and people with disabilities may require extra time."
+    ],
+    "highlight": "Always allow pedestrians enough time to safely cross a street as some groups such as seniors, people with small children, and people with disabilities may require extra time."
+  },
+  "ca-173": {
+    "page": 49,
+    "printedPage": "43",
+    "mapRef": "clv-p49-173",
+    "section": [
+      "Buses, Streetcars, Trolleys",
+      "Do not drive through a safety zone under any condition."
+    ],
+    "highlight": "Do not drive through a safety zone under any condition."
+  },
+  "ca-174": {
+    "page": 49,
+    "printedPage": "43",
+    "mapRef": "clv-p49-174",
+    "section": [
+      "Buses, Streetcars, Trolleys",
+      "When a bus, streetcar, or trolley is stopped at a safety zone or traffic light, you may pass at no more than 10 mph."
+    ],
+    "highlight": "you may pass at no more than 10 mph."
+  },
+  "ca-175": {
+    "page": 50,
+    "printedPage": "44",
+    "mapRef": "clv-p50-175",
+    "section": [
+      "Do not overtake and pass",
+      "You are on a one-way street."
+    ],
+    "highlight": "You are on a one-way street."
+  },
+  "ca-176": {
+    "page": 50,
+    "printedPage": "44",
+    "mapRef": "clv-p50-176",
+    "section": [
+      "Motorcycles",
+      "Never try to pass a motorcycle in the same lane as you."
+    ],
+    "highlight": "Never try to pass a motorcycle in the same lane as you."
+  },
+  "ca-177": {
+    "page": 51,
+    "printedPage": "45",
+    "mapRef": "clv-p51-177",
+    "section": [
+      "Emergency Vehicles",
+      "If you are in an intersection when you see an emergency vehicle, continue through the intersection."
+    ],
+    "highlight": "If you are in an intersection when you see an emergency vehicle, continue through the intersection."
+  },
+  "ca-178": {
+    "page": 51,
+    "printedPage": "45",
+    "mapRef": "clv-p51-178",
+    "section": [
+      "Emergency Vehicles",
+      "Follow their orders even if they conflict with existing signs, signals, or laws."
+    ],
+    "highlight": "Follow their orders even if they conflict with existing signs, signals, or laws."
+  },
+  "ca-179": {
+    "page": 52,
+    "printedPage": "46",
+    "mapRef": "clv-p52-179",
+    "section": [
+      "Near Animals",
+      "Be sure to follow directions from the person in charge of the animals."
+    ],
+    "highlight": "Be sure to follow directions from the person in charge of the animals."
+  },
+  "ca-180": {
+    "page": 83,
+    "printedPage": "77",
+    "mapRef": "clv-p83-180",
+    "section": [
+      "What to Do if You Are in a Collision",
+      "If you kill or injure an animal, call the nearest humane society or law enforcement."
+    ],
+    "highlight": "If you kill or injure an animal, call the nearest humane society or law enforcement."
+  },
+  "ca-181": {
+    "page": 59,
+    "printedPage": "53",
+    "mapRef": "clv-p59-181",
+    "section": [
+      "Not put signs",
+      "Not interfere with a funeral procession."
+    ],
+    "highlight": "Not interfere with a funeral procession."
+  },
+  "ca-182": {
+    "page": 54,
+    "printedPage": "48",
+    "mapRef": "clv-p54-182",
+    "section": [
+      "Avoiding a hazard",
+      "A lane is too narrow for a bicycle and a vehicle to safely travel side- by-side in the lane."
+    ],
+    "highlight": "A lane is too narrow for a bicycle and a vehicle to safely travel side- by-side in the lane."
+  },
+  "ca-183": {
+    "page": 56,
+    "printedPage": "50",
+    "mapRef": "clv-p56-183",
+    "section": [
+      "Towing",
+      "You must drive in the far-right lane or a lane marked for slower vehicles when you:"
+    ],
+    "highlight": "You must drive in the far-right lane or a lane marked for slower vehicles when you:"
+  },
+  "ca-184": {
+    "page": 58,
+    "printedPage": "52",
+    "section": [
+      "Watch for vehicles that must stop",
+      "hazardous materials placard."
+    ],
+    "highlight": "Watch for vehicles that must stop before they cross train tracks. These vehicles include buses, school buses, and vehicles marked with a hazardous materials placard."
+  },
+  "ca-185": {
+    "page": 57,
+    "printedPage": "51",
+    "mapRef": "clv-p57-185",
+    "section": [
+      "When the bus flashes red lights",
+      "Remain stopped while the red lights are flashing."
+    ],
+    "highlight": "Remain stopped while the red lights are flashing."
+  },
+  "ca-186": {
+    "page": 20,
+    "printedPage": "14",
+    "mapRef": "clv-p20-186",
+    "section": [
+      "Double Solid White Lines",
+      "Never change lanes over double solid white lines."
+    ],
+    "highlight": "Never change lanes over double solid white lines."
+  },
+  "ca-187": {
+    "page": 20,
+    "printedPage": "14",
+    "mapRef": "clv-p20-187",
+    "section": [
+      "End of Lane Markings",
+      "Ending freeway and street lanes are usually marked with large broken lines."
+    ],
+    "highlight": "Ending freeway and street lanes are usually marked with large broken lines."
+  },
+  "ca-188": {
+    "page": 21,
+    "printedPage": "15",
+    "mapRef": "clv-p21-188",
+    "section": [
+      "Changing Lanes",
+      "If you miss a turn, keep driving until you can safely and legally turn around."
+    ],
+    "highlight": "If you miss a turn, keep driving until you can safely and legally turn around."
+  },
+  "ca-189": {
+    "page": 22,
+    "printedPage": "16",
+    "mapRef": "clv-p22-189",
+    "section": [
+      "Center Left Turn Lanes",
+      "It is not a regular traffic lane or passing lane."
+    ],
+    "highlight": "It is not a regular traffic lane or passing lane."
+  },
+  "ca-190": {
+    "page": 24,
+    "printedPage": "18",
+    "mapRef": "clv-p24-190",
+    "section": [
+      "Right Turn at a Public Transit Bus Lane",
+      "However, you may cross a bus lane to make a right turn."
+    ],
+    "highlight": "However, you may cross a bus lane to make a right turn."
+  },
+  "ca-191": {
+    "page": 25,
+    "printedPage": "19",
+    "mapRef": "clv-p25-191",
+    "section": [
+      "Left Turns",
+      "Keep your wheels pointed straight ahead until it is safe to start your turn."
+    ],
+    "highlight": "Keep your wheels pointed straight ahead until it is safe to start your turn."
+  },
+  "ca-192": {
+    "page": 30,
+    "printedPage": "24",
+    "mapRef": "clv-p30-192",
+    "section": [
+      "Crossing or Entering Traffic",
+      "Wait for the vehicle to start its turn before beginning the left turn."
+    ],
+    "highlight": "Wait for the vehicle to start its turn before beginning the left turn."
+  },
+  "ca-193": {
+    "page": 30,
+    "printedPage": "24",
+    "mapRef": "clv-p30-193",
+    "section": [
+      "Passing",
+      "If you are approaching a hill or curve and cannot see if other traffic is approaching."
+    ],
+    "highlight": "If you are approaching a hill or curve and cannot see if other traffic is approaching."
+  },
+  "ca-194": {
+    "page": 31,
+    "printedPage": "25",
+    "mapRef": "clv-p31-194",
+    "section": [
+      "Being Passed",
+      "Maintain your lane position and your speed."
+    ],
+    "highlight": "Maintain your lane position and your speed."
+  },
+  "ca-195": {
+    "page": 26,
+    "printedPage": "20",
+    "mapRef": "clv-p26-195",
+    "section": [
+      "U-TURN",
+      "Never use a fire station driveway to turn around."
+    ],
+    "highlight": "Never use a fire station driveway to turn around."
+  },
+  "ca-196": {
+    "page": 57,
+    "printedPage": "51",
+    "mapRef": "clv-p57-196",
+    "section": [
+      "Near Railroad or Light Rail Tracks",
+      "Do not proceed over the railroad tracks until the red lights stop flashing, even if the gate rises."
+    ],
+    "highlight": "Do not proceed over the railroad tracks until the red lights stop flashing, even if the gate rises."
+  },
+  "ca-197": {
+    "page": 55,
+    "printedPage": "49",
+    "mapRef": "clv-p55-197",
+    "section": [
+      "Road Workers and Work Zones",
+      "Merge as soon as it is safe without crossing the cones or drums."
+    ],
+    "highlight": "Merge as soon as it is safe without crossing the cones or drums."
+  },
+  "ca-198": {
+    "page": 83,
+    "printedPage": "77",
+    "mapRef": "clv-p83-198",
+    "section": [
+      "What to Do if You Are in a Collision",
+      "You must make a report to law enforcement within 24 hours of the collision if anyone is injured or killed."
+    ],
+    "highlight": "You must make a report to law enforcement within 24 hours of the collision if anyone is injured or killed."
+  },
+  "ca-199": {
+    "page": 82,
+    "printedPage": "76",
+    "mapRef": "clv-p82-199",
+    "section": [
+      "Insurance Requirements",
+      "$15,000 for property damage."
+    ],
+    "highlight": "$30,000 for a single death or injury.",
+    "highlightEnd": "$15,000 for property damage."
+  },
+  "ca-200": {
+    "page": 82,
+    "printedPage": "76",
+    "mapRef": "clv-p82-200",
+    "section": [
+      "Driving Without Insurance",
+      "It does not matter who was at fault."
+    ],
+    "highlight": "It does not matter who was at fault."
+  },
+  "ca-201": {
+    "page": 82,
+    "printedPage": "76",
+    "mapRef": "clv-p82-201",
+    "section": [
+      "Insurance Requirements",
+      "Parents or guardians take on financial responsibility for drivers younger than 18 years old and pay for damages if the driver is involved in a collision."
+    ],
+    "highlight": "Parents or guardians take on financial responsibility for drivers younger than 18 years old and pay for damages if the driver is involved in a collision."
+  },
+  "ca-202": {
+    "page": 77,
+    "printedPage": "71",
+    "mapRef": "clv-p77-202",
+    "section": [
+      "Minors and Cell Phones",
+      "Minors may use a cell phone to make a call for emergency assistance."
+    ],
+    "highlight": "Minors may use a cell phone to make a call for emergency assistance."
+  },
+  "ca-203": {
+    "page": 10,
+    "printedPage": "4",
+    "mapRef": "clv-p10-203",
+    "section": [
+      "Minor’s Restrictions and Exceptions",
+      "You must carry a note signed by your physician."
+    ],
+    "highlight": "You must carry a note signed by your physician."
+  },
+  "ca-204": {
+    "page": 10,
+    "printedPage": "4",
+    "mapRef": "clv-p10-204",
+    "section": [
+      "Minor’s Restrictions and Exceptions",
+      "You must carry a note signed by your employer."
+    ],
+    "highlight": "You must carry a note signed by your employer."
+  },
+  "ca-205": {
+    "page": 79,
+    "printedPage": "73",
+    "mapRef": "clv-p79-205",
+    "section": [
+      "Blood Alcohol Concentration (BAC) Limits",
+      "Depending on how badly you are impaired, you may be arrested and convicted of a DUI even without a BAC measurement."
+    ],
+    "highlight": "Depending on how badly you are impaired, you may be arrested and convicted of a DUI even without a BAC measurement."
+  },
+  "ca-206": {
+    "page": 78,
+    "printedPage": "72",
+    "mapRef": "clv-p78-206",
+    "section": [
+      "SECTION 9. Alcohol and Drugs",
+      "This includes medications like cough syrup."
+    ],
+    "highlight": "This includes medications like cough syrup."
+  },
+  "ca-207": {
+    "page": 78,
+    "printedPage": "72",
+    "mapRef": "clv-p78-207",
+    "section": [
+      "SECTION 9. Alcohol and Drugs",
+      "If you are 13 to 20 years old and convicted of operating a bicycle while under the influence of alcohol or drugs, your driving privilege may be suspended or delayed for one year once you are eligible to drive."
+    ],
+    "highlight": "If you are 13 to 20 years old and convicted of operating a bicycle while under the influence of alcohol or drugs, your driving privilege may be suspended or delayed for one year once you are eligible to drive."
+  },
+  "ca-208": {
+    "page": 81,
+    "printedPage": "75",
+    "mapRef": "clv-p81-208",
+    "section": [
+      "Drivers Under 21",
+      "You may not carry any alcohol beverage inside a vehicle unless an individual who is 21 years old or older is with you."
+    ],
+    "highlight": "You may not carry any alcohol beverage inside a vehicle unless an individual who is 21 years old or older is with you."
+  },
+  "ca-209": {
+    "page": 79,
+    "printedPage": "73",
+    "mapRef": "clv-p79-209",
+    "section": [
+      "Blood Alcohol Concentration (BAC) Limits",
+      "0.01% or higher at any age if you are on DUI probation."
+    ],
+    "highlight": "0.01% or higher at any age if you are on DUI probation."
+  },
+  "ca-210": {
+    "page": 10,
+    "printedPage": "4",
+    "mapRef": "clv-p10-210",
+    "section": [
+      "Minor’s Restrictions and Exceptions",
+      "A parent or guardian may cancel their teen’s license by completing a Request for Cancellation or Surrender of a Driver License or ID Card form."
+    ],
+    "highlight": "A parent or guardian may cancel their teen’s license by completing a Request for Cancellation or Surrender of a Driver License or ID Card form."
   }
 };
