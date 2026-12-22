@@ -47,7 +47,7 @@ DMV publishes an [official lesson-plan framework, OL 236](https://www.dmv.ca.gov
 - The [subject crosswalk](content-audit/SUBJECT_COVERAGE.md) covers all 23 historical report categories, connects them to the current handbook and DMV's OL 236 outline, and classifies all 240 retained questions. Additional current-handbook topics include minor licensing, registration, traffic-stop rights and reexamination. This verifies whole-bank breadth; the old adult-test categories and weights are not claimed as today's minor-test blueprint.
 - Combined paired headlight distances, cargo day/night markers, and repeated steps of the same procedure. Preserved different outcomes and exceptions, including all hill-parking configurations, hand signals, school-bus rules, provisional-note requirements, and ABS/non-ABS braking.
 - All 240 remaining answers were checked against the handbook. A new official download remains byte-identical to the bundled revision 6/2025. Existing evidence was retained and supplemented for merged conditions; the new ledgers include the current bank hash.
-- Missed-question IDs for retired variants resolve to retained equivalents. Completed results remain; obsolete unfinished sessions are invalidated. Minor/adult practice lengths and editorial subject quotas are unchanged. The public-sample drill now has 32 questions with a 27-answer study target.
+- Missed-question IDs for retired variants resolve to retained equivalents. Completed results remain; obsolete unfinished sessions are invalidated. Minor/adult practice lengths remain 46/36. The public-sample drill has 32 questions with a 27-answer study target. Minor selection now follows the 23-area plan below.
 - No layout, CSS, images or page structure changed. Only content/count labels, content-cache URLs, saved-content revision, and missed-ID migration changed outside the question/map data.
 
 ## Earlier content audit
@@ -60,23 +60,27 @@ DMV publishes an [official lesson-plan framework, OL 236](https://www.dmv.ca.gov
 - Earlier revisions expanded 150 to 210 questions and corrected minor phone advice, teen collision/conviction event counts, DUI retention, light-rail yielding, and passing/white-line wording. Those questions were included in this full review.
 - Saved unfinished exams from the preceding content revision are not resumed with obsolete answers; completed history and missed-question IDs remain. Count labels and content-script cache URLs were updated.
 
-## Editorial coverage targets
+## Minor coverage and rotation
 
-These weights provide breadth for study; DMV does not publish an equivalent blueprint in the sources reviewed. Question order and variants rotate; minors always receive a phone-rule question, a permit-practice requirement, and a provisional-limit scenario.
+Every full 46-question minor test covers all 23 historical subjects with distinct assigned questions: 40 historical-subject slots plus six current-rule slots. The six are phone rules, permit practice, provisional limits, teen responsibilities, registration/address duties, and enforcement/traffic-stop rules. The first 29 questions contain one from each required area; the remaining 17 are rotating second questions in historical subjects. These are editorial study targets, not current DMV-published weights.
 
-| Subject | Minor / 46 | Adult / 36 |
-| --- | ---: | ---: |
-| Signs and signals | 4 | 3 |
-| Lanes and passing | 6 | 5 |
-| Right-of-way and turns | 6 | 5 |
-| Speed and parking | 6 | 5 |
-| Sharing the road | 5 | 4 |
-| Safe driving and responsibilities | 4 | 4 |
-| Emergencies | 4 | 3 |
-| Teen rules | 5 | 1 |
-| Alcohol and drugs | 3 | 3 |
-| Insurance and collisions | 3 | 3 |
+The next due question from a shuffled bank cycle appears first, guaranteeing progress even after a one-question attempt. Other questions and answers shuffle within the coverage plan. Kiosk rotation retires a question only when rendered, so early stops leave unreached items due; paper mode presents all 46. Rotation survives reload/resume in the same browser storage. Clearing history resets it; blocked storage preserves it only while the page stays open. [Implementation and verification](content-audit/MINOR_SELECTION.md).
+
+## Adult editorial coverage targets
+
+| Subject | Adult / 36 |
+| --- | ---: |
+| Signs and signals | 3 |
+| Lanes and passing | 5 |
+| Right-of-way and turns | 5 |
+| Speed and parking | 5 |
+| Sharing the road | 4 |
+| Safe driving and responsibilities | 4 |
+| Emergencies | 3 |
+| Teen rules | 1 |
+| Alcohol and drugs | 3 |
+| Insurance and collisions | 3 |
 
 Layout, styles, page structure, and production infrastructure are outside this content revision.
 
-Current validation: JavaScript syntax and diff checks; all 276 original IDs accounted for, all 36 retirements resolve to retained IDs, and all 240 remaining keyed answers agree with their current evidence records. Matched 734 text anchors and 425 supporting excerpts to the current PDF; 19 unchanged diagram references retain the preceding visual review. All 23 historical categories and three additional subject groups have coverage, and all 240 questions are classified. Generated 2,000 minor/adult practice exams with correct lengths, ten editorial areas, required minor strands and preserved answers after shuffling; all 240 questions were reachable. Sample/sign/category/full-bank/missed drills passed, including migration of retired missed IDs without changing history. Browser checks showed the 240-question bank, 32-question sample preset, 46-question minor preset, all 240 paper questions/720 choices/images, correct feedback and highlighted handbook content, with no console errors. Exact HTML comparison permits only four count/target labels and three cache URLs; CSS and page structure are unchanged. No unit tests were added.
+The preceding consolidation validated all 276 original IDs, 36 retirements and 240 remaining answers; matched 734 handbook anchors and 425 supporting excerpts; retained visual review of 19 diagrams; and passed generated-exam, migration and browser checks. Current selector verification is recorded in [MINOR_SELECTION.md](content-audit/MINOR_SELECTION.md). No unit tests were added. Layout, styling and question wording remain unchanged by the selector revision.

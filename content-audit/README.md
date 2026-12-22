@@ -6,6 +6,8 @@ The preceding 210-to-276 audit added 66 questions, corrected content in 70 exist
 
 The [subject crosswalk](SUBJECT_COVERAGE.md) verifies coverage of all 23 categories from the 2006 report, maps them to the current handbook and DMV's driving-school outline, and accounts for all 240 retained questions. It also lists current minor-licensing, administrative and traffic-stop topics beyond those historical labels.
 
+[Minor selection and rotation](MINOR_SELECTION.md) now enforce that coverage on every full 46-question minor test. All 23 historical areas receive distinct assigned questions, six slots cover current requirements, and saved rotation tracks actual presentation rather than merely including questions in an unfinished test. Question content and its evidence hashes are unchanged by this selection revision.
+
 ## Sources and method
 
 - **Answer authority:** the [current DMV handbook PDF](https://www.dmv.ca.gov/portal/file/california-driver-handbook-pdf/), DL 600 revision 6/2025. A fresh download was byte-identical to [our bundled PDF](../assets/california-driver-handbook.pdf). SHA-256: `b29cbf3566b0886e208cdea6aa8eb82af96db61ed72a8b965d7ff4843016fefd`.

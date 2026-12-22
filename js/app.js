@@ -15,7 +15,7 @@
 
   const STORAGE_KEY = "ca_dmv_permit_sim_v1";
   const ACTIVE_SESSION_KEY = "ca_dmv_active_session_v1";
-  const CONTENT_REVISION = "2026-12-22-handbook-deduplication-3";
+  const CONTENT_REVISION = "2026-12-22-minor-23-rotation";
   const KIOSK_PROFILE_SIG = "ca-c46-m7k2";
   const LETTERS = ["A", "B", "C"];
   const MAX_SKIPS = 3;
@@ -111,13 +111,14 @@
         return {
           history: Array.isArray(parsed.history) ? parsed.history : [],
           missedIds: Array.from(new Set(missedIds)),
+          minorRotation: parsed.minorRotation || null,
           fontSize: parsed.fontSize || "normal"
         };
       }
     } catch (e) {
       // Fallback if storage is disabled
     }
-    return { history: [], missedIds: [], fontSize: "normal" };
+    return { history: [], missedIds: [], minorRotation: null, fontSize: "normal" };
   }
 
   function savePersistedState() {
@@ -449,6 +450,14 @@
   // =========================================================================
   // QUESTION SELECTION & BALANCED A/B/C SHUFFLING
   // =========================================================================
+  function recordMinorQuestionPresentation(ids) {
+    if (!session || session.examType !== "minor" || (session.topicFilter && session.topicFilter !== "all")) return;
+    persisted.minorRotation = window.DMV_MINOR_SELECTION.markPresented(
+      window.DMV_QUESTIONS || [], persisted.minorRotation, ids
+    );
+    savePersistedState();
+  }
+
   function generateBalancedCorrectPositions(count) {
     // 3-item bag shuffle guarantees an exact ~1/3 A, ~1/3 B, ~1/3 C split,
     // never repeats the same letter more than twice in a row, and never goes
@@ -575,37 +584,40 @@
       };
     }
 
-    // 5. Handbook coverage for the chosen practice length. These editorial
-    // quotas are study coverage targets, not a claimed DMV exam blueprint.
+    // 5. Every full minor practice exam covers the 23 historical subjects,
+    // supplements them with current minor rules, and rotates questions due.
+    if (examType === "minor") {
+      const selected = window.DMV_MINOR_SELECTION.select(bank, persisted.minorRotation);
+      persisted.minorRotation = selected.rotation;
+      savePersistedState();
+      return {
+        items: prepareQuestionItems(selected.questions),
+        title: cfg.title,
+        shortTitle: cfg.shortTitle,
+        count: selected.questions.length,
+        passRequired: cfg.passRequired,
+        maxWrong: cfg.maxWrong
+      };
+    }
+
+    // 6. Adult practice retains its broader editorial subject quotas.
     const coverage = [
-      ["signs-signals", 4, 3],
-      ["lanes-passing", 6, 5],
-      ["right-of-way", 6, 5],
-      ["speed-parking", 6, 5],
-      ["sharing-road", 5, 4],
-      ["safe-driving", 4, 4],
-      ["emergencies", 4, 3],
-      ["teen-rules", 5, 1],
-      ["alcohol-drugs", 3, 3],
-      ["insurance-collisions", 3, 3]
+      ["signs-signals", 3],
+      ["lanes-passing", 5],
+      ["right-of-way", 5],
+      ["speed-parking", 5],
+      ["sharing-road", 4],
+      ["safe-driving", 4],
+      ["emergencies", 3],
+      ["teen-rules", 1],
+      ["alcohol-drugs", 3],
+      ["insurance-collisions", 3]
     ];
     const selected = [];
     const usedTopics = new Set();
-    for (const [area, minorCount, adultCount] of coverage) {
+    for (const [area, count] of coverage) {
       const pool = shuffle(bank.filter(q => q.curriculumArea === area));
-      const count = examType === "minor" ? minorCount : adultCount;
       let added = 0;
-      // Each minor quiz includes phone rules, permit practice requirements,
-      // and provisional limits, with scenario variants rotating between quizzes.
-      if (area === "teen-rules" && examType === "minor") {
-        for (const strand of ["minor-phone", "permit-practice", "provisional-limits"]) {
-          const q = pool.find(q => q.studyStrand === strand && !usedTopics.has(q.studyTopic));
-          if (!q) continue;
-          selected.push(q);
-          usedTopics.add(q.studyTopic);
-          added++;
-        }
-      }
       for (const q of pool) {
         if (usedTopics.has(q.studyTopic)) continue;
         selected.push(q);
@@ -1082,6 +1094,7 @@
       }
     }
 
+    recordMinorQuestionPresentation([item.id]);
     saveActiveSession();
   }
 
@@ -1336,6 +1349,7 @@
         <div style="color:#444;font-size:8.5pt;">${escapeHtml(item.source)}</div>
       </div>
     `).join("");
+    recordMinorQuestionPresentation(session.items.map((item) => item.id));
   }
 
   function updatePaperAnsweredCounter() {
@@ -1837,7 +1851,7 @@
 
     els.btnResetHistory.addEventListener("click", () => {
       if (window.confirm("Clear all saved practice scores, your Missed Questions deck, and any in-progress test?")) {
-        persisted = { history: [], missedIds: [], fontSize: persisted.fontSize };
+        persisted = { history: [], missedIds: [], minorRotation: null, fontSize: persisted.fontSize };
         savePersistedState();
         clearActiveSession();
         renderHomeStats();

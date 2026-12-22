@@ -40,4 +40,4 @@ The current handbook also covers the following topics beyond the historical labe
 | Address, vehicle ownership and registration duties | ca-017, ca-129, ca-256, ca-257 | V.A–B |
 | Enforcement, traffic-stop rights and driver reexamination | ca-046, ca-140, ca-142, ca-143, ca-144, ca-146, ca-255, ca-258 | I.A–B; V.A,F; II.A |
 
-The existing [fifteen-area teaching crosswalk](README.md#teaching-topic-crosswalk) remains applicable. Whole-bank subject coverage is separate from quiz selection: each permit practice quiz samples ten editorial subject groups. No current DMV category weights or exact bank size are claimed.
+The existing [fifteen-area teaching crosswalk](README.md#teaching-topic-crosswalk) remains applicable. Each full 46-question minor practice test now assigns one or two distinct questions to every historical subject, plus six current-rule slots. The first 29 questions cover all required areas, and saved rotation ensures eventual presentation of the whole bank. Adult practice retains ten broader groups. [Selection details](MINOR_SELECTION.md). No current DMV category weights or exact bank size are claimed.
