@@ -1,6 +1,18 @@
 # Question content review
 
-Checked December 22, 2026. The current bank has **240 questions**, reduced from 276 by consolidating 36 redundant variants while preserving their distinct handbook rules. The [audit](content-audit/README.md) records the teaching-topic checklist, evidence for every remaining answer, and coverage for every retired ID. Earlier research below covers December 22, 2025–December 22, 2026; anecdotal reports did not supply the answers.
+Checked December 22, 2026. The current bank contains **281 questions**. We reviewed 240 retained items, revised prompts or choices on 238 and added [41 distinct scenarios](content-audit/additions-277-317.json). The handbook supplies the rules. No current live minor exam form could be authenticated.
+
+## Public sample style and numbers
+
+The four linked English DMV quizzes use short situations and three answers. The revision keeps the decision in the question and puts supporting detail in the explanation. For example, ca-261 now asks students to distinguish instructor validation from a parent signing a practice log or a licensed adult agreeing to supervise. New items distinguish steady and flashing yellow (ca-277–278), first arrival and simultaneous arrival (ca-279, ca-093), and the provisional passenger cutoff and supervisor age (ca-301, ca-133).
+
+The DMV also hosts [Sample Class C Written Test 5](https://www.dmv.ca.gov/portal/driver-education-and-safety/educational-materials/sample-driver-license-dl-knowledge-tests/sample-class-c-written-test-5/) outside the four English quizzes listed on the hub, plus [ASL Sample Test 4](https://www.dmv.ca.gov/portal/driver-education-and-safety/educational-materials/sample-driver-license-dl-knowledge-tests/asl-sample-test-4/). These supplied further topics for original questions about flaggers, people crossing outside a crosswalk, inactive crosswalk lights, cannabis and tailgating (ca-295–299). Their publication dates are unconfirmed. The 32-item sample drill remains limited to adaptations of the four linked English quizzes.
+
+[South Bay’s number list](https://southbaydriving.com/informations/numbers-to-memorize/) guided a separate check. [Numbers to know](NUMBERS.md) maps the verified rules to pages and questions. Additional items cover highway limits, towing lanes, cycling, fines, the first provisional driving incident, the property-damage threshold and nighttime bicycle visibility (ca-308–317). We used the handbook’s collision threshold, provisional penalty sequence and truck stopping distances. Unsupported timing shortcuts and claims about which fines appear on the exam were excluded.
+
+On the original 240 items, the correct answer was longer than both alternatives on 144 questions before editing and 42 afterward. Across the expanded bank it is 49 of 281. The longest choice exceeded the next longest by at least 20 characters in 86 of the original 240 questions and in none of the revised bank. This measures one possible guessing cue. It cannot establish the cause of an exam result.
+
+We verified all 281 IDs, answer keys, handbook maps, 859 text anchors, 466 supporting text excerpts and coverage assignments. The 19 diagram references were retained. [Selection checks](content-audit/MINOR_SELECTION.md) include all 6,182 combinations of first question and rotation offset. The content version changed, so unfinished sessions from the preceding revision will not resume. Saved history and missed-question IDs remain available.
 
 ## Confirmed sources and limits
 
@@ -27,7 +39,7 @@ No independently authenticated minor’s exam question collection from the twelv
 | Source | Date evidence | Useful detail and limitation |
 | --- | --- | --- |
 | [CaliforniaDMV discussion](https://www.reddit.com/r/CaliforniaDMV/comments/1xdnmla/advice_for_taking_my_permit_test/) | Indexed October–November 2026; exact comment dates not independently reconciled | A self-reported passer mentions signs, right-of-way, road conditions, headlights, and signaling. Age is unconfirmed; this is an anecdote. |
-| [Firsthand California account](https://note.com/helloworld88/n/n2da2175c5617?hl=en) | March 19, 2026 | Adult applicant taking a Japanese-language test recalls lights, alcohol, pedestrians, buses, and wet brakes. Translation and other questionable process claims limit reliability. Wet-brake content is independently supported by the bundled handbook, p. 61. |
+| [Firsthand California account](https://note.com/helloworld88/n/n2da2175c5617?hl=en) | March 19, 2026 | The adult applicant’s account includes practice material. It does not establish that the wet-brake example appeared on the exam. The handbook independently supports it on p. 61. |
 | [Applicant failure discussion](https://www.reddit.com/r/DMV/comments/1ydssnp/title_failed_my_instruction_permit_test_twice/) | Indexed December 2026; some later replies only visible in search results | Applicant says they had turned 18 and struggled with unfamiliar wording despite practice. Right-of-way/animal recollections were indexed, not fully verified live. No verbatim questions imported. |
 | [GetMyPermit practice-answer analysis](https://www.getmypermit.com/blog/us/california/california-permit-test-questions-people-miss-most) | November 2; updated December 2, 2026 | Publisher reports 6,328 practice answers and frequent misses on lane positioning, hill passing, headlights, highway speeds, skids, turnouts, bicycles, and hill parking. Private practice data, no raw dataset or age breakdown; not real-exam frequency. |
 
@@ -41,7 +53,7 @@ The likely provider’s [San Jose page](https://www.a-zdrivingschool.com/san-jos
 
 DMV publishes an [official lesson-plan framework, OL 236](https://www.dmv.ca.gov/portal/file/driver-education-lesson-plan-pdf/), revision 1/2020. Its introduction requires detailed provider-developed course content for review, and its outline specifies fifteen subject areas. This framework and the [official instructional-video catalog](https://www.dmv.ca.gov/portal/driver-education-and-safety/educational-materials/videos-2/) guided the current coverage audit. They are broader than the Class C handbook; neither establishes that DMV distributes its live permit-test bank to schools.
 
-## Current consolidation
+## Earlier consolidation of 276 questions
 
 - Reviewed all 276 questions for repeated rules and consolidated 36, leaving 240. [Every removal](content-audit/DEDUPLICATION.md) has a retained destination and a coverage explanation.
 - The [subject crosswalk](content-audit/SUBJECT_COVERAGE.md) covers all 23 historical report categories, connects them to the current handbook and DMV's OL 236 outline, and classifies all 240 retained questions. Additional current-handbook topics include minor licensing, registration, traffic-stop rights and reexamination. This verifies whole-bank breadth; the old adult-test categories and weights are not claimed as today's minor-test blueprint.

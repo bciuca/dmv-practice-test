@@ -1,5 +1,5 @@
 /* ==========================================================================
-   California Driver's Handbook Highlight & Section Coordinate Map (240/240)
+   California Driver's Handbook Highlight & Section Coordinate Map (281/281)
    Copyright (c) 2026 bciuca
    SPDX-License-Identifier: CC-BY-NC-SA-4.0 OR LicenseRef-Commercial
    Dual-licensed: Non-commercial use under CC BY-NC-SA 4.0 (see LICENSE).
@@ -96,7 +96,8 @@ window.DMV_HANDBOOK_MAP = {
       0.498,
       0.272,
       0.312
-    ]
+    ],
+    "highlightEnd": "If you cannot see the truck’s side mirrors, the truck driver cannot see you."
   },
   "ca-008": {
     "page": 83,
@@ -180,10 +181,10 @@ window.DMV_HANDBOOK_MAP = {
     "printedPage": "79",
     "section": [
       "Buying or Selling a Vehicle",
-      "dmv.ca.gov/nrl."
+      "dmv.ca.gov/nrl"
     ],
     "highlight": "When you sell a vehicle, you must notify DMV within five days",
-    "highlightEnd": "by completing a Notice of Transfer and Release of Liability at dmv.ca.gov/nrl."
+    "highlightEnd": "by completing a Notice of Transfer and Release of Liability at dmv.ca.gov/nrl"
   },
   "ca-018": {
     "page": 19,
@@ -1607,7 +1608,7 @@ window.DMV_HANDBOOK_MAP = {
     "printedPage": "61",
     "mapRef": "clv-p67-153",
     "section": [
-      "NOTE: To determine",
+      "To determine if your vehicle has ABS",
       "If your vehicle is not equipped with ABS and begins to skid, quickly pump your brakes until you are at a safe speed."
     ],
     "highlight": "If your vehicle is not equipped with ABS and begins to skid, quickly pump your brakes until you are at a safe speed."
@@ -1617,7 +1618,7 @@ window.DMV_HANDBOOK_MAP = {
     "printedPage": "61",
     "mapRef": "clv-p67-154",
     "section": [
-      "NOTE: To determine",
+      "To determine if your vehicle has ABS",
       "Only do this until the brakes dry."
     ],
     "highlight": "If your brakes get wet, you can dry them by lightly pressing the accelerator and brake pedals at the same time."
@@ -1627,7 +1628,7 @@ window.DMV_HANDBOOK_MAP = {
     "printedPage": "61",
     "mapRef": "clv-p67-155",
     "section": [
-      "NOTE: To determine",
+      "To determine if your vehicle has ABS",
       "Press the brake pedal and it sinks to the floor, quickly pump the brakes by gently applying and releasing pressure on your brake pedal."
     ],
     "highlight": "Press the brake pedal and it sinks to the floor, quickly pump the brakes by gently applying and releasing pressure on your brake pedal."
@@ -2443,9 +2444,9 @@ window.DMV_HANDBOOK_MAP = {
     "printedPage": "81",
     "section": [
       "Priority Reexamination",
-      "You have five working days to contact DMV to initiate the process or your driving privilege will be automatically suspended."
+      "You have five working days to contact DMV to initiate the process or your driving privilege will be automatically suspended"
     ],
-    "highlight": "You have five working days to contact DMV to initiate the process or your driving privilege will be automatically suspended."
+    "highlight": "You have five working days to contact DMV to initiate the process or your driving privilege will be automatically suspended"
   },
   "ca-259": {
     "page": 62,
@@ -2600,5 +2601,375 @@ window.DMV_HANDBOOK_MAP = {
       "If you do not want the officer to search your vehicle, you should clearly say that you do not give your permission, but you do not have a right to resist or obstruct the officer if they search your vehicle."
     ],
     "highlight": "If you do not want the officer to search your vehicle, you should clearly say that you do not give your permission, but you do not have a right to resist or obstruct the officer if they search your vehicle."
+  },
+  "ca-277": {
+    "page": 39,
+    "printedPage": "33",
+    "section": [
+      "A yellow traffic signal light means",
+      "cautiously cross the intersection."
+    ],
+    "highlight": "A yellow traffic signal light means CAUTION. The light is about to turn red. When you see a yellow traffic signal light, stop, if you can do so safely. If you cannot stop safely, cautiously cross the intersection."
+  },
+  "ca-278": {
+    "page": 39,
+    "printedPage": "33",
+    "section": [
+      "A yellow arrow means",
+      "Red arrow."
+    ],
+    "highlight": "A yellow arrow means the protected turning time is ending. The signal will change soon. If you cannot stop safely or you are already in the intersection, cautiously complete your turn. Pay attention to the next signal. It could be a: • Green or red traffic signal light. • Red arrow."
+  },
+  "ca-279": {
+    "page": 45,
+    "printedPage": "39",
+    "section": [
+      "Without STOP or YIELD signs",
+      "first and proceed as above."
+    ],
+    "highlight": "Without STOP or YIELD signs: The vehicle that arrives to the intersection first has the right-of-way. However, if a vehicle, pedestrian, or bicyclist gets to the intersection at the same time as you, give the right-of-way to the vehicle, pedestrian, or bicyclist on your right. If you approach a stop sign and there is a stop sign on all four corners, stop first and proceed as above."
+  },
+  "ca-280": {
+    "page": 17,
+    "printedPage": "11",
+    "section": [
+      "On mountain roads and tunnels",
+      "even on sunny days)."
+    ],
+    "highlight": "On mountain roads and tunnels (even on sunny days)."
+  },
+  "ca-281": {
+    "page": 17,
+    "printedPage": "11",
+    "section": [
+      "Before pulling next to the curb",
+      "other vehicles around you."
+    ],
+    "highlight": "Before pulling next to the curb or away from the curb. • Even when you do not see other vehicles around you."
+  },
+  "ca-282": {
+    "page": 84,
+    "printedPage": "78",
+    "section": [
+      "If you are in a collision, you must report",
+      "Law enforcement will not make a report for you."
+    ],
+    "highlight": "If you are in a collision, you must report it to DMV within 10 days if:",
+    "highlightEnd": "The collision caused more than $1,000 in damage to property."
+  },
+  "ca-283": {
+    "page": 61,
+    "printedPage": "55",
+    "section": [
+      "Three at fault collisions",
+      "probation for one year."
+    ],
+    "highlight": "Three at fault collisions, three traffic violation convictions, or a combination: Your driving privilege will be suspended for six months. You will be on probation for one year."
+  },
+  "ca-284": {
+    "page": 81,
+    "printedPage": "75",
+    "section": [
+      "You may not carry any alcohol",
+      "sealed, and unopened."
+    ],
+    "highlight": "You may not carry any alcohol beverage inside a vehicle unless an individual who is 21 years old or older is with you. The container must be full, sealed, and unopened."
+  },
+  "ca-285": {
+    "page": 81,
+    "printedPage": "75",
+    "section": [
+      "If your PAS shows",
+      "a breath or blood test."
+    ],
+    "highlight": "If your PAS shows a BAC of 0.05% or higher, the officer may require you to take a breath or blood test."
+  },
+  "ca-286": {
+    "page": 9,
+    "printedPage": "3",
+    "section": [
+      "If you are under 18 years old",
+      "Be at least 15½ years old."
+    ],
+    "highlight": "If you are under 18 years old, you will also need to: • Be at least 15½ years old."
+  },
+  "ca-287": {
+    "page": 9,
+    "printedPage": "3",
+    "section": [
+      "If your parents or guardians",
+      "both must sign."
+    ],
+    "highlight": "If your parents or guardians share joint custody of you, both must sign."
+  },
+  "ca-288": {
+    "page": 10,
+    "printedPage": "4",
+    "section": [
+      "For pay or operate vehicles",
+      "commercial Class A, B, or C license."
+    ],
+    "highlight": "For pay or operate vehicles that require a commercial Class A, B, or C license."
+  },
+  "ca-289": {
+    "page": 67,
+    "printedPage": "61",
+    "section": [
+      "Wet road:",
+      "5 to 10 mph."
+    ],
+    "highlight": "Wet road: Reduce your speed by 5 to 10 mph."
+  },
+  "ca-290": {
+    "page": 67,
+    "printedPage": "61",
+    "section": [
+      "Packed snow:",
+      "by half."
+    ],
+    "highlight": "Packed snow: Reduce your speed by half."
+  },
+  "ca-291": {
+    "page": 67,
+    "printedPage": "61",
+    "section": [
+      "Ice: Reduce",
+      "more than 5 mph."
+    ],
+    "highlight": "Ice: Reduce your speed to no more than 5 mph."
+  },
+  "ca-292": {
+    "page": 30,
+    "printedPage": "24",
+    "section": [
+      "When entering traffic from a full stop",
+      "about 300 feet."
+    ],
+    "highlight": "When entering traffic from a full stop, signal and leave a large enough space to get up to the speed of traffic. To merge, enter, or exit traffic, you need a space that is: • Half a block on city streets, which is about 150 feet. • A full block on the highway, which is about 300 feet."
+  },
+  "ca-293": {
+    "page": 30,
+    "printedPage": "24",
+    "section": [
+      "To safely pass, the hill",
+      "of a mile ahead."
+    ],
+    "highlight": "To safely pass, the hill or curve should be at least one-third of a mile ahead."
+  },
+  "ca-294": {
+    "page": 44,
+    "printedPage": "38",
+    "section": [
+      "If you are driving at night, you will know",
+      "in your headlights."
+    ],
+    "highlight": "If you are driving at night, you will know you are going the wrong way if the road reflectors shine red in your headlights."
+  },
+  "ca-295": {
+    "page": 55,
+    "printedPage": "49",
+    "section": [
+      "Obey special signs",
+      "workers such as flaggers."
+    ],
+    "highlight": "Obey special signs or instructions from workers such as flaggers."
+  },
+  "ca-296": {
+    "page": 47,
+    "printedPage": "41",
+    "section": [
+      "When there is a pedestrian crossing",
+      "safely finish crossing."
+    ],
+    "highlight": "When there is a pedestrian crossing a roadway with or without a crosswalk, you must use caution, reduce your speed, or stop to allow the pedestrian to safely finish crossing."
+  },
+  "ca-297": {
+    "page": 47,
+    "printedPage": "41",
+    "section": [
+      "Some crosswalks have flashing lights",
+      "be prepared to stop."
+    ],
+    "highlight": "Some crosswalks have flashing lights. Whether or not the lights are flashing, look for pedestrians and be prepared to stop."
+  },
+  "ca-298": {
+    "page": 78,
+    "printedPage": "72",
+    "section": [
+      "It is illegal to drink any alcohol",
+      "as a passenger in a vehicle."
+    ],
+    "highlight": "It is illegal to drink any alcohol, to smoke or eat a cannabis product while you are driving or riding as a passenger in a vehicle."
+  },
+  "ca-299": {
+    "page": 63,
+    "printedPage": "57",
+    "section": [
+      "Tailgating makes it harder",
+      "driver in front of you brakes suddenly."
+    ],
+    "highlight": "Tailgating makes it harder for you to see the road ahead because the vehicle in front of you blocks your view. You will not have enough time to react if the driver in front of you brakes suddenly."
+  },
+  "ca-300": {
+    "page": 17,
+    "printedPage": "11",
+    "section": [
+      "Beginning 30 minutes after sunset",
+      "30 minutes before sunrise."
+    ],
+    "highlight": "Beginning 30 minutes after sunset. • Until 30 minutes before sunrise."
+  },
+  "ca-301": {
+    "page": 10,
+    "printedPage": "4",
+    "section": [
+      "With passengers under 20",
+      "rides with you."
+    ],
+    "highlight": "With passengers under 20 years old, unless your parent or guardian or other California-licensed driver (at least 25 years old) rides with you."
+  },
+  "ca-302": {
+    "page": 48,
+    "printedPage": "42",
+    "section": [
+      "The average passenger vehicle traveling",
+      "up to 400 feet to stop."
+    ],
+    "highlight": "The average passenger vehicle traveling at 55 mph can stop within 300 feet. A large vehicle traveling at the same speed can take up to 400 feet to stop."
+  },
+  "ca-303": {
+    "page": 29,
+    "printedPage": "23",
+    "section": [
+      "When in the proper lane, signal",
+      "before you exit."
+    ],
+    "highlight": "When in the proper lane, signal five seconds (approximately 400 feet) before you exit."
+  },
+  "ca-304": {
+    "page": 17,
+    "printedPage": "11",
+    "section": [
+      "If you need to use your windshield wipers",
+      "low-beam headlights."
+    ],
+    "highlight": "If you need to use your windshield wipers due to fog, rain, or snow, you must turn on your low-beam headlights."
+  },
+  "ca-305": {
+    "page": 9,
+    "printedPage": "3",
+    "section": [
+      "Be at least 16 years old.",
+      "16 years old."
+    ],
+    "highlight": "Be at least 16 years old."
+  },
+  "ca-306": {
+    "page": 22,
+    "printedPage": "16",
+    "section": [
+      "You may only drive for 200 feet",
+      "center left turn lane."
+    ],
+    "highlight": "You may only drive for 200 feet in the center left turn lane."
+  },
+  "ca-307": {
+    "page": 34,
+    "printedPage": "28",
+    "section": [
+      "Within 20 feet of an unmarked",
+      "a curb extension is present."
+    ],
+    "highlight": "Within 20 feet of an unmarked or marked crosswalk, or within 15 feet of a crosswalk where a curb extension is present."
+  },
+  "ca-308": {
+    "page": 73,
+    "printedPage": "67",
+    "section": [
+      "Unless otherwise posted, the ideal",
+      "vehicles towing trailers."
+    ],
+    "highlight": "Unless otherwise posted, the ideal maximum speed limit on most California highways is 65 mph. It is 55 mph on a two-lane undivided highway and for vehicles towing trailers."
+  },
+  "ca-309": {
+    "page": 56,
+    "printedPage": "50",
+    "section": [
+      "You must drive in the far-right lane",
+      "right edge of the road."
+    ],
+    "highlight": "You must drive in the far-right lane or a lane marked for slower vehicles when you: • Tow a vehicle or trailer. • Drive a truck with three or more axles. If no lanes are marked and there are four or more lanes in your direction, you may only drive in the two lanes closest to the right edge of the road."
+  },
+  "ca-310": {
+    "page": 53,
+    "printedPage": "47",
+    "section": [
+      "Ride in the same direction as",
+      "traffic."
+    ],
+    "highlight": "Ride in the same direction as traffic."
+  },
+  "ca-311": {
+    "page": 53,
+    "printedPage": "47",
+    "section": [
+      "Not ride on the sidewalk",
+      "allowed by the city)."
+    ],
+    "highlight": "Not ride on the sidewalk (unless allowed by the city)."
+  },
+  "ca-312": {
+    "page": 57,
+    "printedPage": "51",
+    "section": [
+      "If you fail to stop,",
+      "suspended for one year."
+    ],
+    "highlight": "If you fail to stop, you may be fined up to $1,000 and your driving privilege could be suspended for one year."
+  },
+  "ca-313": {
+    "page": 58,
+    "printedPage": "52",
+    "section": [
+      "Not dump or abandon animals",
+      "months in jail, or both."
+    ],
+    "highlight": "Not dump or abandon animals on a highway. This crime is punishable by a fine of up to $1,000, six months in jail, or both."
+  },
+  "ca-314": {
+    "page": 61,
+    "printedPage": "55",
+    "section": [
+      "As a minor, DMV may take action",
+      "you were found responsible."
+    ],
+    "highlight": "As a minor, DMV may take action against your license if you have: • One at fault collision or traffic violation conviction: An at fault collision means you were found responsible."
+  },
+  "ca-315": {
+    "page": 84,
+    "printedPage": "78",
+    "section": [
+      "If you are in a collision, you must report",
+      "damage to property."
+    ],
+    "highlight": "If you are in a collision, you must report it to DMV within 10 days if: • The collision caused more than $1,000 in damage to property."
+  },
+  "ca-316": {
+    "page": 53,
+    "printedPage": "47",
+    "section": [
+      "A built-in rear red reflector",
+      "visible from 500 feet."
+    ],
+    "highlight": "A built-in rear red reflector, solid red light, or flashing red light. This must be visible from 500 feet."
+  },
+  "ca-317": {
+    "page": 53,
+    "printedPage": "47",
+    "section": [
+      "A white or yellow reflector on each pedal",
+      "visible from 200 feet."
+    ],
+    "highlight": "A white or yellow reflector on each pedal, the bicyclist’s shoes, or their ankles. These must be visible from 200 feet."
   }
 };

@@ -8,7 +8,7 @@
    - Current California DMV public sample Class C tests (Tests 1-4, adapted)
    - California Driver's Handbook, DL 600 (rev 6.2025)
    Note: Non-commercial educational study use; see NOTICE and THIRD_PARTY_LICENSES.md.
-   Reviewed 2026-12-22. Public samples are examples, not a live-exam bank.
+   Reviewed 2026-12-22. New scenarios use the handbook and DMV public sample style.
    Format: 3 choices (A, B, C). Curriculum quotas are editorial study targets.
    ========================================================================== */
 
@@ -17,14 +17,14 @@ window.DMV_QUESTIONS = [
     id: "ca-001",
     officialSample: true,
     category: "Rules of the Road",
-    prompt: "The driver ahead is turning left. When may you pass on the right?",
+    prompt: "A car ahead is turning left. When may you pass it on the right?",
     choices: [
-      "Only when safe on the paved or main-traveled road; never drive off it to pass.",
-      "Use the unpaved shoulder if it is wide enough.",
-      "Pass on the left while the driver is signaling a left turn."
+      "When you can pass safely without leaving the roadway.",
+      "When the unpaved shoulder is wide enough.",
+      "When you can leave the road without slowing."
     ],
     correctIndex: 0,
-    explanation: "The handbook permits safe passing on the right of a left-turning driver, but never leaving the paved or main-traveled part of the road to pass. A wide shoulder does not create an exception.",
+    explanation: "You may pass a left-turning vehicle on the right if it is safe. Stay on the paved or main-traveled part of the road, even if the shoulder is wide.",
     source: "DMV public sample 1 (adapted) · Handbook p. 25",
     curriculumArea: "lanes-passing",
     studyTopic: "ca-001",
@@ -36,14 +36,14 @@ window.DMV_QUESTIONS = [
     id: "ca-002",
     officialSample: true,
     category: "Parking & Speed Limits",
-    prompt: "You are within 100 feet of a railroad crossing without gates, a warning signal, or a flagman, and cannot see the tracks for 400 feet in both directions. What is the speed limit?",
+    prompt: "You are within 100 feet of a railroad crossing with no gates, signals or flagger. You cannot see 400 feet down the tracks in both directions. What is the speed limit?",
     choices: [
       "15 mph.",
       "20 mph.",
       "25 mph."
     ],
     correctIndex: 0,
-    explanation: "The speed limit is 15 mph within 100 feet of an uncontrolled railroad crossing where you cannot see the tracks for 400 feet in both directions.",
+    explanation: "The limit is 15 mph within 100 feet of an uncontrolled crossing if you cannot see the tracks for 400 feet in both directions.",
     source: "DMV public sample 1 (adapted) · Handbook p. 51",
     curriculumArea: "speed-parking",
     studyTopic: "ca-002",
@@ -55,14 +55,14 @@ window.DMV_QUESTIONS = [
     id: "ca-003",
     officialSample: false,
     category: "Parking & Speed Limits",
-    prompt: "When parking your vehicle parallel to the curb on a level street:",
+    prompt: "You parallel park on a level street. What is the farthest your tires may be from the curb?",
     choices: [
-      "Your front wheels must be turned toward the street.",
-      "Your wheels must be within 18 inches of the curb.",
-      "One of your rear wheels must touch the curb."
+      "12 inches.",
+      "18 inches.",
+      "24 inches."
     ],
     correctIndex: 1,
-    explanation: "When parallel parking, stop next to the vehicle ahead, back into the space, and finish with your tires parallel to and within 18 inches of the curb.",
+    explanation: "Pull alongside the vehicle ahead of the space and back in. Finish parallel to the curb with your tires no more than 18 inches away.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 26",
     curriculumArea: "speed-parking",
     studyTopic: "ca-003",
@@ -74,14 +74,14 @@ window.DMV_QUESTIONS = [
     id: "ca-004",
     officialSample: true,
     category: "Safe Driving & Sharing the Road",
-    prompt: "When you are merging onto the freeway, you should be driving:",
+    prompt: "Traffic on the freeway is moving steadily below the speed limit. How fast should you be going as you merge?",
     choices: [
-      "At or near the same speed as the traffic on the freeway.",
-      "5 to 10 mph slower than the traffic on the freeway.",
-      "The posted speed limit for traffic on the freeway."
+      "At or near the speed of traffic.",
+      "About 10 mph slower than traffic.",
+      "At the posted freeway speed limit."
     ],
     correctIndex: 0,
-    explanation: "Use the acceleration lane to approach freeway traffic speed so you can merge smoothly. Stay within the posted limit and use a lower speed when conditions require it.",
+    explanation: "Use the acceleration lane to get close to the speed of freeway traffic. Stay within the posted limit and slow down if conditions require it.",
     source: "DMV public sample 1 (adapted) · Handbook p. 23",
     curriculumArea: "lanes-passing",
     studyTopic: "ca-004",
@@ -93,14 +93,14 @@ window.DMV_QUESTIONS = [
     id: "ca-005",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "To give yourself time to react and avoid last-minute moves, you should scan the road ahead of your vehicle by at least:",
+    prompt: "To spot hazards in time to react, how far ahead should you scan the road at a minimum?",
     choices: [
       "2 seconds.",
       "5 seconds.",
       "10 seconds."
     ],
     correctIndex: 2,
-    explanation: "The California Driver's Handbook instructs drivers to keep their eyes moving and scan the road at least 10 seconds ahead to spot hazards early and avoid last-minute moves.",
+    explanation: "Keep your eyes moving and look at least 10 seconds ahead. This gives you time to respond without making a last-minute move.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 57",
     curriculumArea: "safe-driving",
     studyTopic: "ca-005",
@@ -112,14 +112,14 @@ window.DMV_QUESTIONS = [
     id: "ca-006",
     officialSample: false,
     category: "Right-of-Way & Turns",
-    prompt: "According to the handbook, you should signal at least how many feet before a turn?",
+    prompt: "How far before a turn should you start signaling at a minimum?",
     choices: [
-      "50",
-      "75",
-      "100"
+      "50 feet.",
+      "75 feet.",
+      "100 feet."
     ],
     correctIndex: 2,
-    explanation: "Signal at least 100 feet before turning, and turn off the signal when you no longer need it.",
+    explanation: "Signal at least 100 feet before a turn. Check for pedestrians, bicycles and motorcycles before turning. Cancel your signal afterward.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 11",
     curriculumArea: "right-of-way",
     studyTopic: "ca-006",
@@ -131,14 +131,14 @@ window.DMV_QUESTIONS = [
     id: "ca-007",
     officialSample: true,
     category: "Safe Driving & Sharing the Road",
-    prompt: "How should you account for a large truck’s blind spots when following it?",
+    prompt: "You are following a large truck and cannot see its side mirrors. What should you do?",
     choices: [
-      "Trucks have large blind spots; stay farther back to preserve your view ahead and avoid the rear blind spot.",
-      "Follow closely because the truck’s larger mirrors eliminate blind spots.",
-      "Stay beside the trailer so the truck driver can always see your vehicle."
+      "Drop back until you can see its mirrors.",
+      "Move closer so the driver can see you.",
+      "Stay close to the right rear of the truck."
     ],
     correctIndex: 0,
-    explanation: "Large trucks have No Zones in front, behind and on both sides. If you cannot see the driver in a side mirror, the driver cannot see you. Following farther back helps you see traffic ahead instead of remaining in the rear blind spot.",
+    explanation: "Trucks have large blind spots. If you cannot see the truck’s side mirrors, the driver cannot see you. Leave enough space to see the road ahead.",
     source: "DMV public sample 2 (adapted) · Handbook p. 42",
     curriculumArea: "sharing-road",
     studyTopic: "ca-007",
@@ -150,14 +150,14 @@ window.DMV_QUESTIONS = [
     id: "ca-008",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "You have been involved in a minor traffic collision with a parked vehicle and you cannot find the owner. You must:",
+    prompt: "You hit a parked car and cannot find its owner. After attaching a note with your name, address and phone number, what else must you do?",
     choices: [
-      "Only leave a note; do not report the collision.",
-      "Leave without taking further action because the owner is absent.",
-      "Securely attach a note with your name, phone number, and address, and report the collision to law enforcement."
+      "Wait for the owner to contact you.",
+      "Report it only for damage over $1,000.",
+      "Report it to law enforcement."
     ],
     correctIndex: 2,
-    explanation: "If you hit a parked vehicle or property and cannot find the owner, securely attach a note with your name, phone number, and address. Report the collision to law enforcement.",
+    explanation: "If you hit a parked vehicle or other property, try to find the owner. If you cannot, securely attach a note with your name, phone number and address. Report the collision to law enforcement even if the damage is minor.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 77",
     curriculumArea: "insurance-collisions",
     studyTopic: "ca-008",
@@ -169,14 +169,14 @@ window.DMV_QUESTIONS = [
     id: "ca-009",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "Unless otherwise posted, the speed limit in a residential area is:",
+    prompt: "Unless otherwise posted, what is the speed limit in a business or residential district?",
     choices: [
       "20 mph.",
       "25 mph.",
       "30 mph."
     ],
     correctIndex: 1,
-    explanation: "The speed limit in business or residential districts is 25 mph unless otherwise posted.",
+    explanation: "The usual limit in a residential or business district is 25 mph. Follow posted speed limits.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 52",
     curriculumArea: "speed-parking",
     studyTopic: "ca-009",
@@ -188,14 +188,14 @@ window.DMV_QUESTIONS = [
     id: "ca-011",
     officialSample: false,
     category: "Parking & Speed Limits",
-    prompt: "When parking uphill on a two-way street with no curb, your front wheels should be:",
+    prompt: "You park facing uphill on the right side of a two-way street with no curb. Which way should you point your front wheels?",
     choices: [
-      "Turned to the left (toward the street).",
-      "Turned to the right (away from the street).",
-      "Parallel with the pavement."
+      "Toward the center of the street.",
+      "Toward the right edge of the road.",
+      "Straight ahead along the shoulder."
     ],
     correctIndex: 1,
-    explanation: "When parking uphill or downhill with NO curb, always turn your front wheels to the right (toward the side of the road) so the car rolls away from traffic if brakes fail.",
+    explanation: "Without a curb, turn the front wheels to the right whether you face uphill or downhill. If the brakes fail, the vehicle will roll away from traffic.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 27",
     curriculumArea: "speed-parking",
     studyTopic: "ca-011",
@@ -207,14 +207,14 @@ window.DMV_QUESTIONS = [
     id: "ca-013",
     officialSample: true,
     category: "Right-of-Way & Turns",
-    prompt: "To turn left from a multilane one-way street onto a one-way street, you should start your turn from:",
+    prompt: "You turn left from a three-lane one-way street onto another one-way street. With no special signs or arrows, where should you start?",
     choices: [
-      "Any lane (as long as it is safe).",
-      "The lane closest to the left curb.",
-      "The lane in the center of the road."
+      "In the middle lane.",
+      "In the far-left lane.",
+      "In any of the three lanes."
     ],
     correctIndex: 1,
-    explanation: "Start the left turn from the far-left lane. The handbook permits ending in any open lane for this turn when there are three or more lanes in your direction of travel.",
+    explanation: "Begin in the far-left lane. If the new street has three or more lanes in your direction, you may finish in any open lane when safe.",
     source: "DMV public sample 2 (adapted) · Handbook p. 22",
     curriculumArea: "lanes-passing",
     studyTopic: "ca-013",
@@ -226,14 +226,14 @@ window.DMV_QUESTIONS = [
     id: "ca-014",
     officialSample: true,
     category: "Safe Driving & Sharing the Road",
-    prompt: "If you are involved in a traffic collision, you are required to complete and submit a written report (SR 1) to the DMV:",
+    prompt: "Which collision must you report to DMV on an SR 1 form?",
     choices: [
-      "Only if you or the other driver is injured.",
-      "If there is property damage in excess of $1,000 or if there are any injuries or deaths.",
-      "Only if you are at fault."
+      "A collision with $900 in damage and no injuries.",
+      "A collision with $500 in damage and a minor injury.",
+      "A collision with $750 in damage and no injuries."
     ],
     correctIndex: 1,
-    explanation: "Every driver involved must file an SR 1 with the DMV within 10 days if property damage exceeds $1,000 or anyone is injured (even slightly) or killed, regardless of fault.",
+    explanation: "Each driver or their representative must file an SR 1 within 10 days if property damage exceeds $1,000 or anyone is injured or killed. Even a slight injury counts, regardless of who caused the collision.",
     source: "DMV public sample 2 (adapted) · Handbook p. 78",
     curriculumArea: "insurance-collisions",
     studyTopic: "ca-014",
@@ -245,14 +245,14 @@ window.DMV_QUESTIONS = [
     id: "ca-015",
     officialSample: true,
     category: "Safe Driving & Sharing the Road",
-    prompt: "After a long hot, dry period, when can pavement be especially slippery as rain begins?",
+    prompt: "After a long spell of hot, dry weather, when is pavement especially slippery during a rainstorm?",
     choices: [
-      "At the first sign of rain, before oil and dust have washed away.",
-      "Only after many hours of rain.",
-      "Only after the road has dried completely."
+      "When the rain first starts.",
+      "After several hours of rain.",
+      "Just as the rain starts to let up."
     ],
     correctIndex: 0,
-    explanation: "Slow down at the first sign of rain. After dry, hot weather, oil and dust on the road surface have not been washed away.",
+    explanation: "Slow down at the first sign of rain. Oil and dust that collected on the road during dry weather have yet to wash away.",
     source: "DMV public sample 2 (adapted) · Handbook p. 61",
     curriculumArea: "safe-driving",
     studyTopic: "ca-015",
@@ -264,14 +264,14 @@ window.DMV_QUESTIONS = [
     id: "ca-016",
     officialSample: true,
     category: "Rules of the Road",
-    prompt: "Which statement about a red painted curb is correct?",
+    prompt: "What does a red curb mean for someone driving a passenger car?",
     choices: [
-      "No stopping, standing or parking; buses may stop at a red zone marked for buses.",
-      "Any driver may stop briefly if the hazard lights are on.",
-      "Only overnight parking is prohibited."
+      "No stopping, standing or parking.",
+      "Stop only to pick up a passenger.",
+      "Stop only to load or unload goods."
     ],
     correctIndex: 0,
-    explanation: "Red means no stopping, standing or parking. The handbook lists an exception for buses at a red zone marked for buses only.",
+    explanation: "At a red curb, you may not stop, stand or park. A bus may stop in a red zone marked for buses only.",
     source: "DMV public sample 3 (adapted) · Handbook p. 28",
     curriculumArea: "speed-parking",
     studyTopic: "ca-016",
@@ -284,14 +284,14 @@ window.DMV_QUESTIONS = [
     officialSample: true,
     bankRef: "CV-26-017",
     category: "Rules of the Road",
-    prompt: "You must notify the DMV within 5 days if you:",
+    prompt: "Which action requires you to notify DMV within five days?",
     choices: [
-      "Sell your vehicle.",
-      "Fail a smog test for your vehicle.",
-      "Get a new prescription for lenses or contacts."
+      "Selling your vehicle.",
+      "Buying a used car.",
+      "Changing your address."
     ],
     correctIndex: 0,
-    explanation: "When you sell a vehicle, notify DMV within five days by completing a Notice of Transfer and Release of Liability.",
+    explanation: "When you sell your vehicle, submit a Notice of Transfer and Release of Liability to DMV within five days.",
     source: "DMV public sample 1 (adapted) · Handbook p. 79",
     curriculumArea: "safe-driving",
     studyTopic: "ca-017",
@@ -303,14 +303,14 @@ window.DMV_QUESTIONS = [
     id: "ca-018",
     officialSample: true,
     category: "Signs & Signals",
-    prompt: "Two sets of solid, double, yellow lines that are two or more feet apart:",
+    prompt: "Two sets of solid double yellow lines are at least two feet apart. What do they mark?",
     choices: [
-      "May be crossed to enter or exit a private driveway.",
-      "Represent a barrier and may not be crossed except at designated openings.",
-      "Should be treated as a separate traffic lane."
+      "A center lane for left turns.",
+      "A barrier between lanes.",
+      "A lane for passing slow traffic."
     ],
     correctIndex: 1,
-    explanation: "Two sets of solid double yellow lines spaced 2 or more feet apart represent a barrier. Do not drive on or over them, make a left turn, or make a U-turn across them except at designated openings.",
+    explanation: "Treat the two sets of lines as a barrier. Do not drive on or across it, even for a left turn or U-turn. Cross only at a designated opening.",
     source: "DMV public sample 3 (adapted) · Handbook p. 13",
     curriculumArea: "signs-signals",
     studyTopic: "ca-018",
@@ -322,14 +322,14 @@ window.DMV_QUESTIONS = [
     id: "ca-020",
     officialSample: true,
     category: "Parking & Speed Limits",
-    prompt: "You are driving on a freeway posted for 65 mph. The traffic is traveling at 70 mph. You may legally drive:",
+    prompt: "The freeway speed limit is 65 mph. Other drivers are going 70 mph. Under ideal conditions, what is the fastest you may legally drive?",
     choices: [
-      "70 mph or faster to keep up with the speed of traffic.",
-      "Between 65 mph and 70 mph.",
-      "No faster than 65 mph."
+      "70 mph.",
+      "75 mph.",
+      "65 mph."
     ],
     correctIndex: 2,
-    explanation: "The posted speed limit is the maximum legal speed under ideal conditions. You may never legally exceed the posted speed limit, even if surrounding traffic is speeding.",
+    explanation: "Under ideal conditions, the posted speed limit is the legal maximum. You may not exceed it even if other drivers are speeding.",
     source: "DMV public sample 3 (adapted) · Handbook p. 67",
     curriculumArea: "speed-parking",
     studyTopic: "ca-020",
@@ -341,14 +341,14 @@ window.DMV_QUESTIONS = [
     id: "ca-021",
     officialSample: false,
     category: "Parking & Speed Limits",
-    prompt: "It is illegal to park your vehicle:",
+    prompt: "Where is parking prohibited even if there is no posted sign?",
     choices: [
-      "In an unmarked crosswalk.",
-      "Next to a green painted curb within the posted time limit.",
-      "Parallel and within 18 inches of the curb on a level residential street."
+      "On an unmarked crosswalk.",
+      "At a green curb within its time limit.",
+      "In a marked space at a paid meter."
     ],
     correctIndex: 0,
-    explanation: "The handbook lists parking on a marked or unmarked crosswalk as illegal. It also prohibits parking within 20 feet of a crosswalk, or within 15 feet where a curb extension is present.",
+    explanation: "Keep marked and unmarked crosswalks clear. On the approach to a crosswalk, leave at least 20 feet, or 15 feet where there is a curb extension.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 28",
     curriculumArea: "speed-parking",
     studyTopic: "ca-021",
@@ -360,14 +360,14 @@ window.DMV_QUESTIONS = [
     id: "ca-022",
     officialSample: true,
     category: "Safe Driving & Sharing the Road",
-    prompt: "An adult driver receives a nonemergency phone call but has no hands-free equipment. What should the driver do?",
+    prompt: "An adult driver gets a nonemergency call and has no hands-free device. What should the driver do?",
     choices: [
-      "Let the call go to voicemail; pull safely off the road before returning it.",
-      "Hold the phone below the steering wheel while answering.",
-      "Answer briefly as long as traffic is moving slowly."
+      "Let the call go to voicemail.",
+      "Answer at a red light.",
+      "Pick up the phone for a brief call."
     ],
     correctIndex: 0,
-    explanation: "Let the call go to voicemail. If you need to return it, pull safely off the road. Minors may not use a phone to answer calls or send or respond to texts while driving; they may make a call for emergency assistance.",
+    explanation: "Let the call go to voicemail and pull safely off the road before calling back. Drivers under 18 may not answer calls or send or reply to texts while driving. They may call for emergency assistance.",
     source: "DMV public sample 3 (adapted) · Handbook p. 70",
     curriculumArea: "safe-driving",
     studyTopic: "ca-022",
@@ -379,14 +379,14 @@ window.DMV_QUESTIONS = [
     id: "ca-023",
     officialSample: true,
     category: "Safe Driving & Sharing the Road",
-    prompt: "If you have a green light, but traffic is blocking the intersection, you should:",
+    prompt: "Your light turns green, but there is no room for your car beyond the intersection. What should you do?",
     choices: [
-      "Stay out of the intersection until traffic clears.",
-      "Enter the intersection and wait until traffic clears.",
-      "Merge into another lane and try to go around the traffic."
+      "Wait until there is room to cross completely.",
+      "Enter the intersection and wait for a gap.",
+      "Follow the car ahead as soon as it moves."
     ],
     correctIndex: 0,
-    explanation: "Wait behind the limit line until there is enough space on the other side of the intersection for your vehicle to clear it completely.",
+    explanation: "Wait behind the limit line until there is room on the far side for your entire vehicle. A green light does not allow you to block the intersection.",
     source: "DMV public sample 3 (adapted) · Handbook p. 39",
     curriculumArea: "right-of-way",
     studyTopic: "ca-023",
@@ -398,14 +398,14 @@ window.DMV_QUESTIONS = [
     id: "ca-024",
     officialSample: true,
     category: "Right-of-Way & Turns",
-    prompt: "You are making a right turn from a two-way street onto a two-way street, with no special turn-lane signs or markings. Where should you finish?",
+    prompt: "You turn right from one two-way street onto another. Unless signs or markings direct you otherwise, where should you finish your turn?",
     choices: [
-      "In the lane closest to the right edge of the road.",
-      "In any lane that is clear when you finish turning.",
-      "In the left lane so traffic can pass on your right."
+      "In the far-right lane.",
+      "In any available lane.",
+      "In the lane nearest the center line."
     ],
     correctIndex: 0,
-    explanation: "Complete this right turn in the right lane. Do not turn wide into another lane.",
+    explanation: "Finish in the lane closest to the right edge of the road. Avoid swinging wide into another lane.",
     source: "DMV public sample 3 (adapted) · Handbook p. 18",
     curriculumArea: "right-of-way",
     studyTopic: "ca-024",
@@ -417,14 +417,14 @@ window.DMV_QUESTIONS = [
     id: "ca-025",
     officialSample: true,
     category: "Rules of the Road",
-    prompt: "You must obey instructions from school crossing guards:",
+    prompt: "When must you follow a school crossing guard’s directions?",
     choices: [
       "At all times.",
       "Only during school hours.",
-      "Unless you do not see any children present."
+      "Only when children are crossing."
     ],
     correctIndex: 0,
-    explanation: "You are required by law to obey traffic directions from school crossing guards at all times.",
+    explanation: "Follow the guard’s traffic directions at all times, even if you cannot see any children.",
     source: "DMV public sample 3 (adapted) · Handbook p. 50",
     curriculumArea: "sharing-road",
     studyTopic: "ca-025",
@@ -436,14 +436,14 @@ window.DMV_QUESTIONS = [
     id: "ca-027",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "If you plan to pass another vehicle, you should:",
+    prompt: "Before you pass another vehicle, what must you be sure of?",
     choices: [
-      "Not assume the other driver will make space for you to return to your lane.",
-      "Assume the other driver will let you pass if you use your turn signal.",
-      "Assume the other driver will maintain a constant speed."
+      "You have room to return to your lane.",
+      "The other driver can slow down to let you in.",
+      "The other driver can move onto the shoulder."
     ],
     correctIndex: 0,
-    explanation: "Never assume another driver will slow down or make room for you. Only pass when you have a clear view and plenty of space to return safely.",
+    explanation: "Pass only if you have a clear view and enough space to return safely. Never count on another driver to slow down or make room.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 24",
     curriculumArea: "lanes-passing",
     studyTopic: "ca-027",
@@ -455,14 +455,14 @@ window.DMV_QUESTIONS = [
     id: "ca-028",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "A large truck is ahead of you and is turning right onto a street with two lanes in each direction. The truck:",
+    prompt: "A large truck ahead signals a right turn but moves to the left. What should you expect?",
     choices: [
-      "Can always turn sharply without needing extra space.",
-      "May have to swing wide to complete the right turn.",
-      "Must always remain completely in one narrow lane throughout a turn."
+      "The driver is making room for you to pass on the right.",
+      "The driver may need to swing wide to turn right.",
+      "The driver has decided to turn left instead."
     ],
     correctIndex: 1,
-    explanation: "A truck's rear wheels follow a shorter path than its front wheels. Large vehicles may swing wide to complete a turn, so watch their signals and leave room.",
+    explanation: "A truck’s rear wheels follow a shorter path than its front wheels. Watch the turn signals and give the truck room to swing wide.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 43",
     curriculumArea: "lanes-passing",
     studyTopic: "ca-028",
@@ -474,14 +474,14 @@ window.DMV_QUESTIONS = [
     id: "ca-030",
     officialSample: true,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Always stop before you cross railroad tracks when:",
+    prompt: "Traffic is backed up just beyond a railroad crossing. When should you start across?",
     choices: [
-      "You don't have room on the other side to completely cross the tracks.",
-      "The railroad crossing is located in a city or town that has frequent train traffic.",
-      "You transport two or more young children in a passenger vehicle."
+      "When your entire vehicle can clear the tracks.",
+      "When the car ahead starts moving across the tracks.",
+      "When the light beyond the tracks turns green."
     ],
     correctIndex: 0,
-    explanation: "Never drive onto railroad tracks unless there is enough space on the far side for your entire vehicle to clear the tracks completely.",
+    explanation: "Wait until there is enough room on the far side for your whole vehicle. Never stop on the tracks.",
     source: "DMV public sample 4 (adapted) · Handbook p. 52",
     curriculumArea: "sharing-road",
     studyTopic: "ca-030",
@@ -493,14 +493,14 @@ window.DMV_QUESTIONS = [
     id: "ca-031",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "You should use your horn when:",
+    prompt: "When should you use your horn?",
     choices: [
-      "Another vehicle is in your way.",
-      "It may help prevent a collision.",
-      "Another driver makes a mistake."
+      "To hurry a driver at a green light.",
+      "To help prevent a collision.",
+      "To tell a driver they made a mistake."
     ],
     correctIndex: 1,
-    explanation: "Use your horn only when necessary to avoid a collision or warn someone who doesn't see you — never out of anger or to hurry another driver.",
+    explanation: "Sound your horn to warn someone who may not see you or to avoid a collision. Do not use it to express anger or hurry another driver.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 11",
     curriculumArea: "safe-driving",
     studyTopic: "ca-031",
@@ -512,14 +512,14 @@ window.DMV_QUESTIONS = [
     id: "ca-032",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "On a clear, dry road you drive far below the speed of normal traffic without a safety reason and block other vehicles. What can happen?",
+    prompt: "On a clear, dry road, you drive so slowly that you block normal traffic for no safety reason. Can you get a ticket?",
     choices: [
-      "You can interfere with traffic and receive a ticket.",
-      "You improve traffic flow.",
-      "You automatically demonstrate defensive driving."
+      "Yes, for interfering with normal traffic.",
+      "No, if you stay below the speed limit.",
+      "Only if a minimum speed sign is posted."
     ],
     correctIndex: 0,
-    explanation: "Unnecessarily blocking normal, reasonable traffic flow can result in a citation. Slowing for weather, road hazards, or other safety conditions is different: never speed up beyond a safe or lawful speed simply to match traffic.",
+    explanation: "You can be cited for driving too slowly and holding up normal traffic. Slow down when conditions require it, and never exceed a safe or legal speed to keep up.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 50",
     curriculumArea: "lanes-passing",
     studyTopic: "ca-032",
@@ -531,14 +531,14 @@ window.DMV_QUESTIONS = [
     id: "ca-033",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "You are following a motorcyclist over metal bridge gratings or gravel. What should you do?",
+    prompt: "You are following a motorcycle onto a metal bridge grating. How should you adjust your following distance?",
     choices: [
-      "Increase the space in front of your vehicle.",
-      "Follow closely so other drivers cannot enter the gap.",
-      "Use the same short gap regardless of the surface."
+      "Increase the space between you and the motorcycle.",
+      "Keep your normal following distance.",
+      "Move closer until you are off the bridge."
     ],
     correctIndex: 0,
-    explanation: "Create more space ahead when following motorcyclists on metal surfaces, such as bridge gratings or railroad tracks, and on gravel.",
+    explanation: "Leave extra space behind a motorcycle on gravel or metal surfaces such as bridge gratings and railroad tracks.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 57",
     curriculumArea: "sharing-road",
     studyTopic: "ca-033",
@@ -550,14 +550,14 @@ window.DMV_QUESTIONS = [
     id: "ca-034",
     officialSample: true,
     category: "Safe Driving & Sharing the Road",
-    prompt: "What should a driver do who is stopped at an intersection and wants to make a left turn?",
+    prompt: "You are waiting to turn left. An oncoming car would have to brake if you turned now. What should you do?",
     choices: [
-      "Turn immediately if there are no pedestrians.",
-      "Take the right-of-way turn before oncoming traffic.",
-      "Give the right-of-way to any approaching vehicle that is close enough to be dangerous."
+      "Turn if the crosswalk is clear.",
+      "Turn if you got there first.",
+      "Wait for the oncoming car to pass."
     ],
     correctIndex: 2,
-    explanation: "When turning left, you must yield the right-of-way to any approaching vehicle close enough to be dangerous, as well as pedestrians and bicyclists.",
+    explanation: "Before turning left, yield to approaching vehicles close enough to pose a danger. Also yield to pedestrians and bicyclists crossing your path.",
     source: "DMV public sample 2 (adapted) · Handbook p. 39",
     curriculumArea: "right-of-way",
     studyTopic: "ca-034",
@@ -569,14 +569,14 @@ window.DMV_QUESTIONS = [
     id: "ca-036",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "A solid yellow line next to a broken yellow line means that vehicles:",
+    prompt: "A broken yellow line runs beside a solid yellow line. Who may pass when it is safe?",
     choices: [
-      "In both directions may pass.",
-      "Next to the broken line may pass.",
-      "Next to the solid line may pass."
+      "Drivers on either side of the lines.",
+      "Drivers next to the broken line.",
+      "Drivers next to the solid line."
     ],
     correctIndex: 1,
-    explanation: "When a solid yellow line and a broken yellow line appear together, vehicles on the side next to the broken yellow line may pass when safe.",
+    explanation: "You may cross to pass when the broken yellow line is on your side and you can complete the pass safely.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 13",
     curriculumArea: "signs-signals",
     studyTopic: "ca-036",
@@ -588,14 +588,14 @@ window.DMV_QUESTIONS = [
     id: "ca-037",
     officialSample: true,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Which of the following is illegal while driving?",
+    prompt: "Which of these is illegal for a driver listening to music?",
     choices: [
-      "Wearing a headset or ear plugs that covers both ears.",
-      "Wearing a headset or ear plugs that covers one ear.",
-      "Using cruise control on residential streets."
+      "Wearing headphones over both ears.",
+      "Wearing a headset over one ear.",
+      "Playing music through the car speakers."
     ],
     correctIndex: 0,
-    explanation: "The handbook says it is illegal to wear a headset or earplugs in both ears while driving.",
+    explanation: "You may not drive with a headset or earplugs covering both ears.",
     source: "DMV public sample 4 (adapted) · Handbook p. 9",
     curriculumArea: "safe-driving",
     studyTopic: "ca-037",
@@ -607,14 +607,14 @@ window.DMV_QUESTIONS = [
     id: "ca-038",
     officialSample: true,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Which of the following should you do if you are being followed by a tailgater?",
+    prompt: "A driver is following you too closely on a multilane highway. The lane to your right is clear. What should you do?",
     choices: [
-      "When safe, merge right into another lane and let the tailgater pass.",
-      "Tap the brakes to force the tailgater to slow down.",
-      "Speed up beyond a safe speed so the vehicle cannot follow closely."
+      "Move right when safe and let the driver pass.",
+      "Tap your brakes to signal the driver to back off.",
+      "Speed up to increase the gap behind your car."
     ],
     correctIndex: 0,
-    explanation: "Maintain your course and speed. When safe, merge right into another lane and allow the tailgater to pass.",
+    explanation: "Hold your course and speed until you can safely move into the lane on your right. Let the tailgater pass.",
     source: "DMV public sample 4 (adapted) · Handbook p. 57",
     curriculumArea: "sharing-road",
     studyTopic: "ca-038",
@@ -626,14 +626,14 @@ window.DMV_QUESTIONS = [
     id: "ca-039",
     officialSample: true,
     category: "Rules of the Road",
-    prompt: "Which of the following is a requirement of California's Basic Speed Law?",
+    prompt: "What does California’s Basic Speed Law require?",
     choices: [
-      "Always drive the speed limit, regardless of conditions.",
-      "Match your speed to that of your surrounding traffic.",
-      "Never drive faster than is safe for current conditions."
+      "Drive at the posted speed whenever traffic is light.",
+      "Match the speed of the vehicles around you.",
+      "Drive no faster than is safe for conditions."
     ],
     correctIndex: 2,
-    explanation: "Under California's Basic Speed Law, you may never drive faster than is safe for current weather, traffic, visibility, and road conditions, regardless of the posted limit.",
+    explanation: "Never drive faster than conditions allow. You can get a speeding ticket even at the posted limit if weather or traffic makes that speed unsafe.",
     source: "DMV public sample 1 (adapted) · Handbook p. 67",
     curriculumArea: "speed-parking",
     studyTopic: "ca-039",
@@ -645,14 +645,14 @@ window.DMV_QUESTIONS = [
     id: "ca-040",
     officialSample: true,
     category: "Safe Driving & Sharing the Road",
-    prompt: "What is one of the most common causes of traffic collisions?",
+    prompt: "Which of these is a common cause of traffic collisions?",
     choices: [
-      "Paying attention to your surroundings.",
-      "Better traffic flow.",
-      "Driver distractions."
+      "Checking your blind spots.",
+      "Scanning the road ahead.",
+      "Getting distracted while driving."
     ],
     correctIndex: 2,
-    explanation: "Driver distraction — such as texting, adjusting controls, or looking away from the road — is one of the leading causes of collisions.",
+    explanation: "Texting, adjusting controls or taking your eyes off the road can distract you from driving and lead to a collision.",
     source: "DMV public sample 2 (adapted) · Handbook p. 77",
     curriculumArea: "safe-driving",
     studyTopic: "ca-040",
@@ -664,14 +664,14 @@ window.DMV_QUESTIONS = [
     id: "ca-041",
     officialSample: true,
     category: "Rules of the Road",
-    prompt: "What should you do when there is a school bus ahead that starts flashing yellow warning lights?",
+    prompt: "A school bus ahead starts flashing its yellow lights. What should you do?",
     choices: [
       "Slow down and prepare to stop.",
-      "Stop immediately and remain stopped.",
-      "Cautiously pass the school bus on the left."
+      "Stop and wait for the bus to move.",
+      "Pass the bus before it stops."
     ],
     correctIndex: 0,
-    explanation: "Flashing yellow lights on a school bus warn that the bus is preparing to stop to load or unload children. Slow down and prepare to stop.",
+    explanation: "Flashing yellow lights warn that the bus is preparing to stop for children. Slow down and be ready to stop.",
     source: "DMV public sample 1 (adapted) · Handbook p. 50",
     curriculumArea: "sharing-road",
     studyTopic: "ca-041",
@@ -683,14 +683,14 @@ window.DMV_QUESTIONS = [
     id: "ca-042",
     officialSample: true,
     category: "Safe Driving & Sharing the Road",
-    prompt: "When must you dim high beams for an oncoming vehicle and for a vehicle you are following?",
+    prompt: "When must you switch from high beams to low beams at night?",
     choices: [
-      "Within 500 feet of oncoming traffic and 300 feet when following.",
-      "Within 300 feet of oncoming traffic and 500 feet when following.",
-      "Only within 100 feet in either situation."
+      "Within 500 feet of an oncoming car or 300 feet of a car you follow.",
+      "Within 300 feet of an oncoming car or 500 feet of a car you follow.",
+      "Within 200 feet of an oncoming car or 100 feet of a car you follow."
     ],
     correctIndex: 0,
-    explanation: "Dim high beams to low beams within 500 feet of a vehicle coming toward you or within 300 feet of one you are following. The two distances apply to different directions of traffic.",
+    explanation: "Dim your headlights when an approaching vehicle is within 500 feet. When following another vehicle, dim them within 300 feet.",
     source: "DMV public sample 1 (adapted) · Handbook p. 11",
     curriculumArea: "safe-driving",
     studyTopic: "ca-042",
@@ -703,14 +703,14 @@ window.DMV_QUESTIONS = [
     officialSample: true,
     category: "Parking & Speed Limits",
     signId: "disabled_parking",
-    prompt: "Who can legally park next to a curb painted blue?",
+    prompt: "You are driving a passenger with a disability. What do you need to park at a blue curb?",
     choices: [
-      "Anyone briefly dropping off passengers, whether or not a disabled person is present.",
-      "A disabled person, or someone driving that person, with the required special placard or license plate.",
-      "Anyone who parks for less than 15 minutes."
+      "A doctor’s note describing the passenger’s disability.",
+      "A valid disabled parking placard or license plate.",
+      "A signed request from the passenger for accessible parking."
     ],
     correctIndex: 1,
-    explanation: "Blue-curb parking is for a disabled person or someone driving that person, with a special placard or special license plate. A placard does not make the space available to an unrelated driver.",
+    explanation: "Blue curbs are reserved for people with disabilities and drivers transporting them. The proper placard or special license plate is required. You cannot use someone else’s placard when you are driving alone.",
     source: "DMV public sample 1 (adapted) · Handbook p. 28",
     curriculumArea: "speed-parking",
     studyTopic: "ca-043",
@@ -723,14 +723,14 @@ window.DMV_QUESTIONS = [
     officialSample: true,
     category: "Parking & Speed Limits",
     signId: "crosshatched_parking",
-    prompt: "May you park in the crosshatched area next to a designated disabled parking space?",
+    prompt: "You have a valid disabled parking placard. When may you park in the striped area next to an accessible parking space?",
     choices: [
-      "No. Do not park in that crosshatched area.",
-      "Yes, if your vehicle has a disabled parking placard.",
-      "Yes, if you leave enough room to walk past."
+      "Never, even with a valid placard.",
+      "When all nearby spaces are full.",
+      "When you leave room for a wheelchair."
     ],
     correctIndex: 0,
-    explanation: "Never park in the crosshatched area next to a designated disabled parking space, including when using a disabled parking placard.",
+    explanation: "The diagonal stripes mark an area that must stay clear. A disabled parking placard does not allow you to park there.",
     source: "DMV public sample 3 (adapted) · Handbook p. 28",
     curriculumArea: "speed-parking",
     studyTopic: "ca-044",
@@ -742,14 +742,14 @@ window.DMV_QUESTIONS = [
     id: "ca-045",
     officialSample: true,
     category: "Teen Permit & Alcohol/Drugs",
-    prompt: "During the first 12 months of a provisional license while you remain under 18, what full overnight period does the handbook restrict, unless an applicable documented exception applies?",
+    prompt: "You are 17 and have had your license for eight months. Unless an exception applies, when may you not drive alone?",
     choices: [
       "9 p.m. to 6 a.m.",
       "11 p.m. to 5 a.m.",
-      "Midnight to 4 a.m."
+      "10 p.m. to 4 a.m."
     ],
     correctIndex: 1,
-    explanation: "The handbook restricts provisional driving between 11 p.m. and 5 a.m. during the first 12 months, while you are under 18. It lists medical, school, employment, and immediate-family exceptions requiring the appropriate signed note.",
+    explanation: "The restriction runs from 11 p.m. to 5 a.m. during the first 12 months of licensure while you are under 18. Qualifying medical, school, work and immediate family exceptions require the appropriate signed note.",
     source: "DMV public sample 2 (adapted) · Handbook p. 4",
     curriculumArea: "teen-rules",
     studyTopic: "ca-045",
@@ -762,14 +762,14 @@ window.DMV_QUESTIONS = [
     id: "ca-046",
     officialSample: true,
     category: "Rules of the Road",
-    prompt: "A person convicted of causing serious bodily injury during a law-enforcement pursuit can face which penalty?",
+    prompt: "A driver is convicted of causing serious bodily injury while fleeing police. What is the maximum state prison term for this offense?",
     choices: [
-      "Imprisonment in a state prison for up to seven years.",
-      "A fine of less than $1,000.",
-      "Attending an anger-management class."
+      "Seven years.",
+      "Three years.",
+      "One year."
     ],
     correctIndex: 0,
-    explanation: "The handbook states imprisonment in state prison for up to seven years, or county jail for one year or less, for causing serious bodily injury during a law-enforcement pursuit.",
+    explanation: "A conviction for causing serious bodily injury during a police pursuit can result in up to seven years in state prison or up to one year in county jail.",
     source: "DMV public sample 2 (adapted) · Handbook p. 53",
     curriculumArea: "safe-driving",
     studyTopic: "ca-046",
@@ -782,14 +782,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "stop",
-    prompt: "What does this eight-sided red sign require you to do?",
+    prompt: "You see this sign at an intersection with a limit line. What must you do?",
     choices: [
-      "Slow down and yield only if cross traffic is approaching.",
-      "Make a full stop before the limit line or crosswalk and proceed only when safe.",
-      "Stop only if pedestrians are inside the crosswalk."
+      "Slow down and proceed if the intersection is clear.",
+      "Stop at the line and go only when safe.",
+      "Stop only if someone is waiting to cross."
     ],
     correctIndex: 1,
-    explanation: "An octagonal red STOP sign always requires a complete stop behind the limit line, crosswalk, or before entering the intersection.",
+    explanation: "This red, eight-sided STOP sign requires a full stop at the limit line. If there is no line, stop before the crosswalk or, if there is no crosswalk, before entering the intersection.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 35",
     curriculumArea: "signs-signals",
     studyTopic: "ca-047",
@@ -802,14 +802,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "yield",
-    prompt: "What does this triangular sign mean?",
+    prompt: "What should you do when you see this sign?",
     choices: [
-      "Slow down and be ready to stop to let any vehicle, bicyclist, or pedestrian pass before you proceed.",
-      "You always have the right-of-way over merging vehicles.",
-      "Road construction begins 500 feet ahead."
+      "Slow down and stop if needed to yield.",
+      "Stop even when the road is clear.",
+      "Keep going because other drivers must yield."
     ],
     correctIndex: 0,
-    explanation: "A red-and-white inverted triangle is a YIELD sign. Slow down, check for traffic, and stop if needed to give right-of-way.",
+    explanation: "The upside-down red and white triangle means yield. Slow down and be ready to stop for vehicles, bicyclists and pedestrians before proceeding.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 35",
     curriculumArea: "signs-signals",
     studyTopic: "ca-048",
@@ -822,14 +822,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "do_not_enter",
-    prompt: "What does this sign mean?",
+    prompt: "What does this sign at the entrance to a ramp mean?",
     choices: [
-      "Slow down; one-lane bridge ahead.",
-      "Do not enter this road or ramp from your direction.",
-      "No parking allowed along this curb."
+      "Enter only when the ramp is clear.",
+      "Do not enter from this direction.",
+      "Do not stop or park on the ramp."
     ],
     correctIndex: 1,
-    explanation: "DO NOT ENTER means do not enter the road or ramp where the sign is posted.",
+    explanation: "The DO NOT ENTER sign tells you that you may not enter the road or ramp from this direction.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 38",
     curriculumArea: "signs-signals",
     studyTopic: "ca-049",
@@ -842,14 +842,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "wrong_way",
-    prompt: "You see this red rectangular sign while entering a ramp. What should you do?",
+    prompt: "You see this sign just after entering a ramp. What should you do?",
     choices: [
-      "Continue to the next exit against traffic.",
-      "When safe, back out or turn around because you entered against traffic.",
-      "Move farther into the roadway and turn on hazard lights."
+      "Drive on the shoulder to the next exit.",
+      "When safe, back out or turn around.",
+      "Go slowly with your flashers on."
     ],
     correctIndex: 1,
-    explanation: "WRONG WAY warns that you entered a roadway against traffic. When it is safe, back out or turn around.",
+    explanation: "The WRONG WAY sign warns that you are driving against traffic. Back out or turn around as soon as you can do so safely.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 38",
     curriculumArea: "signs-signals",
     studyTopic: "ca-050",
@@ -862,14 +862,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "no_u_turn",
-    prompt: "What does this regulatory sign indicate?",
+    prompt: "What does this sign mean?",
     choices: [
-      "Sharp curve ahead to the left.",
-      "U-turns are prohibited at this location.",
-      "Left turns are allowed from both lanes."
+      "No left turns.",
+      "No U-turns.",
+      "No passing."
     ],
     correctIndex: 1,
-    explanation: "A red circle with a diagonal slash over a U-turn arrow means you are prohibited from making a U-turn.",
+    explanation: "The red circle and slash over the U-shaped arrow mean you may not make a U-turn here.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 36",
     curriculumArea: "signs-signals",
     studyTopic: "ca-051",
@@ -882,14 +882,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "no_left_turn",
-    prompt: "What does this sign tell you?",
+    prompt: "What does this sign mean?",
     choices: [
-      "No left turn is allowed.",
-      "Left turn only from this lane.",
-      "One-way street to the left."
+      "Left turns are prohibited.",
+      "Left turns are required.",
+      "Traffic moves to the left."
     ],
     correctIndex: 0,
-    explanation: "A red circle with a slash over a left-pointing arrow prohibits making a left turn at that intersection.",
+    explanation: "The red circle and slash over the left arrow prohibit a left turn at this intersection.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 36",
     curriculumArea: "signs-signals",
     studyTopic: "ca-052",
@@ -902,14 +902,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "no_right_turn",
-    prompt: "What restriction is shown by this regulatory sign?",
+    prompt: "What does this sign mean?",
     choices: [
-      "Right lane ends ahead.",
-      "No right turn is allowed.",
-      "Right turn permitted only on a green arrow."
+      "Right turns only.",
+      "No right turns.",
+      "Right lane closed."
     ],
     correctIndex: 1,
-    explanation: "A red circle and slash over a right-pointing arrow means right turns are prohibited.",
+    explanation: "The red circle and slash over the right arrow prohibit a right turn.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 36",
     curriculumArea: "signs-signals",
     studyTopic: "ca-053",
@@ -922,14 +922,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "one_way",
-    prompt: "This black-and-white sign indicates:",
+    prompt: "What does the arrow on this sign tell you?",
     choices: [
-      "Traffic flows only in the direction of the arrow.",
-      "You must turn right at the next corner.",
-      "Freeway entrance is to the right."
+      "Traffic moves only in that direction.",
+      "You must turn at the next intersection.",
+      "A freeway entrance is in that direction."
     ],
     correctIndex: 0,
-    explanation: "A ONE WAY sign shows that traffic moves only in the direction the arrow points. Never turn against the arrow.",
+    explanation: "A ONE WAY sign shows the direction of traffic. Never turn against the arrow.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 36",
     curriculumArea: "signs-signals",
     studyTopic: "ca-054",
@@ -942,14 +942,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "railroad_ahead",
-    prompt: "What does this round yellow sign warn you of?",
+    prompt: "What are you approaching when you see this round yellow sign?",
     choices: [
-      "A roundabout or traffic circle is ahead.",
-      "You are approaching a railroad crossing; look, listen, and prepare to stop.",
-      "A four-way crossroad intersection is ahead."
+      "A traffic circle.",
+      "A railroad crossing.",
+      "A four-way intersection."
     ],
     correctIndex: 1,
-    explanation: "A round yellow sign with a black X and 'R R' is the advance warning sign for a railroad crossing ahead.",
+    explanation: "A round yellow sign with a black X and two R’s warns of railroad tracks ahead. Look, listen and be ready to stop.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 38",
     curriculumArea: "signs-signals",
     studyTopic: "ca-055",
@@ -962,14 +962,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "school_zone",
-    prompt: "What does this five-sided (pentagon) sign indicate?",
+    prompt: "What does this five-sided sign tell you?",
     choices: [
-      "A pedestrian-only shopping mall ahead.",
-      "You are near a school zone or school crossing; slow down and watch for children.",
-      "A county park or recreation area is ahead."
+      "You are near a park.",
+      "You are near a school.",
+      "You are near a shopping center."
     ],
     correctIndex: 1,
-    explanation: "The five-sided sign means you are near a school. Drive slowly and stop for children in the crosswalk.",
+    explanation: "The five-sided sign warns of a school zone or school crossing. Slow down, watch for children and stop for children in the crosswalk.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 38",
     curriculumArea: "signs-signals",
     studyTopic: "ca-056",
@@ -982,14 +982,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "pedestrian_crossing",
-    prompt: "What does this yellow diamond sign warn you about?",
+    prompt: "What does this sign warn you about?",
     choices: [
-      "School zone speed limit of 15 mph.",
-      "Pedestrian crossing ahead; watch for people crossing the street.",
-      "Jogging path closed to vehicles."
+      "A school speed zone.",
+      "A pedestrian crossing.",
+      "A path closed to vehicles."
     ],
     correctIndex: 1,
-    explanation: "This warning sign identifies a pedestrian crossing. Watch for pedestrians and be prepared to yield.",
+    explanation: "Watch for people crossing the street and be ready to yield to them.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 37",
     curriculumArea: "signs-signals",
     studyTopic: "ca-057",
@@ -1002,14 +1002,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "merge",
-    prompt: "What does this yellow warning sign mean?",
+    prompt: "What should you expect when you see this sign?",
     choices: [
-      "Merging traffic from the right.",
-      "The highway splits into two separate roads ahead.",
-      "You must exit to the right immediately."
+      "Traffic merging from the right.",
+      "A highway splitting into two roads.",
+      "A required exit to the right."
     ],
     correctIndex: 0,
-    explanation: "This is the Merging Traffic warning sign. Watch for traffic joining from the right.",
+    explanation: "Watch for vehicles joining your lane from the right and allow room for them to merge.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 37",
     curriculumArea: "signs-signals",
     studyTopic: "ca-058",
@@ -1022,14 +1022,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "divided_highway_begins",
-    prompt: "What does this sign warn you about?",
+    prompt: "What does this sign mean?",
     choices: [
       "A divided highway ends ahead.",
-      "A divided highway begins ahead; keep to the right of the divider.",
-      "Two-way traffic is merging into a single lane."
+      "A divided highway begins ahead.",
+      "Two lanes merge into one ahead."
     ],
     correctIndex: 1,
-    explanation: "The divider symbol at the top of the sign means a divided highway is beginning ahead. Keep to the right of the center median.",
+    explanation: "The divider at the top of the sign shows where a median begins. Keep to the right of it.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 37",
     curriculumArea: "signs-signals",
     studyTopic: "ca-059",
@@ -1042,14 +1042,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "divided_highway_ends",
-    prompt: "What does this warning sign mean?",
+    prompt: "What does this sign mean?",
     choices: [
-      "A divided highway ends ahead; prepare for two-way traffic.",
+      "A divided highway ends ahead.",
       "A divided highway begins ahead.",
-      "Narrow bridge ahead; one lane only."
+      "A narrow bridge is ahead."
     ],
     correctIndex: 0,
-    explanation: "When the median divider appears at the bottom of the sign, the divided highway is ending ahead and oncoming traffic will no longer be separated by a barrier.",
+    explanation: "The divider at the bottom of the sign shows where the median ends. Be ready for two-way traffic without a barrier between you and oncoming vehicles.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 37",
     curriculumArea: "signs-signals",
     studyTopic: "ca-060",
@@ -1062,14 +1062,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "slippery_when_wet",
-    prompt: "What does this sign warn drivers about?",
+    prompt: "What does this sign warn you about?",
     choices: [
-      "Winding road ahead for the next 2 miles.",
-      "The road surface becomes slippery when wet; slow down and avoid sudden turns or braking.",
-      "Loose gravel or construction equipment ahead."
+      "Several sharp curves ahead.",
+      "Slippery pavement when wet.",
+      "Loose gravel on the road ahead."
     ],
     correctIndex: 1,
-    explanation: "This is the Slippery When Wet warning sign. On slippery roads, drive more slowly and allow more space between your vehicle and the one ahead.",
+    explanation: "Slow down on wet pavement and leave extra room ahead. Avoid sudden turns and hard braking.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 37",
     curriculumArea: "signs-signals",
     studyTopic: "ca-061",
@@ -1082,14 +1082,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "winding_road",
-    prompt: "This yellow warning sign indicates:",
+    prompt: "What should you expect beyond this sign?",
     choices: [
-      "Slippery road surface when wet.",
-      "A series of curves (winding road) ahead.",
-      "Traffic must detour to the left."
+      "A slippery road when wet.",
+      "A series of curves ahead.",
+      "A detour to the left."
     ],
     correctIndex: 1,
-    explanation: "This is the Winding Road warning sign. Expect a series of curves and adjust your speed for the road conditions.",
+    explanation: "The winding arrow warns of several curves ahead. Adjust your speed for the road conditions.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 37",
     curriculumArea: "signs-signals",
     studyTopic: "ca-062",
@@ -1102,14 +1102,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "signal_ahead",
-    prompt: "What does this sign warn you of?",
+    prompt: "What does this sign warn you about?",
     choices: [
-      "A traffic signal is ahead; be ready to slow down or stop.",
-      "Railroad crossing gates ahead.",
-      "Four-way stop intersection ahead."
+      "A traffic signal ahead.",
+      "A railroad crossing ahead.",
+      "A four-way stop ahead."
     ],
     correctIndex: 0,
-    explanation: "This warning sign means Traffic Signal Ahead. Be ready to respond to the signal.",
+    explanation: "Watch for the traffic signal and be ready to slow down or stop.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 37",
     curriculumArea: "signs-signals",
     studyTopic: "ca-063",
@@ -1122,14 +1122,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "two_way_traffic",
-    prompt: "What does this sign indicate?",
+    prompt: "What does this sign mean?",
     choices: [
-      "Passing is permitted in both directions.",
-      "Two-way traffic ahead; oncoming vehicles will be traveling in the adjacent lane.",
-      "Divided highway ahead."
+      "Passing is allowed ahead.",
+      "Two-way traffic begins ahead.",
+      "A divided highway begins ahead."
     ],
     correctIndex: 1,
-    explanation: "This is the Two Way Traffic warning sign. Be alert for vehicles traveling in the opposite direction.",
+    explanation: "Watch for vehicles traveling toward you in the adjoining lane.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 37",
     curriculumArea: "signs-signals",
     studyTopic: "ca-064",
@@ -1142,14 +1142,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "right_lane_ends",
-    prompt: "What lane change does this yellow warning sign indicate?",
+    prompt: "You are driving in the right lane when you see this sign. What should you expect?",
     choices: [
-      "The right lane ends ahead; merge smoothly to the left.",
-      "Freeway off-ramp to the right.",
-      "Divided highway begins ahead."
+      "The right lane ends ahead.",
+      "Your lane becomes an exit.",
+      "A lane joins from the right."
     ],
     correctIndex: 0,
-    explanation: "The tapering right line indicates that the right lane is ending. Drivers in the right lane must yield and merge safely into the left lane.",
+    explanation: "The line that narrows on the right shows that the right lane ends. Yield to traffic on your left and merge smoothly when safe.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 37",
     curriculumArea: "signs-signals",
     studyTopic: "ca-065",
@@ -1161,14 +1161,14 @@ window.DMV_QUESTIONS = [
     id: "ca-066",
     officialSample: true,
     category: "Parking & Speed Limits",
-    prompt: "When parallel parking in a space between two vehicles, which maneuver does the handbook describe?",
+    prompt: "You want to parallel park between two cars. Where should you position your car before backing into the space?",
     choices: [
-      "Pull alongside the vehicle ahead of the space, then back into the space.",
-      "Drive forward into the space and leave the rear of your vehicle in the traffic lane.",
-      "Stop alongside the vehicle behind the space and pull forward without backing."
+      "Alongside the car in front of the space.",
+      "Alongside the car behind the space.",
+      "At an angle with the front wheels in the space."
     ],
     correctIndex: 0,
-    explanation: "Signal and check traffic. Pull alongside the vehicle ahead, back into the space while checking for hazards, and finish parallel to and within 18 inches of the curb.",
+    explanation: "Signal, check traffic and stop alongside the car ahead of the space. Check for hazards as you back in. Finish parallel to the curb and within 18 inches of it.",
     source: "DMV public sample 1 (adapted) · Handbook p. 26",
     curriculumArea: "speed-parking",
     studyTopic: "ca-066",
@@ -1181,14 +1181,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "road_work_ahead",
-    prompt: "What does this orange ROAD WORK AHEAD sign warn you about?",
+    prompt: "What should you do when you see this orange sign?",
     choices: [
-      "Recreational parks and campgrounds ahead.",
-      "Construction, maintenance, or work zones ahead — slow down and watch for workers.",
-      "Temporary detour routes for trucks only."
+      "Keep your speed until you see workers.",
+      "Slow down and watch for road workers.",
+      "Move onto the shoulder to pass."
     ],
     correctIndex: 1,
-    explanation: "This is a highway construction and maintenance warning sign. Slow down and watch for road workers.",
+    explanation: "This sign warns of construction or maintenance ahead. Reduce your speed and be alert for workers.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 36",
     curriculumArea: "signs-signals",
     studyTopic: "ca-067",
@@ -1201,14 +1201,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "keep_right",
-    prompt: "What does this white regulatory sign instruct you to do?",
+    prompt: "What does this sign direct you to do?",
     choices: [
-      "Keep to the right of the traffic island or divider ahead.",
-      "Right turns are required at the next intersection.",
-      "Slower traffic must use the shoulder."
+      "Keep to the right of the traffic island.",
+      "Turn right at the next intersection.",
+      "Use the shoulder to let traffic pass."
     ],
     correctIndex: 0,
-    explanation: "This regulatory sign instructs drivers to stay to the right of a median, divider, or traffic island ahead.",
+    explanation: "Keep to the right of the traffic island, median or divider ahead.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 36",
     curriculumArea: "signs-signals",
     studyTopic: "ca-068",
@@ -1221,14 +1221,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "crossroad",
-    prompt: "What intersection hazard does this yellow diamond sign warn of?",
+    prompt: "What does this yellow sign warn you about?",
     choices: [
-      "Hospital or first-aid station ahead.",
-      "Another road crosses your highway ahead; watch carefully for cross traffic.",
-      "Railroad crossing ahead."
+      "A railroad crossing.",
+      "A crossroad ahead.",
+      "A T intersection ahead."
     ],
     correctIndex: 1,
-    explanation: "A yellow diamond with a black '+' warns of a crossroad intersection ahead. Slow down and watch for vehicles entering from the left or right.",
+    explanation: "The black cross on a yellow diamond warns of a crossroad. Slow down and check for traffic entering from either side.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 37",
     curriculumArea: "signs-signals",
     studyTopic: "ca-069",
@@ -1241,14 +1241,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "t_intersection",
-    prompt: "What does the diamond shape of this warning sign tell you?",
+    prompt: "What does the diamond shape of this sign tell you?",
     choices: [
-      "It warns of specific road conditions and dangers ahead.",
-      "It always requires a complete stop.",
-      "It marks a parking space for disabled drivers."
+      "It warns of road conditions or dangers ahead.",
+      "It requires a stop at the next corner.",
+      "It gives directions to a nearby service."
     ],
     correctIndex: 0,
-    explanation: "A diamond-shaped sign warns of specific road conditions and dangers ahead. Warning signs also identify conditions involving pedestrians, bicyclists, schools, playgrounds, school buses and school passenger loading zones. Read the symbol and adjust your driving for the warning.",
+    explanation: "A diamond warns of a hazard ahead. The T symbol means your road ends at a junction with another road. Other warning signs alert you to pedestrians, bicycles, schools, playgrounds or school bus loading zones.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 38",
     curriculumArea: "signs-signals",
     studyTopic: "ca-070",
@@ -1261,14 +1261,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "center_left_turn_lane",
-    prompt: "How should you use a center two-way left-turn lane?",
+    prompt: "When may you use a two-way center left-turn lane?",
     choices: [
-      "Merge fully into it to prepare for a left turn or U-turn; travel no more than 200 feet and do not use it to pass.",
-      "Use it as a regular traffic lane when other lanes are congested.",
-      "Straddle it while waiting, or use it to pass if you return within 200 feet."
+      "To prepare for a left turn or a legal U-turn.",
+      "To pass a slower vehicle within 200 feet.",
+      "To drive straight past a line of stopped traffic."
     ],
     correctIndex: 0,
-    explanation: "The center lane is for preparing for and making left turns or U-turns, not through traffic or passing. Signal, check blind spots and merge completely into the lane so you do not block through traffic. You may travel in it for no more than 200 feet.",
+    explanation: "Signal, check your blind spots and move fully into the lane before turning. You may drive in it for up to 200 feet to make a left turn or legal U-turn. Do not use it for passing or through traffic.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 16",
     curriculumArea: "lanes-passing",
     studyTopic: "ca-072",
@@ -1281,14 +1281,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "hand_signal_right",
-    prompt: "A driver ahead of you extends their left arm out the window and bends it upward at a 90-degree angle. What are they signaling?",
+    prompt: "A driver holds their left arm out the window with the elbow bent and the hand pointing up. What does this mean?",
     choices: [
       "A left turn.",
       "A right turn.",
-      "Slowing down or stopping."
+      "A stop or slowdown."
     ],
     correctIndex: 1,
-    explanation: "California hand signals (all using the left arm): straight out = left turn; bent upward = right turn; bent downward = slowing or stopping.",
+    explanation: "A left arm bent upward signals a right turn. A straight left arm signals a left turn, and a left arm bent downward signals slowing or stopping.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 10",
     curriculumArea: "signs-signals",
     studyTopic: "ca-073",
@@ -1301,14 +1301,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Signs & Signals",
     signId: "hand_signal_stop",
-    prompt: "A bicyclist or driver extends their left arm out and bends it downward toward the road. What does this signal mean?",
+    prompt: "A bicyclist extends their left arm and bends it downward. What are they signaling?",
     choices: [
-      "They are slowing down or stopping.",
-      "They are making a right turn.",
-      "They are waving you to pass them."
+      "They are slowing or stopping.",
+      "They are about to turn right.",
+      "They are asking you to pass."
     ],
     correctIndex: 0,
-    explanation: "Left arm extended and bent downward signals that the driver or bicyclist is slowing down or coming to a stop.",
+    explanation: "Drivers and bicyclists point the left forearm down to signal that they are slowing down or stopping.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 10",
     curriculumArea: "signs-signals",
     studyTopic: "ca-074",
@@ -1320,14 +1320,14 @@ window.DMV_QUESTIONS = [
     id: "ca-075",
     officialSample: false,
     category: "Signs & Signals",
-    prompt: "A flashing red traffic signal light at an intersection means:",
+    prompt: "How should you respond to a flashing red traffic light?",
     choices: [
-      "Slow down before entering the intersection.",
-      "Stop completely, then proceed only when it is safe (same as a STOP sign).",
-      "Wait until the flashing red light turns green."
+      "Slow down and go if the road is clear.",
+      "Stop, then go when safe.",
+      "Wait for the light to turn green."
     ],
     correctIndex: 1,
-    explanation: "A flashing red traffic signal means STOP. Yield to traffic and pedestrians, and proceed only when safe.",
+    explanation: "Treat a flashing red light like a stop sign. Stop completely, yield to traffic and pedestrians, and go when safe.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 33",
     curriculumArea: "signs-signals",
     studyTopic: "ca-075",
@@ -1339,14 +1339,14 @@ window.DMV_QUESTIONS = [
     id: "ca-076",
     officialSample: true,
     category: "Signs & Signals",
-    prompt: "You see a flashing yellow traffic signal at an upcoming intersection. The flashing yellow light means:",
+    prompt: "What should you do at a flashing yellow traffic light?",
     choices: [
-      "Stop before entering the intersection as long as you can do so safely.",
-      "Stop. Yield to all cross traffic before crossing the intersection.",
-      "Slow down and cross the intersection carefully."
+      "Stop and wait for a green light.",
+      "Treat it as a four-way stop.",
+      "Slow down and proceed carefully."
     ],
     correctIndex: 2,
-    explanation: "A flashing yellow light means PROCEED WITH CAUTION. Slow down and watch for cross traffic or hazards; you do not need to stop unless necessary.",
+    explanation: "Watch for cross traffic and other hazards. A flashing yellow light alone does not require a stop.",
     source: "DMV public sample 4 (adapted) · Handbook p. 34",
     curriculumArea: "signs-signals",
     studyTopic: "ca-076",
@@ -1359,14 +1359,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     bankRef: "CV-26-077",
     category: "Signs & Signals",
-    prompt: "A flashing yellow left-turn arrow at an intersection means:",
+    prompt: "You want to turn left at a flashing yellow arrow. What should you do?",
     choices: [
-      "Left turns are strictly prohibited.",
-      "You may turn left only after yielding to oncoming traffic and pedestrians.",
-      "Oncoming traffic has a red light and must stop for you."
+      "Wait for a green arrow to turn.",
+      "Yield to oncoming traffic and pedestrians first.",
+      "Turn first because oncoming cars must stop."
     ],
     correctIndex: 1,
-    explanation: "A flashing yellow arrow allows a left turn, but your turn is NOT protected — you must yield to oncoming vehicles and pedestrians first.",
+    explanation: "A flashing yellow arrow allows an unprotected left turn. Yield to oncoming traffic and pedestrians before turning.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 34",
     curriculumArea: "signs-signals",
     studyTopic: "ca-077",
@@ -1378,14 +1378,14 @@ window.DMV_QUESTIONS = [
     id: "ca-078",
     officialSample: false,
     category: "Signs & Signals",
-    prompt: "A solid red arrow on a traffic signal means:",
+    prompt: "You want to turn right and face a steady red arrow pointing right. What should you do?",
     choices: [
-      "Stop; you may not turn in the direction of the arrow until a green signal or green arrow appears.",
-      "Stop, then turn in the direction of the arrow if traffic is clear.",
-      "Slow down and yield before turning."
+      "Stop and wait for a green light or green arrow.",
+      "Stop, then turn if there is a gap in traffic.",
+      "Slow down and turn after yielding to pedestrians."
     ],
     correctIndex: 0,
-    explanation: "Unlike a circular red light (where right turns after stopping are allowed unless posted), you may NEVER turn against a solid red arrow.",
+    explanation: "You may not turn in the direction of a red arrow. At a circular red light, a right turn is generally allowed after a full stop and yielding unless a sign prohibits it.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 33",
     curriculumArea: "signs-signals",
     studyTopic: "ca-078",
@@ -1397,14 +1397,14 @@ window.DMV_QUESTIONS = [
     id: "ca-079",
     officialSample: false,
     category: "Signs & Signals",
-    prompt: "If traffic signals at an intersection are completely out (blacked out) due to a power outage, you must:",
+    prompt: "The traffic lights at an intersection are out. How should you proceed?",
     choices: [
-      "Treat the intersection as an all-way stop and proceed when it is your turn.",
-      "Continue through without stopping if you are on the wider street.",
-      "Flash your headlights and proceed slowly."
+      "Stop as if all directions had stop signs.",
+      "Yield only to drivers on the wider road.",
+      "Slow down and go if the way is clear."
     ],
     correctIndex: 0,
-    explanation: "When traffic lights are not working, come to a complete stop and treat the intersection like a four-way (all-way) STOP sign.",
+    explanation: "Stop completely as if every approach had a stop sign. Proceed cautiously when it is your turn and it is safe.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 34",
     curriculumArea: "signs-signals",
     studyTopic: "ca-079",
@@ -1417,14 +1417,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Parking & Speed Limits",
     signId: "colored_curbs",
-    prompt: "What does a curb painted WHITE mean?",
+    prompt: "What may you do at a white curb?",
     choices: [
-      "Park for a limited time, usually 15 to 30 minutes.",
-      "Stop only long enough to pick up or drop off passengers.",
-      "Reserved for commercial freight loading only."
+      "Park for up to 15 minutes.",
+      "Pick up or drop off passengers.",
+      "Stop to load or unload freight."
     ],
     correctIndex: 1,
-    explanation: "A white curb means stop only long enough to pick up or drop off passengers.",
+    explanation: "Stop only as long as it takes for passengers to get in or out.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 28",
     curriculumArea: "speed-parking",
     studyTopic: "ca-080",
@@ -1437,14 +1437,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Parking & Speed Limits",
     signId: "colored_curbs",
-    prompt: "What does a curb painted GREEN indicate?",
+    prompt: "What does a green curb mean?",
     choices: [
-      "Park for a limited time, as shown on the curb or posted sign.",
-      "No parking at any time.",
-      "Electric vehicle charging only."
+      "Parking for a limited time.",
+      "Parking for residents only.",
+      "Parking for electric vehicles only."
     ],
     correctIndex: 0,
-    explanation: "A green curb allows parking for a limited time. Check the painted time limit on the curb or the sign next to the green zone.",
+    explanation: "Check the curb or a nearby sign to find out how long you may park.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 28",
     curriculumArea: "speed-parking",
     studyTopic: "ca-081",
@@ -1457,14 +1457,14 @@ window.DMV_QUESTIONS = [
     officialSample: false,
     category: "Parking & Speed Limits",
     signId: "colored_curbs",
-    prompt: "What does a curb painted YELLOW mean?",
+    prompt: "What is a yellow curb used for?",
     choices: [
-      "School bus loading zone only.",
-      "Stop no longer than the posted time to load or unload passengers or freight; noncommercial drivers must usually stay with the vehicle.",
-      "Free parking allowed after 12:00 p.m."
+      "Picking up schoolchildren only.",
+      "Loading or unloading passengers or freight.",
+      "Parking for a quick shopping trip."
     ],
     correctIndex: 1,
-    explanation: "Yellow curbs are loading zones for passengers and freight. Noncommercial drivers are usually required to remain with their vehicle.",
+    explanation: "Stay within the posted time limit when loading or unloading passengers or goods. If you drive a noncommercial vehicle, you usually must stay with it.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 28",
     curriculumArea: "speed-parking",
     studyTopic: "ca-082",
@@ -1476,14 +1476,14 @@ window.DMV_QUESTIONS = [
     id: "ca-084",
     officialSample: false,
     category: "Parking & Speed Limits",
-    prompt: "You are parking on the approach side of a marked or unmarked crosswalk, with no applicable exception. What clearance does the handbook list?",
+    prompt: "You are parking on the approach to a crosswalk with no curb extension or posted exception. What is the minimum clearance?",
     choices: [
-      "10 feet.",
-      "20 feet, or 15 feet where a curb extension is present.",
-      "5 feet."
+      "15 feet.",
+      "20 feet.",
+      "25 feet."
     ],
     correctIndex: 1,
-    explanation: "The handbook lists no parking within 20 feet of a marked or unmarked crosswalk, or within 15 feet where a curb extension is present.",
+    explanation: "Leave at least 20 feet on the approach to a marked or unmarked crosswalk. With a curb extension, the minimum is 15 feet.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 28",
     curriculumArea: "speed-parking",
     studyTopic: "ca-084",
@@ -1495,14 +1495,14 @@ window.DMV_QUESTIONS = [
     id: "ca-085",
     officialSample: false,
     category: "Parking & Speed Limits",
-    prompt: "You must not park within ____ feet of a fire hydrant or fire station driveway.",
+    prompt: "What is the minimum parking distance from a fire hydrant or fire station driveway?",
     choices: [
-      "10",
-      "15",
-      "25"
+      "10 feet.",
+      "15 feet.",
+      "25 feet."
     ],
     correctIndex: 1,
-    explanation: "California law prohibits parking within 15 feet of a fire hydrant or a fire station driveway.",
+    explanation: "Do not park within 15 feet of a fire hydrant or a fire station driveway.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 28",
     curriculumArea: "speed-parking",
     studyTopic: "ca-085",
@@ -1514,14 +1514,14 @@ window.DMV_QUESTIONS = [
     id: "ca-086",
     officialSample: false,
     category: "Parking & Speed Limits",
-    prompt: "When parking uphill at the right-hand curb of a two-way street, how should you secure the vehicle?",
+    prompt: "You park uphill beside a curb on your right. Which way should you turn the front wheels?",
     choices: [
-      "Turn the wheels away from the curb, roll back until a wheel gently touches it, set the parking brake, and leave the vehicle in Park or in gear.",
-      "Turn toward the curb and leave the vehicle in Neutral without the parking brake.",
-      "Keep the wheels straight and rely only on the transmission."
+      "Away from the curb.",
+      "Toward the curb.",
+      "Straight ahead."
     ],
     correctIndex: 0,
-    explanation: "Turn the front wheels away from the curb, to the left, then let the vehicle roll back a few inches until the wheel gently touches the curb. Set the parking brake and leave an automatic in Park or a manual in gear.",
+    explanation: "Turn left, away from the curb. Let the vehicle roll back a few inches until a tire gently touches the curb. Set the parking brake and leave an automatic in Park or a manual in gear.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 27",
     curriculumArea: "speed-parking",
     studyTopic: "ca-086",
@@ -1533,14 +1533,14 @@ window.DMV_QUESTIONS = [
     id: "ca-087",
     officialSample: false,
     category: "Parking & Speed Limits",
-    prompt: "When parking downhill at the right side of a two-way street, which way should you turn the front wheels?",
+    prompt: "You park facing downhill at the right curb of a two-way street. Which way should you point your front wheels?",
     choices: [
-      "To the left (toward the center of the road).",
-      "To the right (toward the curb or side of the road).",
-      "Straight ahead."
+      "Toward the center of the street.",
+      "Toward the curb.",
+      "Parallel to the curb."
     ],
     correctIndex: 1,
-    explanation: "Turn the front wheels into the curb or right toward the side of the road. Set the parking brake and leave an automatic in Park or a manual in gear.",
+    explanation: "Turn the wheels toward the curb. If there is no curb, turn them toward the right edge of the road. Set the parking brake and leave an automatic in Park or a manual in gear.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 27",
     curriculumArea: "speed-parking",
     studyTopic: "ca-087",
@@ -1559,7 +1559,7 @@ window.DMV_QUESTIONS = [
       "25 mph."
     ],
     correctIndex: 1,
-    explanation: "The handbook gives the speed limit in an alley as 15 mph. Drive more slowly when needed for conditions.",
+    explanation: "The speed limit in an alley is 15 mph. Drive more slowly if conditions require it.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 51",
     curriculumArea: "speed-parking",
     studyTopic: "ca-088",
@@ -1571,14 +1571,14 @@ window.DMV_QUESTIONS = [
     id: "ca-089",
     officialSample: false,
     category: "Parking & Speed Limits",
-    prompt: "Your view is blocked at an intersection with no stop signs at any corner. What speed limit does the handbook give for this blind intersection?",
+    prompt: "You approach a blind intersection with no stop signs at any corner. What is the speed limit?",
     choices: [
       "15 mph.",
       "20 mph.",
       "25 mph."
     ],
     correctIndex: 0,
-    explanation: "The handbook gives the speed limit at a blind intersection as 15 mph. If your view is blocked, move slowly forward until you can see.",
+    explanation: "The speed limit at a blind intersection is 15 mph. If your view is blocked, move forward slowly until you can see.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 51",
     curriculumArea: "speed-parking",
     studyTopic: "ca-089",
@@ -1590,14 +1590,14 @@ window.DMV_QUESTIONS = [
     id: "ca-090",
     officialSample: false,
     category: "Parking & Speed Limits",
-    prompt: "What is the maximum speed limit on most California two-lane undivided highways unless otherwise posted?",
+    prompt: "Unless otherwise posted, what is the maximum speed on a two-lane undivided highway?",
     choices: [
       "50 mph.",
       "55 mph.",
       "65 mph."
     ],
     correctIndex: 1,
-    explanation: "The handbook gives 55 mph as the maximum for a two-lane undivided highway unless otherwise posted. The Basic Speed Law can require a slower speed for conditions.",
+    explanation: "The usual maximum is 55 mph on a two-lane undivided highway. The Basic Speed Law may require a lower speed.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 67",
     curriculumArea: "speed-parking",
     studyTopic: "ca-090",
@@ -1609,14 +1609,14 @@ window.DMV_QUESTIONS = [
     id: "ca-091",
     officialSample: false,
     category: "Parking & Speed Limits",
-    prompt: "When driving within 500 feet of a school while children are outside or crossing the street, the speed limit is:",
+    prompt: "You are within 500 feet of a school and children are outside or crossing the street. What is the speed limit unless a lower limit is posted?",
     choices: [
-      "15 mph at all times.",
-      "25 mph (or slower if posted or needed for safety).",
-      "35 mph if the school is on a four-lane road."
+      "15 mph.",
+      "25 mph.",
+      "35 mph."
     ],
     correctIndex: 1,
-    explanation: "In California school zones, the prima facie speed limit is 25 mph when children are present (some zones are posted as low as 15 mph).",
+    explanation: "The limit is 25 mph under these conditions. Some school zones have limits as low as 15 mph. Slow down further when necessary for safety.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 50",
     curriculumArea: "speed-parking",
     studyTopic: "ca-091",
@@ -1628,14 +1628,14 @@ window.DMV_QUESTIONS = [
     id: "ca-093",
     officialSample: false,
     category: "Right-of-Way & Turns",
-    prompt: "Two vehicles on intersecting roads arrive at an uncontrolled intersection at the same time. Neither is turning, and there are no pedestrians. Which driver must yield?",
+    prompt: "Two cars going straight reach an uncontrolled intersection at the same time on crossing streets. Which driver must yield?",
     choices: [
-      "The driver of the vehicle on the left must yield to the driver on the right.",
-      "The driver on the right must always yield to the driver on the left.",
-      "The driver of the smaller vehicle must yield."
+      "The driver on the left.",
+      "The driver on the right.",
+      "The driver of the smaller car."
     ],
     correctIndex: 0,
-    explanation: "At an uncontrolled intersection, if vehicles arrive at the same time, give the right-of-way to the vehicle on your right. At an all-way stop, stop first and apply the same rule.",
+    explanation: "When you arrive at the same time, yield to the vehicle on your right. At an all-way stop, stop first and use the same rule if you arrived together.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 39",
     curriculumArea: "right-of-way",
     studyTopic: "ca-093",
@@ -1647,14 +1647,14 @@ window.DMV_QUESTIONS = [
     id: "ca-094",
     officialSample: false,
     category: "Right-of-Way & Turns",
-    prompt: "At a 'T' intersection without STOP or YIELD signs, who must yield the right-of-way?",
+    prompt: "You are on the road that ends at a T intersection with no stop or yield signs. Who has the right-of-way?",
     choices: [
-      "Vehicles on the terminating (ending) road must yield to vehicles and pedestrians on the through road.",
-      "Vehicles on the through road must yield to vehicles turning from the ending road.",
-      "Whoever is traveling faster has the right-of-way."
+      "Vehicles and pedestrians on the through street.",
+      "Drivers turning right from your street.",
+      "Drivers turning left from your street."
     ],
     correctIndex: 0,
-    explanation: "At an uncontrolled T-intersection, vehicles on the road that ends must yield to cross traffic and pedestrians on the through street.",
+    explanation: "Drivers on the road that ends must yield to vehicles, bicyclists and pedestrians on the through road.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 39",
     curriculumArea: "right-of-way",
     studyTopic: "ca-094",
@@ -1666,14 +1666,14 @@ window.DMV_QUESTIONS = [
     id: "ca-095",
     officialSample: false,
     category: "Right-of-Way & Turns",
-    prompt: "When entering a roundabout (traffic circle), you must:",
+    prompt: "What should you do as you enter a roundabout?",
     choices: [
-      "Always come to a full stop before entering, even if no vehicles are approaching.",
-      "Yield to traffic already inside the roundabout and travel counterclockwise.",
-      "Drive clockwise and yield to vehicles entering from the right."
+      "Stop before entering even if the circle is empty.",
+      "Yield to all traffic already in the roundabout.",
+      "Enter ahead of cars circulating on your left."
     ],
     correctIndex: 1,
-    explanation: "Traffic in a roundabout always moves counterclockwise (to the right). Slow down, yield to pedestrians and vehicles already in the circle, and signal when exiting.",
+    explanation: "Slow down and yield to pedestrians and vehicles already in the roundabout. Travel counterclockwise and signal as you exit.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 40",
     curriculumArea: "right-of-way",
     studyTopic: "ca-095",
@@ -1685,14 +1685,14 @@ window.DMV_QUESTIONS = [
     id: "ca-097",
     officialSample: false,
     category: "Right-of-Way & Turns",
-    prompt: "May you make a left turn against a circular red traffic light?",
+    prompt: "You have stopped at a circular red light and yielded to traffic and pedestrians. If no sign prohibits it, when may you turn left on red?",
     choices: [
-      "Never under any circumstances.",
-      "Only from a one-way street onto another one-way street, after coming to a complete stop and yielding (unless a sign prohibits it).",
-      "From any two-way street onto a one-way street after stopping."
+      "From a two-way street onto a one-way street.",
+      "From a one-way street onto another one-way street.",
+      "From a one-way street onto a two-way street."
     ],
     correctIndex: 1,
-    explanation: "The handbook permits this only from a one-way street onto a one-way street when no sign prohibits the turn. Stop, yield to vehicles, pedestrians, and bicyclists, and turn only when safe. Do not turn against a red arrow.",
+    explanation: "Both streets must be one-way. Stop completely, yield to vehicles, bicyclists and pedestrians, and turn only when safe. Never turn against a red arrow.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 20",
     curriculumArea: "right-of-way",
     studyTopic: "ca-097",
@@ -1704,14 +1704,14 @@ window.DMV_QUESTIONS = [
     id: "ca-098",
     officialSample: false,
     category: "Right-of-Way & Turns",
-    prompt: "Which otherwise permitted maneuvers may cross a single set of double solid yellow lines when safe?",
+    prompt: "When may you cross a single set of solid double yellow lines if it is safe and no signs prohibit the maneuver?",
     choices: [
-      "A left turn into or out of a driveway or private road, or a U-turn.",
-      "Passing a slower vehicle whenever no traffic is visible.",
-      "Driving along the opposing lane to avoid a queue."
+      "To turn left into a driveway.",
+      "To pass a slow-moving vehicle.",
+      "To get around a line of stopped cars."
     ],
     correctIndex: 0,
-    explanation: "The handbook permits crossing a single set for these left turns and U-turns when the maneuver is otherwise lawful and safe. Other turn restrictions still apply. Two sets spaced two feet or more apart form a barrier and may be crossed only at designated openings.",
+    explanation: "You may cross a single set for a left turn into or out of a driveway or private road, or for a legal U-turn. Two sets at least two feet apart form a barrier. Cross that barrier only at designated openings.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 13",
     curriculumArea: "lanes-passing",
     studyTopic: "ca-098",
@@ -1723,14 +1723,14 @@ window.DMV_QUESTIONS = [
     id: "ca-099",
     officialSample: false,
     category: "Right-of-Way & Turns",
-    prompt: "Which of the following is an ILLEGAL place to make a U-turn?",
+    prompt: "Even with a clear view and no approaching traffic, where is a U-turn prohibited?",
     choices: [
-      "At an intersection with a green traffic signal and no 'No U-Turn' sign.",
-      "In front of a fire station or using a fire station driveway to turn around.",
-      "In a residential district when no vehicles are approaching within 200 feet."
+      "At a green light where U-turns are allowed.",
+      "In front of a fire station.",
+      "At a designated U-turn opening in a median."
     ],
     correctIndex: 1,
-    explanation: "Never make a U-turn in front of a fire station, on a one-way street, across a barrier, in a business district except at intersections/openings, or where you cannot see 200 feet in both directions.",
+    explanation: "Never turn around in front of a fire station or use its driveway to do so. U-turns are also prohibited on one-way streets, across barriers and where you cannot see 200 feet in both directions. In business districts, use an intersection or designated opening where the turn is allowed.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 20",
     curriculumArea: "lanes-passing",
     studyTopic: "ca-099",
@@ -1742,14 +1742,14 @@ window.DMV_QUESTIONS = [
     id: "ca-100",
     officialSample: false,
     category: "Right-of-Way & Turns",
-    prompt: "When two vehicles meet on a steep, narrow mountain road where neither can pass, which vehicle must yield (back up)?",
+    prompt: "Two vehicles meet on a steep, narrow road with no room to pass. Which vehicle should back up?",
     choices: [
       "The vehicle facing downhill.",
       "The vehicle facing uphill.",
-      "The vehicle carrying fewer passengers."
+      "The vehicle with fewer passengers."
     ],
     correctIndex: 0,
-    explanation: "The vehicle facing downhill has better control when backing up and must yield the right-of-way by backing up until the vehicle going uphill can pass.",
+    explanation: "The downhill driver has more control when backing up the hill and should back up far enough for the uphill vehicle to pass.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 42",
     curriculumArea: "right-of-way",
     studyTopic: "ca-100",
@@ -1761,11 +1761,11 @@ window.DMV_QUESTIONS = [
     id: "ca-101",
     officialSample: false,
     category: "Right-of-Way & Turns",
-    prompt: "If you are driving slowly on a two-lane road where passing is unsafe and ____ or more vehicles are lined up behind you, you must pull off at a turnout to let them pass.",
+    prompt: "You are driving slowly on a two-lane road where passing is unsafe. What is the fewest number of vehicles behind you that requires using a turnout?",
     choices: [
-      "3",
-      "5",
-      "10"
+      "Three.",
+      "Five.",
+      "Seven."
     ],
     correctIndex: 1,
     explanation: "Use a turnout area or lane when driving slowly on a two-lane road where passing is unsafe and five or more vehicles are following you.",
@@ -1780,11 +1780,11 @@ window.DMV_QUESTIONS = [
     id: "ca-102",
     officialSample: false,
     category: "Right-of-Way & Turns",
-    prompt: "You see a pedestrian using a white cane or a guide dog waiting at a corner to cross the street. You should:",
+    prompt: "A pedestrian with a white cane is waiting to cross at the corner. What should you do?",
     choices: [
-      "Honk your horn gently to let them know you have stopped.",
-      "Yield, keep the crosswalk clear, and do not honk.",
-      "Wave them across once cross traffic clears."
+      "Tap your horn to let the pedestrian know you have stopped.",
+      "Yield without honking and keep the crosswalk clear.",
+      "Pull partway into the crosswalk so other drivers stop."
     ],
     correctIndex: 1,
     explanation: "Pedestrians using guide dogs or white canes have the right-of-way. Keep the crosswalk clear and do not honk. Watch for the pedestrian pulling in their cane and stepping away, which usually means you may go.",
@@ -1799,14 +1799,14 @@ window.DMV_QUESTIONS = [
     id: "ca-103",
     officialSample: true,
     category: "Right-of-Way & Turns",
-    prompt: "Your light turns green and DON’T WALK flashes, but a wheelchair user is still crossing in front of you. What should you do?",
+    prompt: "Your light turns green while a person in a wheelchair is crossing in front of you. The DON’T WALK sign is flashing. What should you do?",
     choices: [
-      "Remain stopped behind the crosswalk and allow the person to finish crossing safely.",
-      "Proceed because the pedestrian signal is flashing.",
-      "Honk so the person will stop in the middle of the road."
+      "Wait behind the crosswalk until the person finishes crossing.",
+      "Drive around the person once the pedestrian signal stops flashing.",
+      "Move into the crosswalk as soon as your lane starts moving."
     ],
     correctIndex: 0,
-    explanation: "Drivers must yield to pedestrians even when DON’T WALK flashes. A wheelchair user is a pedestrian. Allow enough time for people to finish crossing, including older pedestrians and people with disabilities; a green light does not remove that duty.",
+    explanation: "A person using a wheelchair is a pedestrian. You must yield even when your light is green and DON’T WALK is flashing. Older pedestrians and people with disabilities may need extra time to cross.",
     source: "DMV public sample 2 (adapted) · Handbook pp. 35, 41",
     curriculumArea: "right-of-way",
     studyTopic: "ca-103",
@@ -1818,11 +1818,11 @@ window.DMV_QUESTIONS = [
     id: "ca-104",
     officialSample: false,
     category: "Right-of-Way & Turns",
-    prompt: "How early should you signal before a freeway lane change or, once in the proper lane, a highway exit?",
+    prompt: "How long should you signal before changing lanes on a freeway?",
     choices: [
-      "At least five seconds; the handbook gives approximately 400 feet before a highway exit.",
-      "One second, as long as the mirrors appear clear.",
-      "Only after you begin moving out of the lane."
+      "At least five seconds.",
+      "At least three seconds.",
+      "At least two seconds."
     ],
     correctIndex: 0,
     explanation: "Signal at least five seconds before changing lanes on a freeway. When already in the proper exit lane, signal five seconds—approximately 400 feet—before the highway exit. Continue checking traffic and blind spots.",
@@ -1837,11 +1837,11 @@ window.DMV_QUESTIONS = [
     id: "ca-105",
     officialSample: false,
     category: "Right-of-Way & Turns",
-    prompt: "What does a white diamond symbol painted on a freeway lane indicate?",
+    prompt: "What does a white diamond painted in a freeway lane mean?",
     choices: [
-      "A carpool / High-Occupancy Vehicle (HOV) lane; check the posted occupancy rules and hours.",
-      "A lane reserved only for trucks.",
-      "A lane where passing is always prohibited."
+      "It is a carpool lane.",
+      "It is a passing lane.",
+      "It is an exit lane."
     ],
     correctIndex: 0,
     explanation: "The handbook identifies an HOV lane by a diamond symbol and the words Carpool Lane. Check posted signs for the required number of occupants and operating hours. Use designated entrances and exits.",
@@ -1856,11 +1856,11 @@ window.DMV_QUESTIONS = [
     id: "ca-106",
     officialSample: true,
     category: "Right-of-Way & Turns",
-    prompt: "You plan to turn right where a bicycle lane runs beside your lane. What should you do before turning?",
+    prompt: "You are preparing to turn right. How far before the turn may you enter a bicycle lane if it is safe?",
     choices: [
-      "Check for bicyclists, yield as needed, and merge into the bicycle lane within 200 feet of the turn when safe.",
-      "Turn across the bicycle lane directly from your traffic lane without checking behind you.",
-      "Stay outside the bicycle lane and speed up to turn before a bicyclist reaches you."
+      "200 feet.",
+      "300 feet.",
+      "500 feet."
     ],
     correctIndex: 0,
     explanation: "Check mirrors and your right blind spot, yield to bicyclists, and enter the bicycle lane no more than 200 feet before the right turn when safe. Do not cut across a bicyclist’s path.",
@@ -1875,11 +1875,11 @@ window.DMV_QUESTIONS = [
     id: "ca-107",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "You approach a stationary emergency vehicle displaying flashing emergency signal lights. What does the handbook say to do?",
+    prompt: "An emergency vehicle is stopped on the shoulder with its lights flashing. The next lane is clear. What should you do?",
     choices: [
-      "Keep the same speed and lane position.",
-      "Move over and slow down when it is safe.",
-      "Stop in the middle of the freeway."
+      "Stay in your lane and reduce your speed.",
+      "Slow down and move over one lane.",
+      "Move over and keep your current speed."
     ],
     correctIndex: 1,
     explanation: "The handbook directs drivers approaching a stationary emergency vehicle with flashing emergency signal lights to move over and slow down. Make any lane change safely.",
@@ -1894,11 +1894,11 @@ window.DMV_QUESTIONS = [
     id: "ca-108",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "You cannot change lanes to pass a bicyclist. What clearance does the handbook require before passing?",
+    prompt: "You cannot change lanes to pass a bicyclist. What is the minimum space you must leave between your vehicle and the bicycle?",
     choices: [
-      "One foot if you sound the horn.",
-      "At least three feet; if that space is unavailable, wait to pass.",
-      "Any clearance if you drive below 25 mph."
+      "Two feet.",
+      "Three feet.",
+      "Five feet."
     ],
     correctIndex: 1,
     explanation: "When you cannot change lanes, allow at least three feet between the vehicle and bicyclist. If three feet cannot be provided, do not pass until it can be given.",
@@ -1913,11 +1913,11 @@ window.DMV_QUESTIONS = [
     id: "ca-109",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "An emergency vehicle approaches using a siren and red lights. What should you do?",
+    prompt: "You are in an intersection when an ambulance approaches with its siren and red lights on. What should you do?",
     choices: [
-      "Clear the intersection if already in one, then move to the right edge and stop until it passes.",
-      "Stop immediately wherever you are, including inside an intersection.",
-      "Keep driving normally if you are traveling at the posted speed limit."
+      "Clear the intersection, pull to the right and stop.",
+      "Stop in the intersection and let the ambulance pass.",
+      "Clear the intersection and slow down in your lane."
     ],
     correctIndex: 0,
     explanation: "Drive to the right edge and stop until the emergency vehicle passes. If you are already in an intersection, continue through it first, then move right as soon as safe and stop.",
@@ -1932,11 +1932,11 @@ window.DMV_QUESTIONS = [
     id: "ca-110",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "You approach a stopped school bus displaying flashing red lights. In which situation does the handbook say you do not need to stop?",
+    prompt: "A stopped school bus has its red lights flashing. When may you continue without stopping?",
     choices: [
-      "When you are traveling in the opposite direction on a divided highway or a multilane highway (two or more lanes in each direction).",
-      "When you do not see any children stepping off the bus.",
-      "When you are late and pass slowly at 15 mph."
+      "You are on the opposite side of a divided highway.",
+      "You are in the lane beside the bus on a divided highway.",
+      "You are facing the bus on an undivided two-lane road."
     ],
     correctIndex: 0,
     explanation: "You must stop from both directions for a school bus flashing red lights, EXCEPT when you are on the opposite side of a divided highway or a highway with two or more lanes in each direction.",
@@ -1951,11 +1951,11 @@ window.DMV_QUESTIONS = [
     id: "ca-111",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Under normal dry driving conditions, what minimum following distance does the California Driver's Handbook recommend?",
+    prompt: "On a dry road in normal traffic, what minimum following distance should you allow?",
     choices: [
-      "At least 1 second.",
-      "At least 3 seconds.",
-      "At least 8 seconds."
+      "Two seconds.",
+      "Three seconds.",
+      "Five seconds."
     ],
     correctIndex: 1,
     explanation: "Use the three-second rule in normal conditions. Increase space when conditions require it, such as poor weather, a tailgater behind you, or following a motorcyclist on metal surfaces or gravel. For a tailgater, maintain course and speed, then merge right when safe.",
@@ -1970,11 +1970,11 @@ window.DMV_QUESTIONS = [
     id: "ca-112",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "If your vehicle begins to hydroplane on wet pavement, you should:",
+    prompt: "Your car starts to hydroplane. What should you do?",
     choices: [
-      "Brake hard immediately and steer sharply toward the shoulder.",
-      "Gradually take your foot off the accelerator, keep the steering wheel straight, and avoid braking until traction returns.",
-      "Shift into reverse and pump the gas pedal."
+      "Brake lightly while steering toward the shoulder.",
+      "Ease off the gas and steer straight without braking.",
+      "Hold your speed and steer toward the tire tracks ahead."
     ],
     correctIndex: 1,
     explanation: "Hydroplaning happens when tires ride on a layer of water. Ease off the gas, do not brake or turn sharply, and let the car slow gradually until your tires regain grip.",
@@ -1989,11 +1989,11 @@ window.DMV_QUESTIONS = [
     id: "ca-113",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "When driving in dense fog, you should use your:",
+    prompt: "Which lights should you use if you must drive in dense fog?",
     choices: [
       "High-beam headlights.",
       "Low-beam headlights.",
-      "Parking lights only."
+      "Parking lights alone."
     ],
     correctIndex: 1,
     explanation: "Always use low-beam headlights in fog, rain, or snow. High beams reflect off moisture droplets back into your eyes and reduce visibility.",
@@ -2008,14 +2008,14 @@ window.DMV_QUESTIONS = [
     id: "ca-115",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Which conditions require using headlights?",
+    prompt: "Blowing dust makes it hard to see other vehicles. Besides slowing down, which lights should you use?",
     choices: [
-      "From 30 minutes after sunset until 30 minutes before sunrise, in darkness limiting sight to 1,000 feet, or when weather obscures vehicles or requires wipers.",
-      "Only from one hour after sunset until one hour before sunrise; daytime weather never requires them.",
-      "Only at night on freeways; parking lights are sufficient for daytime dust or rain."
+      "Headlights.",
+      "Parking lights.",
+      "Emergency flashers."
     ],
     correctIndex: 0,
-    explanation: "Use headlights from 30 minutes after sunset until 30 minutes before sunrise and when it is too dark to see from 1,000 feet away. Use low beams when fog, rain or snow requires windshield wipers. Also use headlights when clouds, dust, smoke or fog prevent you from seeing other vehicles; slow for visibility. Parking lights alone are not sufficient.",
+    explanation: "Use headlights when dust, smoke, clouds or fog obscure other vehicles, or when it is too dark to see 1,000 feet ahead. Parking lights alone are insufficient. Use low beams when bad weather requires your wipers.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 11",
     curriculumArea: "safe-driving",
     studyTopic: "ca-115",
@@ -2027,11 +2027,11 @@ window.DMV_QUESTIONS = [
     id: "ca-117",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "If an oncoming vehicle at night has its bright high-beam headlights on and blinds you, you should:",
+    prompt: "Where should you look if an oncoming driver’s high beams make it hard to see?",
     choices: [
-      "Look straight into the oncoming headlights to judge their lane.",
-      "Flash your high beams continuously until they dim theirs.",
-      "Look toward the right edge of your lane until the vehicle passes."
+      "At the centerline between the vehicles.",
+      "At the left edge of the oncoming car.",
+      "At the right edge of your lane."
     ],
     correctIndex: 2,
     explanation: "Do not look directly into oncoming headlights. Look toward the right edge of your lane, watch the other vehicle out of the corner of your eye, and do not retaliate with high beams.",
@@ -2046,11 +2046,11 @@ window.DMV_QUESTIONS = [
     id: "ca-119",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Why should you leave room for a bicyclist riding alongside parked cars?",
+    prompt: "Why should you leave extra space when passing a bicyclist riding next to parked cars?",
     choices: [
-      "The bicyclist may need to move away from an opening car door.",
-      "The bicyclist is required to ride as close as possible to parked cars.",
-      "You may squeeze between the bicyclist and parked cars if you sound your horn."
+      "The rider may move left to avoid an opening door.",
+      "The rider must move left at every driveway.",
+      "The rider must stop beside each occupied car."
     ],
     correctIndex: 0,
     explanation: "Give bicyclists space so they are not forced into parked vehicles or opening doors. Anticipate that they may move away from this hazard.",
@@ -2065,11 +2065,11 @@ window.DMV_QUESTIONS = [
     id: "ca-120",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "If your rear wheels begin to skid on a slippery surface, you should:",
+    prompt: "Your rear wheels skid to the right on a slippery road. What should you do?",
     choices: [
-      "Slowly remove your foot from the accelerator, do not brake, and turn the steering wheel in the direction of the skid.",
-      "Slam on the brakes and turn the wheel away from the skid.",
-      "Accelerate quickly to straighten the vehicle."
+      "Ease off the gas and steer right without braking.",
+      "Ease off the gas and steer left without braking.",
+      "Apply the brakes lightly and hold the wheel straight."
     ],
     correctIndex: 0,
     explanation: "For a slippery-surface skid, slowly remove your foot from the accelerator, do not use the brakes, turn the steering wheel in the direction of the skid, and try to get a wheel on dry pavement.",
@@ -2084,11 +2084,11 @@ window.DMV_QUESTIONS = [
     id: "ca-121",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "If a tire suddenly blows out while you are driving, you should:",
+    prompt: "A tire blows out while you are driving. What should you do first?",
     choices: [
-      "Slam on the brakes immediately.",
-      "Hold the wheel with both hands, maintain speed if possible and safe, then gradually release the accelerator, stabilize, slow, and pull off where safe.",
-      "Turn sharply toward the nearest lane."
+      "Take your foot off the gas at once and steer toward the shoulder.",
+      "Grip the wheel with both hands and hold your speed if safe.",
+      "Apply steady brake pressure and move toward the shoulder."
     ],
     correctIndex: 1,
     explanation: "Do not brake suddenly or abruptly lift off the accelerator. Hold the wheel with both hands, maintain speed if possible and safe, gradually release the accelerator, and correct steering to stabilize. Once stable, continue slowing and pull off where safe.",
@@ -2103,11 +2103,11 @@ window.DMV_QUESTIONS = [
     id: "ca-122",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "When you are driving on a narrow mountain road and cannot see at least 200 feet ahead around a blind curve, you should:",
+    prompt: "On a narrow mountain road, you cannot see 200 feet ahead around a bend. How should you warn oncoming drivers?",
     choices: [
-      "Sound your horn to warn oncoming vehicles.",
-      "Move toward the center line for a better view.",
-      "Turn on your hazard lights and speed up."
+      "Sound your horn.",
+      "Flash your headlights.",
+      "Use your hazard lights."
     ],
     correctIndex: 0,
     explanation: "Use the horn to alert oncoming traffic on a narrow mountain road when you cannot see at least 200 feet ahead.",
@@ -2122,14 +2122,14 @@ window.DMV_QUESTIONS = [
     id: "ca-123",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "What is California's child safety seat law for children under 2 years of age?",
+    prompt: "When is a child under two exempt from the rear-facing car seat requirement?",
     choices: [
-      "They must ride in a rear-facing car seat unless they weigh 40 or more pounds OR are at least 3 feet 4 inches (40 inches) tall.",
-      "They may ride forward-facing in the front seat as long as the airbag is on.",
-      "They may use a regular lap belt if held by an adult."
+      "The child weighs at least 40 pounds or is at least 40 inches tall.",
+      "The child weighs at least 30 pounds or is at least 36 inches tall.",
+      "The child weighs at least 35 pounds or is at least 38 inches tall."
     ],
     correctIndex: 0,
-    explanation: "The handbook requires a rear-facing child restraint for children under two who are also under 40 pounds and under 3 feet 4 inches tall. It also says a rear-facing child restraint may not ride in the front seat of an airbag-equipped vehicle.",
+    explanation: "Children under two must ride rear-facing unless they weigh at least 40 pounds or are at least 40 inches tall (3 feet 4 inches). Keep rear-facing restraints out of the front seat of a vehicle equipped with an airbag.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 66",
     curriculumArea: "safe-driving",
     studyTopic: "ca-123",
@@ -2141,14 +2141,14 @@ window.DMV_QUESTIONS = [
     id: "ca-124",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "A six-year-old passenger is 4 feet 2 inches tall, and your vehicle has a usable rear seat. With no applicable exception, how must the child ride?",
+    prompt: "A six-year-old is 4 feet 2 inches tall. Your car has a usable rear seat and no exception applies. How must the child ride?",
     choices: [
-      "Properly secured in an appropriate child passenger restraint system in the rear seat.",
-      "In the front seat with only a lap belt.",
-      "In the rear seat without a restraint if an adult sits beside them."
+      "In a suitable child restraint in the back seat.",
+      "In a suitable child restraint in the front seat.",
+      "With just a lap and shoulder belt in the back seat."
     ],
     correctIndex: 0,
-    explanation: "This six-year-old is shorter than 4 feet 9 inches and must be properly secured in an appropriate child passenger restraint system in the rear seat, because the scenario excludes the handbook’s front-seat exceptions. Check that the restraint remains the right size as the child grows.",
+    explanation: "This six-year-old is shorter than 4 feet 9 inches and must ride properly secured in a suitable child restraint in the back seat. No front-seat exception applies here. Check the fit as the child grows.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 66",
     curriculumArea: "safe-driving",
     studyTopic: "ca-124",
@@ -2160,11 +2160,11 @@ window.DMV_QUESTIONS = [
     id: "ca-125",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "Why is leaving a young child in a parked vehicle with a window slightly open unsafe on a hot day?",
+    prompt: "On a hot day, what can happen to a child left in a parked car with the windows open an inch?",
     choices: [
-      "The interior can heat up rapidly and cause heat stroke or death.",
-      "A slightly open window keeps the interior at the outside temperature.",
-      "The child is protected from heat if the vehicle is parked in shade."
+      "The child can suffer heat stroke within a short time.",
+      "The child stays cool if the car is parked in the shade.",
+      "The child stays at the outside temperature as air circulates."
     ],
     correctIndex: 0,
     explanation: "A cracked window does not prevent dangerous heating. Never leave children or pets in a hot vehicle. Supervision rules do not make hazardous heat safe.",
@@ -2179,14 +2179,14 @@ window.DMV_QUESTIONS = [
     id: "ca-126",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "Is it legal to smoke a cigarette, pipe, or cigar inside a vehicle when a minor under age 18 is present?",
+    prompt: "May you smoke a cigarette in your vehicle with a 17-year-old passenger?",
     choices: [
-      "No; do not smoke in a vehicle when a minor is present.",
-      "Yes, as long as a window is open.",
-      "Yes, if the minor gives permission."
+      "No, the passenger is under 18.",
+      "Yes, if a window is rolled down.",
+      "Yes, if the passenger agrees."
     ],
     correctIndex: 0,
-    explanation: "The handbook says not to smoke when a minor is in the vehicle and notes that you can be fined. Opening a window or obtaining the minor’s permission does not remove the restriction.",
+    explanation: "You can be fined for smoking a cigarette, cigar or pipe in a vehicle with anyone under 18. An open window or the minor’s permission does not change the rule.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 52",
     curriculumArea: "safe-driving",
     studyTopic: "ca-126",
@@ -2198,11 +2198,11 @@ window.DMV_QUESTIONS = [
     id: "ca-127",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "While maintaining full control of the vehicle, how much space should you leave between your breastbone and the steering wheel airbag?",
+    prompt: "If you can still control the car, what minimum distance should you keep between your breastbone and the steering wheel airbag?",
     choices: [
-      "At least 10 inches.",
-      "No more than 4 inches.",
-      "About 2 inches."
+      "10 inches.",
+      "6 inches.",
+      "8 inches."
     ],
     correctIndex: 0,
     explanation: "Sit at least 10 inches from the steering wheel airbag if you can maintain full control. If you cannot safely sit that far away, consult the vehicle dealer or manufacturer about adjustments.",
@@ -2217,14 +2217,14 @@ window.DMV_QUESTIONS = [
     id: "ca-128",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "How should you position and move your hands with hand-to-hand (push/pull) steering?",
+    prompt: "How should you use your hands when steering with the push-pull method?",
     choices: [
-      "Start at 9 and 3 or 8 and 4 o’clock, and do not cross your hands over the middle of the wheel.",
-      "Start at 12 and 6 o’clock and cross your hands over the center on every turn.",
-      "Keep one hand at 12 o’clock for all forward driving."
+      "Start at 9 and 3 and keep each hand on its side.",
+      "Start at 9 and 3 and cross your hands as you turn.",
+      "Start at 10 and 2 and reach across the wheel."
     ],
     correctIndex: 0,
-    explanation: "The hand-to-hand method starts at 9 and 3 or 8 and 4 o’clock. Do not cross your hands over the middle of the wheel; keep the hands in these positions even when turning.",
+    explanation: "For push-pull steering, start at 9 and 3 or 8 and 4 o’clock. Keep each hand on its side of the wheel as you turn.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 9",
     curriculumArea: "safe-driving",
     studyTopic: "ca-128",
@@ -2236,11 +2236,11 @@ window.DMV_QUESTIONS = [
     id: "ca-129",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "If you move to a new home address, you must notify the California DMV within:",
+    prompt: "How soon must you notify DMV after changing your home address?",
     choices: [
-      "5 days.",
-      "10 days.",
-      "30 days."
+      "Within 5 days.",
+      "Within 10 days.",
+      "Within 30 days."
     ],
     correctIndex: 1,
     explanation: "California law requires notifying the DMV within 10 days of changing your residential or mailing address.",
@@ -2255,7 +2255,7 @@ window.DMV_QUESTIONS = [
     id: "ca-130",
     officialSample: false,
     category: "Teen Permit & Alcohol/Drugs",
-    prompt: "Before scheduling a behind-the-wheel test while still under 18, how long must you have held an instruction permit from California or another state?",
+    prompt: "You are under 18. How long must you hold an instruction permit before scheduling your driving test?",
     choices: [
       "At least 3 months.",
       "At least 6 months.",
@@ -2275,11 +2275,11 @@ window.DMV_QUESTIONS = [
     id: "ca-131",
     officialSample: false,
     category: "Teen Permit & Alcohol/Drugs",
-    prompt: "How many hours of supervised driving practice must a minor under 18 complete before applying for a provisional driver's license?",
+    prompt: "What is the minimum supervised driving practice required for a provisional license before age 18?",
     choices: [
-      "25 hours, including 5 hours at night.",
-      "50 hours, including at least 10 hours at night.",
-      "100 hours, including 20 hours on freeways."
+      "40 hours, including 10 hours at night.",
+      "50 hours, including 10 hours at night.",
+      "50 hours, including 15 hours at night."
     ],
     correctIndex: 1,
     explanation: "Complete at least 50 hours of practice with a California-licensed driver who is at least 25 years old. At least 10 hours must be at night.",
@@ -2295,11 +2295,11 @@ window.DMV_QUESTIONS = [
     id: "ca-132",
     officialSample: false,
     category: "Teen Permit & Alcohol/Drugs",
-    prompt: "A minor with a validated instruction permit is practicing with a 25-year-old adult. What must be true of that adult?",
+    prompt: "You are 16 and have a validated permit. Which 25-year-old may supervise your driving practice?",
     choices: [
-      "They must hold a valid California driver’s license and sit close enough to take control if needed.",
-      "They may hold only an instruction permit if they have driven for six months.",
-      "They may supervise from the back seat if they can give directions."
+      "A California-licensed driver seated beside you.",
+      "A California-licensed driver seated behind you.",
+      "A driver seated beside you with only a Nevada license."
     ],
     correctIndex: 0,
     explanation: "For ordinary supervised permit practice, the handbook requires a California-licensed adult at least 25 years old for a minor, seated close enough to take control. A permit does not authorize driving alone.",
@@ -2315,14 +2315,14 @@ window.DMV_QUESTIONS = [
     id: "ca-133",
     officialSample: false,
     category: "Teen Permit & Alcohol/Drugs",
-    prompt: "A 16-year-old provisional driver has no written exception and wants to transport an 18-year-old friend. Which person riding along meets the handbook’s adult-accompaniment rule?",
+    prompt: "You are 16, licensed for three months and want to drive an 18-year-old friend. Without a written exception, which neighbor can supervise you?",
     choices: [
-      "Another 18-year-old friend with a provisional license.",
-      "A California-licensed driver who is at least 25 years old.",
-      "An unlicensed adult who is 30 years old."
+      "A 21-year-old neighbor with a California license.",
+      "A 25-year-old neighbor with a California license.",
+      "A 25-year-old neighbor with an instruction permit."
     ],
     correctIndex: 1,
-    explanation: "For passengers under 20, the handbook permits accompaniment by a parent, guardian, or another California-licensed driver who is at least 25. In this scenario, the 25-or-older California-licensed driver qualifies.",
+    explanation: "During the first 12 months while you are under 18, carrying a passenger under 20 generally requires a parent, guardian or another California-licensed driver age 25 or older. The licensed 25-year-old meets this rule.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 4",
     curriculumArea: "teen-rules",
     studyTopic: "ca-133",
@@ -2335,14 +2335,14 @@ window.DMV_QUESTIONS = [
     id: "ca-134",
     officialSample: false,
     category: "Teen Permit & Alcohol/Drugs",
-    prompt: "A driver under 18 has hands-free equipment. What does the handbook say about phone calls and texts while driving?",
+    prompt: "You are 17 and have a hands-free phone. When may you use it while driving?",
     choices: [
-      "Do not answer calls or send or respond to texts; a call for emergency assistance is allowed.",
-      "Hands-free equipment permits routine calls and texts.",
-      "Routine texts are allowed while stopped at a red traffic light."
+      "To call for emergency help.",
+      "To answer a parent’s call.",
+      "To reply to a text by voice."
     ],
     correctIndex: 0,
-    explanation: "The minor rule prohibits using a phone or wireless device to answer calls and send or respond to texts while driving. It does not list hands-free equipment as an exception. It expressly permits a call for emergency assistance.",
+    explanation: "Drivers under 18 may call for emergency assistance. Even with hands-free equipment, they may not answer routine calls or send or reply to texts while driving.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 71",
     curriculumArea: "teen-rules",
     studyTopic: "ca-134",
@@ -2355,14 +2355,14 @@ window.DMV_QUESTIONS = [
     id: "ca-135",
     officialSample: false,
     category: "Teen Permit & Alcohol/Drugs",
-    prompt: "At what BAC is driving illegal for someone under 21, or for a driver of any age on DUI probation?",
+    prompt: "What blood alcohol concentration (BAC) limit applies to drivers under 21 and drivers on DUI probation?",
     choices: [
-      "0.01% or higher.",
-      "0.04% or higher.",
-      "0.08% or higher."
+      "0.01%.",
+      "0.04%.",
+      "0.08%."
     ],
     correctIndex: 0,
-    explanation: "The handbook gives 0.01% or higher for drivers under 21 and, separately, for a driver of any age on DUI probation. The ordinary adult BAC threshold does not replace either lower threshold.",
+    explanation: "Driving with a BAC of 0.01% or higher is illegal if you are under 21. The same threshold applies at any age on DUI probation.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 73",
     curriculumArea: "alcohol-drugs",
     studyTopic: "ca-135",
@@ -2374,11 +2374,11 @@ window.DMV_QUESTIONS = [
     id: "ca-136",
     officialSample: false,
     category: "Teen Permit & Alcohol/Drugs",
-    prompt: "A 30-year-old is driving an ordinary passenger car for personal use, is not carrying a passenger for hire, and is not on DUI probation. At what BAC is driving illegal?",
+    prompt: "You are 30, driving your own car alone and not on DUI probation. What is the blood alcohol concentration (BAC) limit?",
     choices: [
-      "0.05% or higher.",
-      "0.08% or higher.",
-      "0.10% or higher."
+      "0.05%.",
+      "0.08%.",
+      "0.10%."
     ],
     correctIndex: 1,
     explanation: "The ordinary adult threshold is 0.08% or higher. The handbook lists lower thresholds for drivers under 21, DUI probation, commercial-license-required vehicles, and carrying a passenger for hire. Impairment can also lead to DUI consequences below the numerical limit.",
@@ -2393,11 +2393,11 @@ window.DMV_QUESTIONS = [
     id: "ca-137",
     officialSample: false,
     category: "Teen Permit & Alcohol/Drugs",
-    prompt: "What does the handbook say can happen if you refuse a required DUI chemical test?",
+    prompt: "What can DMV do if you refuse a required chemical test after a DUI arrest?",
     choices: [
-      "DMV will suspend or revoke your driving privilege.",
-      "The officer must let you continue driving without consequences.",
-      "A completed preliminary breath test always removes any further testing requirement."
+      "Suspend or revoke your driving privilege.",
+      "Restrict you to driving during daylight hours.",
+      "Allow you to drive until your license expires."
     ],
     correctIndex: 0,
     explanation: "Driving in California includes consent to DUI chemical testing as described in the handbook. A preliminary alcohol screening or breath test may still be followed by blood or urine testing for drugs. Refusal can result in DMV suspension or revocation.",
@@ -2412,14 +2412,14 @@ window.DMV_QUESTIONS = [
     id: "ca-138",
     officialSample: false,
     category: "Teen Permit & Alcohol/Drugs",
-    prompt: "Does legal purchase of cannabis or medication—including alcohol-containing cough syrup—make impaired driving acceptable?",
+    prompt: "A medicine you bought legally impairs your driving. Which statement is true?",
     choices: [
-      "No; driving under the influence of alcohol or any drug that affects safe driving is illegal.",
-      "Yes; only illegally obtained substances can lead to DUI.",
-      "Yes; nonprescription medicines are exempt from DUI rules."
+      "You can be charged with driving under the influence.",
+      "You may drive if you took the recommended dose.",
+      "You may drive if you bought it without a prescription."
     ],
     correctIndex: 0,
-    explanation: "DUI rules apply to alcohol in any form, including cough syrup, and to impairing drugs including cannabis, prescriptions and over-the-counter medicines. Buying a substance legally does not make driving under its influence acceptable.",
+    explanation: "DUI laws cover drugs and alcohol that impair driving, including cannabis, prescriptions, over-the-counter medicines and alcohol in cough syrup. A legal purchase does not make impaired driving lawful.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 72",
     curriculumArea: "alcohol-drugs",
     studyTopic: "ca-138",
@@ -2431,11 +2431,11 @@ window.DMV_QUESTIONS = [
     id: "ca-139",
     officialSample: true,
     category: "Teen Permit & Alcohol/Drugs",
-    prompt: "A driver age 21 or older is transporting an opened container of alcohol in an ordinary passenger car. Where must it be kept?",
+    prompt: "You are over 21 and carrying an opened bottle of wine in your car. Where may you keep it?",
     choices: [
-      "On the front passenger seat if it is below the window.",
-      "In the trunk or another area not normally occupied by passengers.",
-      "In the closed glove compartment."
+      "In a locked glove compartment.",
+      "In the trunk of the car.",
+      "In a bag under the rear seat."
     ],
     correctIndex: 1,
     explanation: "Keep an opened alcohol container in the trunk or another area where passengers do not sit. The glove compartment is not allowed. Never drink alcohol or use cannabis while driving.",
@@ -2450,14 +2450,14 @@ window.DMV_QUESTIONS = [
     id: "ca-140",
     officialSample: false,
     category: "Teen Permit & Alcohol/Drugs",
-    prompt: "For an adult driver, which point totals may lead to DMV license suspension under the handbook’s negligent-driver rules?",
+    prompt: "What is the minimum number of points in 12 months that can lead to a negligent-driver suspension for an adult?",
     choices: [
-      "4 points in 12 months (or 6 in 24 months, or 8 in 36 months).",
-      "10 points in 12 months.",
-      "2 points in 36 months."
+      "4 points.",
+      "6 points.",
+      "8 points."
     ],
     correctIndex: 0,
-    explanation: "For an adult, the handbook lists 4 points in 12 months,6 in 24 months, or 8 in 36 months as totals at which the license may be suspended. DMV notifies drivers of action and their right to a hearing; minors have separate stricter collision/conviction rules.",
+    explanation: "DMV may suspend an adult’s license for 4 points in 12 months, 6 in 24 months or 8 in 36 months. DMV gives notice of its action and the right to a hearing. Minors have separate, stricter rules for collisions and convictions.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 54",
     curriculumArea: "safe-driving",
     studyTopic: "ca-140",
@@ -2469,14 +2469,14 @@ window.DMV_QUESTIONS = [
     id: "ca-141",
     officialSample: false,
     category: "Teen Permit & Alcohol/Drugs",
-    prompt: "Within the first 12 months of a provisional license, a minor has two at-fault collisions, two traffic violation convictions, or one of each. What restriction does the handbook describe?",
+    prompt: "In your first year as a minor driver, you have one at-fault collision and one traffic conviction. What restriction applies?",
     choices: [
-      "For 30 days, driving is allowed only with a licensed adult at least 25 years old riding along.",
-      "The minor may continue driving alone if both events were minor.",
-      "Only a warning is given until there have been four events."
+      "30 days of supervision by a licensed adult age 25 or older.",
+      "60 days of supervision by a licensed adult age 18 or older.",
+      "90 days of supervision by a licensed adult age 21 or older."
     ],
     correctIndex: 0,
-    explanation: "Two qualifying collisions or convictions, or one of each, trigger a 30-day supervised-driving restriction. Three qualifying events bring a six-month suspension and one year of probation. These are event counts, not a count of NOTS points.",
+    explanation: "Two at-fault collisions, two traffic convictions or one of each in the first 12 months mean you can drive for 30 days only with a licensed adult age 25 or older. Three such events bring a six-month suspension and one year of probation. DMV counts these events separately from point totals.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 55",
     curriculumArea: "teen-rules",
     studyTopic: "ca-141",
@@ -2489,11 +2489,11 @@ window.DMV_QUESTIONS = [
     id: "ca-142",
     officialSample: false,
     category: "Teen Permit & Alcohol/Drugs",
-    prompt: "How long does a DUI conviction remain on a California driver’s record?",
+    prompt: "How long does a DUI conviction stay on your California driving record?",
     choices: [
       "10 years.",
       "3 years.",
-      "5 years."
+      "7 years."
     ],
     correctIndex: 0,
     explanation: "DUI convictions remain on your driving record for 10 years. Another DUI during that period can bring an additional penalty.",
@@ -2508,11 +2508,11 @@ window.DMV_QUESTIONS = [
     id: "ca-143",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "If you are pulled over by a law enforcement officer, what should you do?",
+    prompt: "You pull over for a traffic stop. While the officer approaches, what should you do?",
     choices: [
-      "Exit your vehicle immediately and walk back to the patrol car.",
-      "Signal, pull safely to the right shoulder, turn off your radio, roll down your window, keep your hands in clear view, and stay inside unless directed otherwise.",
-      "Reach quickly into the glove box before the officer approaches."
+      "Reach into the glove compartment for your registration.",
+      "Stay in the vehicle with your hands in plain sight.",
+      "Step out of the vehicle with your license in hand."
     ],
     correctIndex: 1,
     explanation: "Signal right, pull completely onto the right shoulder, turn off your radio, roll down your window, keep your hands in clear view, and remain inside your vehicle unless directed to get out by the officer.",
@@ -2527,11 +2527,11 @@ window.DMV_QUESTIONS = [
     id: "ca-144",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "Which documents must the driver produce when stopped by law enforcement?",
+    prompt: "What documents must you show an officer during a traffic stop?",
     choices: [
-      "A driver’s license, proof of insurance, and vehicle registration.",
-      "A birth certificate and vehicle title.",
-      "Only a driver’s license."
+      "Your license, registration and proof of insurance.",
+      "Your license, vehicle title and proof of insurance.",
+      "Your license, registration and smog certificate."
     ],
     correctIndex: 0,
     explanation: "The driver of a stopped vehicle must produce a driver’s license, proof of insurance, and vehicle registration when stopped by law enforcement.",
@@ -2546,11 +2546,11 @@ window.DMV_QUESTIONS = [
     id: "ca-145",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "A light rail vehicle is approaching while you plan to turn across its tracks. What should you do?",
+    prompt: "You plan to turn across light rail tracks and see a train approaching. What should you do?",
     choices: [
-      "Turn quickly because trains can stop as quickly as cars.",
-      "Wait; never turn in front of an approaching light rail vehicle, and obey the traffic signal.",
-      "Sound your horn and require the train to yield to you."
+      "Turn ahead of it if your traffic light is green.",
+      "Wait for it to pass and obey the traffic signal.",
+      "Turn ahead of it if you can clear the tracks in time."
     ],
     correctIndex: 1,
     explanation: "Do not turn in front of an approaching light rail vehicle. Check for trains before crossing the tracks and obey signals. Light rail vehicles have the same rights and responsibilities on public roads as other vehicles.",
@@ -2565,11 +2565,11 @@ window.DMV_QUESTIONS = [
     id: "ca-146",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "What will DMV do if you are convicted of hit-and-run or reckless driving that resulted in injury?",
+    prompt: "What will DMV do if you are convicted of hit-and-run or reckless driving that caused an injury?",
     choices: [
       "Revoke your driving privilege.",
-      "Remove the conviction after you pay a fine.",
-      "Allow unrestricted driving as long as you have insurance."
+      "Restrict your driving to work trips.",
+      "Place you on a warning period."
     ],
     correctIndex: 0,
     explanation: "The handbook states that DMV will revoke your driving privilege for a conviction of hit-and-run or reckless driving resulting in injury. Do not assume paying a fine preserves your license.",
@@ -2584,14 +2584,14 @@ window.DMV_QUESTIONS = [
     id: "ca-147",
     officialSample: false,
     category: "Right-of-Way & Turns",
-    prompt: "Unless signs or arrows direct otherwise, where should a left turn onto a two-way street finish, whether you started on a one-way or two-way street?",
+    prompt: "You turn left onto a two-way street. Unless signs or arrows direct you otherwise, which lane should you enter?",
     choices: [
-      "In the left lane closest to the middle of the street going in your direction.",
-      "Only in the far-right lane closest to the curb.",
-      "In the center two-way left-turn lane."
+      "In the lane nearest the centerline.",
+      "In the lane nearest the right curb.",
+      "In any open lane in your direction."
     ],
     correctIndex: 0,
-    explanation: "For either origin, end in the left lane nearest the middle of the two-way destination street in your direction. Start from the proper left-turn lane: nearest the middle on a two-way approach, or the far-left lane on a one-way approach. Signs or arrows may permit additional turn lanes.",
+    explanation: "Finish in the left lane nearest the centerline going in your direction. Start next to the centerline on a two-way street or in the far-left lane on a one-way street. Signs or arrows may allow additional lanes.",
     source: "CA Driver’s Handbook (rev. 6/2025) · pp. 19, 21",
     curriculumArea: "lanes-passing",
     studyTopic: "ca-147",
@@ -2603,11 +2603,11 @@ window.DMV_QUESTIONS = [
     id: "ca-148",
     officialSample: false,
     category: "Parking & Speed Limits",
-    prompt: "What does a single broken WHITE line between lanes of traffic mean?",
+    prompt: "What does a broken white line between two traffic lanes mean?",
     choices: [
-      "Traffic on both sides moves in opposite directions.",
-      "Traffic moves in the same direction, and you may change lanes when safe.",
-      "Changing lanes is strictly prohibited."
+      "Traffic moves in opposite directions and passing is allowed.",
+      "Traffic moves in the same direction and you may change lanes when safe.",
+      "Traffic moves in the same direction and you may cross only to exit."
     ],
     correctIndex: 1,
     explanation: "White lines separate traffic moving in the same direction. Broken white lines mean you may cross them to change lanes when safe.",
@@ -2622,14 +2622,14 @@ window.DMV_QUESTIONS = [
     id: "ca-150",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "If you see a pedestrian or bicyclist crossing at an intersection while you are making a right turn on a green light, you must:",
+    prompt: "You have a green light and want to turn right. A bicyclist beside you is going straight through the intersection. What must you do?",
     choices: [
-      "Sound your horn and turn before they reach the center of the street.",
-      "Yield the right-of-way and wait until the pedestrian or bicyclist is safely out of your path.",
-      "Turn into the far left lane to get around them."
+      "Turn first if you signaled before the bicyclist reached you.",
+      "Yield until the bicyclist has cleared your path.",
+      "Turn first if the bicyclist is outside the marked bike lane."
     ],
     correctIndex: 1,
-    explanation: "Even on a green light, turning drivers must always yield to pedestrians in crosswalks and bicyclists riding straight through the intersection.",
+    explanation: "Even with a green light, you must yield to pedestrians crossing the street and bicyclists riding straight through the intersection. Wait until they are safely out of your path.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 39",
     curriculumArea: "right-of-way",
     studyTopic: "ca-150",
@@ -2641,11 +2641,11 @@ window.DMV_QUESTIONS = [
     id: "ca-151",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Your right wheels drift off the pavement. Why should you avoid jerking the steering wheel back toward the road?",
+    prompt: "Your right wheels drift onto the shoulder. Why should you avoid steering sharply back onto the pavement?",
     choices: [
-      "A forceful turn could send your vehicle into oncoming traffic.",
-      "A sharp turn always keeps the vehicle on the shoulder.",
-      "Accelerating first makes a sharp turn safe."
+      "You could cross into oncoming traffic.",
+      "You could lock the brakes on one side.",
+      "You could disable the power steering."
     ],
     correctIndex: 0,
     explanation: "A sudden, forceful steering correction can carry you across the roadway. Grip the wheel, ease off the accelerator, brake gently, and check traffic before carefully returning.",
@@ -2660,11 +2660,11 @@ window.DMV_QUESTIONS = [
     id: "ca-152",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Your vehicle has four-wheel ABS and enters a locked-wheel skid. What does the handbook tell you to do?",
+    prompt: "Your vehicle has four-wheel antilock brakes (ABS). How should you brake in a locked-wheel skid?",
     choices: [
-      "Quickly pump the brake pedal.",
-      "Apply firm pressure to the brake pedal.",
-      "Turn off the engine before braking again."
+      "Pump the brake pedal quickly.",
+      "Press firmly on the brake pedal.",
+      "Release the pedal each time it pulses."
     ],
     correctIndex: 1,
     explanation: "Four-wheel ABS requires firm brake-pedal pressure in this situation. Do not substitute the pumping technique described for a vehicle without ABS.",
@@ -2679,14 +2679,14 @@ window.DMV_QUESTIONS = [
     id: "ca-153",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Your vehicle has no ABS and begins to skid while braking. What should you do?",
+    prompt: "Your car has no antilock brakes (ABS) and starts to skid as you brake. What should you do?",
     choices: [
-      "Keep maximum pressure on the brake pedal continuously.",
-      "Use the accelerator to unlock the wheels.",
-      "Quickly pump the brakes until you reach a safe speed."
+      "Keep steady pressure on the brake pedal.",
+      "Apply the parking brake gradually.",
+      "Pump the brakes quickly until you slow down."
     ],
     correctIndex: 2,
-    explanation: "The handbook distinguishes vehicles without ABS from those with four-wheel ABS. For a skid in a non-ABS vehicle, it describes quickly pumping the brakes until the speed is safe.",
+    explanation: "Without ABS, pump the brakes quickly until you reach a safe speed. With four-wheel ABS, apply firm pressure instead.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 61",
     studyTopic: "ca-153",
     curriculumArea: "emergencies",
@@ -2698,14 +2698,14 @@ window.DMV_QUESTIONS = [
     id: "ca-154",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Your brakes are wet. What method does the handbook describe for drying them?",
+    prompt: "How can you dry wet brakes while driving?",
     choices: [
-      "Lightly press the accelerator and brake pedals together only until the brakes dry.",
-      "Drive at freeway speed without touching the brake.",
-      "Set the parking brake firmly while continuing at normal speed."
+      "Press the gas and brake pedals lightly together.",
+      "Pump the brake pedal firmly several times.",
+      "Alternate between pressing the gas and the brake."
     ],
     correctIndex: 0,
-    explanation: "The handbook describes light pressure on both pedals to dry wet brakes. Stop this action once the brakes are dry.",
+    explanation: "Use light pressure on both the accelerator and brake pedals at the same time. Stop once the brakes are dry.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 61",
     studyTopic: "ca-154",
     curriculumArea: "emergencies",
@@ -2717,14 +2717,14 @@ window.DMV_QUESTIONS = [
     id: "ca-155",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "You press the brake and the pedal sinks to the floor. What immediate response does the handbook describe?",
+    prompt: "Your brake pedal sinks to the floor. What should you try first?",
     choices: [
-      "Hold the accelerator down to restore brake pressure.",
-      "Quickly pump the brakes by gently applying and releasing pedal pressure.",
-      "Shift into park while the vehicle is moving."
+      "Hold the pedal firmly against the floor.",
+      "Pump the pedal quickly with gentle pressure.",
+      "Release the pedal and coast in neutral."
     ],
     correctIndex: 1,
-    explanation: "If the brake pedal sinks to the floor, the handbook says to quickly pump the brakes by gently applying and releasing pressure on the pedal.",
+    explanation: "Quickly pump the brakes by gently pressing and releasing the pedal if it sinks to the floor.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 61",
     studyTopic: "ca-155",
     curriculumArea: "emergencies",
@@ -2736,14 +2736,14 @@ window.DMV_QUESTIONS = [
     id: "ca-156",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "You are stuck in snow and trying to move your vehicle free. How should you use the accelerator?",
+    prompt: "Your vehicle is stuck in snow. How should you use the gas pedal as you try to get free?",
     choices: [
-      "Hold it to the floor until the tires dig down.",
-      "Spin the wheels while a passenger places branches beneath them.",
-      "Gently, while avoiding spinning the wheels."
+      "Press it firmly to spin the tires briefly.",
+      "Press it in quick bursts to build speed.",
+      "Press it gently to avoid spinning the tires."
     ],
     correctIndex: 2,
-    explanation: "Gentle acceleration helps the tires regain traction; spinning them can keep the vehicle stuck. The handbook describes slowly rocking forward and backward, placing traction material under tires only while stopped.",
+    explanation: "Gentle acceleration helps the tires regain traction. Rock the car slowly forward and backward. Only put traction material under the tires while the car is stopped.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 62",
     studyTopic: "ca-156",
     curriculumArea: "emergencies",
@@ -2755,11 +2755,11 @@ window.DMV_QUESTIONS = [
     id: "ca-157",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "A road ahead is flooded and you cannot tell how deep the water is. What is the best choice?",
+    prompt: "The road ahead is flooded and you cannot tell how deep the water is. What is the safest choice?",
     choices: [
-      "Find another route.",
-      "Follow a large vehicle closely through the water.",
-      "Enter quickly so momentum carries you across."
+      "Turn back and take another route.",
+      "Follow a larger vehicle across.",
+      "Drive along the center of the road."
     ],
     correctIndex: 0,
     explanation: "Water depth and hidden hazards cannot reliably be judged by looking. Floodwater can sweep a vehicle away, conceal road damage, or cause vehicle malfunction.",
@@ -2774,14 +2774,14 @@ window.DMV_QUESTIONS = [
     id: "ca-158",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "After driving through water on a flooded road, what should you check?",
+    prompt: "What should you test as soon as you have driven through water on a flooded road?",
     choices: [
-      "Whether cruise control will hold a higher speed.",
-      "Test that your brakes work correctly.",
-      "Whether the horn sounds louder than before."
+      "Your steering response.",
+      "Your braking ability.",
+      "Your tire pressure."
     ],
     correctIndex: 1,
-    explanation: "Water can affect braking. After getting through the water, check brake operation rather than assuming it is unchanged.",
+    explanation: "Water can reduce braking power. Test your brakes as soon as you are through the water to make sure they work properly.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 63",
     studyTopic: "ca-158",
     curriculumArea: "emergencies",
@@ -2793,11 +2793,11 @@ window.DMV_QUESTIONS = [
     id: "ca-159",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Strong, unpredictable wind gusts are hitting your vehicle. How should you handle cruise control?",
+    prompt: "What should you do with cruise control when strong gusts of wind hit your car?",
     choices: [
-      "Use it to prevent any change in speed during gusts.",
-      "Set it above the speed limit to reduce time in the wind.",
-      "Leave it off so you control the accelerator."
+      "Set it just below the speed limit.",
+      "Use it to hold a steady speed.",
+      "Turn it off and control your speed."
     ],
     correctIndex: 2,
     explanation: "Keeping cruise control off leaves control of the accelerator with you during a gust. Slow down, hold the wheel firmly, and consider waiting out dangerous winds.",
@@ -2812,11 +2812,11 @@ window.DMV_QUESTIONS = [
     id: "ca-160",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Fog becomes too thick for you to drive safely. What should you do?",
+    prompt: "Fog is too thick to drive safely. What should you do if there is a safe place to pull off the road?",
     choices: [
-      "Consider pulling off the road, activate emergency flashers, and wait for improvement.",
-      "Stop in the travel lane and turn off all lights.",
-      "Follow the taillights ahead more closely."
+      "Pull off, turn on your flashers and wait.",
+      "Follow the taillights ahead at a lower speed.",
+      "Stop in your lane with your flashers on."
     ],
     correctIndex: 0,
     explanation: "When visibility is no longer adequate for safe driving, consider leaving the road and waiting with emergency flashers on. Do not stop in a travel lane or use another vehicle’s lights as a substitute for visibility.",
@@ -2831,11 +2831,11 @@ window.DMV_QUESTIONS = [
     id: "ca-161",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "A patrol vehicle with emergency lights is weaving slowly across freeway lanes to create a traffic break. How should you respond?",
+    prompt: "A patrol car with flashing lights is weaving slowly across freeway lanes to create a traffic break. What should you do?",
     choices: [
-      "Turn on flashers, gradually match its slower speed, stay back, and do not pass.",
-      "Brake hard immediately and use the shoulder to get ahead.",
-      "Pass whenever a lane beside the patrol vehicle appears open."
+      "Turn on your flashers, slow gradually and stay behind it.",
+      "Move to the right shoulder and wait for the officer to pass.",
+      "Slow down and pass when the officer moves out of your lane."
     ],
     correctIndex: 0,
     explanation: "Turn on emergency flashers, slowly decrease speed to match the officer and keep a safe distance. Do not pass. Resume normal speed only after the officer turns off the emergency lights and traffic conditions permit it. Avoid sudden braking unless needed to prevent a collision.",
@@ -2850,11 +2850,11 @@ window.DMV_QUESTIONS = [
     id: "ca-163",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Your disabled vehicle is safely on a freeway’s right shoulder with adequate space. What is the handbook’s waiting and necessary-exit advice?",
+    prompt: "Your car breaks down on a wide freeway shoulder on the right. If it is safe to stay inside, how should you wait for help?",
     choices: [
-      "Wait inside with your seat belt on; if you must get out, use the right side away from traffic.",
-      "Wait behind the car in the nearest traffic lane and exit through the driver’s door.",
-      "Always stand beside the driver’s door, even when there is safe room inside."
+      "Stay in the car with your seat belt fastened.",
+      "Stand behind the car facing oncoming traffic.",
+      "Sit in the car with the driver’s door open."
     ],
     correctIndex: 0,
     explanation: "When it is safe to remain, stay belted inside until help arrives. If you must leave or return, use the right side away from traffic. Insufficient shoulder space or a safer area away from freeway lanes can make leaving the vehicle safer.",
@@ -2869,11 +2869,11 @@ window.DMV_QUESTIONS = [
     id: "ca-165",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Your vehicle stalls on railroad tracks as a train approaches with warning lights flashing. After exiting immediately, where should you run?",
+    prompt: "Your car stalls on railroad tracks as a train approaches and warning lights flash. After getting out immediately, which way should you run?",
     choices: [
-      "Along the tracks in the same direction the train is traveling.",
-      "Remain directly beside the vehicle until the train stops.",
-      "Diagonally away from the tracks toward the direction the train is coming from."
+      "Away from the tracks in the direction the train is moving.",
+      "Along the tracks in the direction the train is moving.",
+      "Diagonally away from the tracks toward the approaching train."
     ],
     correctIndex: 2,
     explanation: "Leaving the vehicle is the immediate priority. Moving diagonally away from the tracks toward the approaching train’s direction helps you avoid the area where collision debris may travel.",
@@ -2888,11 +2888,11 @@ window.DMV_QUESTIONS = [
     id: "ca-166",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Your vehicle is blocking railroad tracks, but no train is visible and warning lights are not flashing. After exiting, what should you do?",
+    prompt: "Your car stalls on railroad tracks. No train is in sight and no lights are flashing. After everyone gets out, whom should you call first?",
     choices: [
-      "Call the railroad number on the crossing post or control box, give the crossing number if posted, report the blocked track, then call 911.",
-      "Wait inside until the warning lights begin flashing.",
-      "Ask another driver to push you without notifying the railroad."
+      "The railroad at the number posted at the crossing.",
+      "A towing service that can clear the crossing.",
+      "The local police department’s nonemergency line."
     ],
     correctIndex: 0,
     explanation: "Notify the railroad so it can address a vehicle blocking its tracks, even when no train is visible. Supply the crossing number when posted, tell them a vehicle is on the tracks, and call 911.",
@@ -2907,11 +2907,11 @@ window.DMV_QUESTIONS = [
     id: "ca-167",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "In extreme heat, what does the handbook recommend to reduce overheating risk?",
+    prompt: "How can you help prevent your engine from overheating in extreme heat?",
     choices: [
-      "Drive at high speed for a long period.",
+      "Keep the air conditioner on and drive at a steady high speed.",
       "Turn off the air conditioner and watch the temperature gauge.",
-      "Ignore the temperature gauge if the vehicle still moves."
+      "Set the air conditioner to low and drive in a lower gear."
     ],
     correctIndex: 1,
     explanation: "In extreme heat, monitor the temperature gauge, avoid prolonged high-speed driving, and turn off the air conditioner. Consult the vehicle owner’s manual for vehicle-specific instructions.",
@@ -2926,11 +2926,11 @@ window.DMV_QUESTIONS = [
     id: "ca-168",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Why must you never start a gas-powered vehicle in a garage with the door closed?",
+    prompt: "Why should you never start a gasoline engine in a garage with the door closed?",
     choices: [
-      "The closed garage makes the brakes stop working immediately.",
-      "Carbon monoxide is safe as long as you cannot smell it.",
-      "The exhaust releases deadly, odorless carbon monoxide."
+      "The engine can overheat before the fan starts.",
+      "Fuel vapor can prevent the engine from idling.",
+      "Deadly carbon monoxide can build up without an odor."
     ],
     correctIndex: 2,
     explanation: "You cannot rely on smell to warn you about carbon monoxide. A running gas-powered vehicle can release this deadly gas into an enclosed garage.",
@@ -2945,11 +2945,11 @@ window.DMV_QUESTIONS = [
     id: "ca-170",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "A blind pedestrian pulls in their cane and steps away from the intersection. What does this gesture usually mean?",
+    prompt: "A blind pedestrian pulls in their cane and steps back from the intersection. What does this usually mean?",
     choices: [
-      "They are asking you to sound your horn.",
-      "You may go if it is otherwise safe.",
-      "They are starting to cross directly in front of you."
+      "They want you to tap your horn.",
+      "You may go if the way is clear.",
+      "They are about to start crossing."
     ],
     correctIndex: 1,
     explanation: "Retracting the cane and stepping away usually signals that the pedestrian is not proceeding into the intersection. Continue to check for other people and traffic before moving.",
@@ -2964,14 +2964,14 @@ window.DMV_QUESTIONS = [
     id: "ca-171",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "A vehicle in the next lane is stopped at a crosswalk and blocks your view. What should you do?",
+    prompt: "A car in the next lane has stopped at a crosswalk and blocks your view. What should you do?",
     choices: [
-      "Pass slowly because its driver has already checked for pedestrians.",
-      "Sound your horn and pass without stopping.",
-      "Do not pass it; a pedestrian may be crossing out of your view."
+      "Pass slowly if the traffic light is green.",
+      "Pass if the crosswalk looks clear on your side.",
+      "Stop behind the crosswalk without passing."
     ],
     correctIndex: 2,
-    explanation: "The stopped vehicle may hide a pedestrian from your view. Passing it at the crosswalk could put you directly in that pedestrian’s path.",
+    explanation: "Do not pass a vehicle stopped at a crosswalk. It may hide a pedestrian about to step into your lane.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 41",
     studyTopic: "ca-171",
     curriculumArea: "sharing-road",
@@ -2983,11 +2983,11 @@ window.DMV_QUESTIONS = [
     id: "ca-173",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "A marked safety zone for waiting transit passengers is empty. May you drive through it?",
+    prompt: "When may you drive through a marked safety zone for transit passengers?",
     choices: [
-      "Yes, if no bus is currently stopped.",
-      "No; do not drive through a safety zone under any condition.",
-      "Yes, to pass a vehicle waiting to turn left."
+      "When no passengers are waiting.",
+      "Under no circumstances.",
+      "When the streetcar has left."
     ],
     correctIndex: 1,
     explanation: "A transit safety zone is reserved for pedestrians waiting for buses, streetcars, or trolleys. Its protection does not disappear when it looks empty.",
@@ -3002,10 +3002,10 @@ window.DMV_QUESTIONS = [
     id: "ca-174",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "A streetcar is stopped at a safety zone. If passing is otherwise allowed, what is the maximum passing speed?",
+    prompt: "You may legally pass a streetcar stopped at a safety zone. What is the maximum speed as you pass?",
     choices: [
       "25 mph.",
-      "The normal posted speed without reduction.",
+      "15 mph.",
       "10 mph."
     ],
     correctIndex: 2,
@@ -3021,11 +3021,11 @@ window.DMV_QUESTIONS = [
     id: "ca-175",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "On a one-way street, may you pass a streetcar on its left if the maneuver is otherwise safe and lawful?",
+    prompt: "When may you pass a streetcar on the left if there is room on its right and no officer directing traffic?",
     choices: [
-      "Yes; a one-way street is an exception to the usual prohibition on passing a streetcar on the left.",
-      "No; passing a streetcar on the left is forbidden in every situation.",
-      "Only if you drive through the passenger safety zone."
+      "On a one-way street.",
+      "On a two-way road at a stop.",
+      "On a two-way road at a light."
     ],
     correctIndex: 0,
     explanation: "The handbook normally prohibits passing a streetcar on the left. A one-way street, insufficient room on the right because of track placement, or an officer’s direction can create an exception.",
@@ -3040,11 +3040,11 @@ window.DMV_QUESTIONS = [
     id: "ca-176",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "You want to pass a motorcycle traveling in your lane. What should you do?",
+    prompt: "A motorcycle is traveling ahead of you in your lane. How should you pass?",
     choices: [
-      "Squeeze alongside it in the same lane.",
-      "Use another lane when passing is safe; do not pass it within the same lane.",
-      "Honk to require it to ride on the shoulder."
+      "Stay in the lane and allow three feet of space.",
+      "Move into another lane when it is safe.",
+      "Stay in the lane if the rider moves to the right."
     ],
     correctIndex: 1,
     explanation: "Motorcyclists are harder to see and may change position for road conditions. Give them room instead of attempting to pass within their lane.",
@@ -3059,11 +3059,11 @@ window.DMV_QUESTIONS = [
     id: "ca-178",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "An officer directs you to proceed even though your traffic light is red. What should you do?",
+    prompt: "A traffic officer waves you through a red light. What should you do?",
     choices: [
-      "Follow the officer’s direction.",
-      "Wait for green regardless of the officer’s direction.",
-      "Proceed only after drivers behind you honk."
+      "Proceed as directed when safe.",
+      "Wait until the light turns green.",
+      "Wait for cross traffic to get a red light."
     ],
     correctIndex: 0,
     explanation: "An officer’s traffic direction takes precedence over existing signs or signals. Follow the direction while checking that you can move safely.",
@@ -3078,11 +3078,11 @@ window.DMV_QUESTIONS = [
     id: "ca-179",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Livestock are near the roadway and their handler signals you to wait. What should you do?",
+    prompt: "A person handling livestock next to the road signals you to wait. What should you do?",
     choices: [
-      "Honk repeatedly to clear the animals faster.",
-      "Slow down or stop and follow the handler’s directions.",
-      "Pass at normal speed because motor vehicles have priority."
+      "Slow down and pass on the far side of the lane.",
+      "Slow down and stop as the handler directs.",
+      "Tap your horn and pass at walking speed."
     ],
     correctIndex: 1,
     explanation: "Animals can react unpredictably, and intentionally frightening horses or livestock is unlawful. Slow or stop as needed and follow the person handling them.",
@@ -3097,11 +3097,11 @@ window.DMV_QUESTIONS = [
     id: "ca-180",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "Your vehicle strikes and injures an animal. What should you do?",
+    prompt: "You hit and injure an animal on the road. What should you do?",
     choices: [
-      "Move the injured animal yourself before calling anyone.",
-      "Leave without reporting it if your vehicle still runs.",
-      "Call the nearest humane society or law enforcement and do not try to move the animal."
+      "Move the animal off the road before calling for help.",
+      "Take the animal to the nearest veterinary clinic.",
+      "Leave it in place and call law enforcement."
     ],
     correctIndex: 2,
     explanation: "An injured animal can be dangerous to approach or move. Call the humane society or law enforcement for assistance.",
@@ -3116,11 +3116,11 @@ window.DMV_QUESTIONS = [
     id: "ca-181",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "A funeral procession led by a traffic officer is passing your intersection. May you cut between its vehicles?",
+    prompt: "An officer is leading a funeral procession through your intersection. Your light turns green. What should you do?",
     choices: [
-      "No; do not interfere with the procession.",
-      "Yes, if your vehicle is smaller than the gap.",
-      "Yes, whenever you are in a hurry."
+      "Wait for the entire procession to pass.",
+      "Proceed when the officer clears the intersection.",
+      "Enter a gap between vehicles in the procession."
     ],
     correctIndex: 0,
     explanation: "A funeral procession led by an officer has the right-of-way. Do not interrupt its marked vehicles or cut into the procession.",
@@ -3135,11 +3135,11 @@ window.DMV_QUESTIONS = [
     id: "ca-182",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "A lane is too narrow for a bicycle and car to travel safely side by side. Must the bicyclist stay against the curb?",
+    prompt: "The lane is too narrow for you to share safely with a bicyclist. Where may the bicyclist ride?",
     choices: [
-      "Yes; the bicyclist must always leave room for a car alongside.",
-      "No; this is an exception allowing the bicyclist to use more of the lane.",
-      "Yes; the bicyclist must ride on the sidewalk instead."
+      "Only next to the right curb.",
+      "Farther out in the lane.",
+      "Only on the paved shoulder."
     ],
     correctIndex: 1,
     explanation: "A bicyclist need not keep against the curb when the lane is too narrow to share safely. Follow at a safe distance and wait for a safe passing opportunity.",
@@ -3154,11 +3154,11 @@ window.DMV_QUESTIONS = [
     id: "ca-183",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "You are towing a trailer on a highway with two lanes in your direction and no lane marked for slower vehicles. Which lane should you use?",
+    prompt: "You are towing a trailer on a highway with two lanes in your direction. No lane is marked for slower vehicles. Which lane should you use?",
     choices: [
-      "The far-left lane at all times.",
-      "Any lane because trailers have no special lane rules.",
-      "The far-right lane."
+      "The left lane.",
+      "Either lane.",
+      "The right lane."
     ],
     correctIndex: 2,
     explanation: "When towing a vehicle or trailer, use the far-right lane or a lane marked for slower vehicles. This scenario has no marked slow-vehicle lane and only two lanes in your direction.",
@@ -3173,11 +3173,11 @@ window.DMV_QUESTIONS = [
     id: "ca-184",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "A truck ahead displays a hazardous-load placard and approaches railroad tracks. What should you expect?",
+    prompt: "A truck displaying a hazardous materials placard approaches railroad tracks. What should you expect the driver to do?",
     choices: [
-      "It must stop before crossing the tracks.",
-      "It must accelerate to cross before other traffic.",
-      "It will stop only if crossing gates are already down."
+      "Stop before crossing the tracks.",
+      "Stop only if the warning lights flash.",
+      "Slow down and cross if no train is visible."
     ],
     correctIndex: 0,
     explanation: "A hazardous-load placard signals a truck that must stop before railroad tracks. Leave room and anticipate the stop even when no train is apparent.",
@@ -3192,11 +3192,11 @@ window.DMV_QUESTIONS = [
     id: "ca-185",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "You have stopped behind a school bus with flashing red lights. The children have reached the sidewalk, but the red lights still flash. What should you do?",
+    prompt: "You are stopped behind a school bus. The children have reached the sidewalk, but the red lights are still flashing. What should you do?",
     choices: [
-      "Proceed because the children reached the sidewalk.",
-      "Remain stopped while the red lights are flashing.",
-      "Pass at 10 mph if the stop arm begins moving."
+      "Pass slowly once the bus door closes.",
+      "Stay stopped until the red lights stop flashing.",
+      "Proceed once the driver retracts the stop sign."
     ],
     correctIndex: 1,
     explanation: "The red flashing lights require you to remain stopped. Seeing children reach the sidewalk does not allow you to disregard lights that are still flashing.",
@@ -3211,11 +3211,11 @@ window.DMV_QUESTIONS = [
     id: "ca-186",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "You want to leave a carpool lane, but double solid white lines separate it from the next lane. What should you do?",
+    prompt: "Double solid white lines separate your carpool lane from the next lane. When may you move out of the carpool lane?",
     choices: [
-      "Cross the double white lines after signaling.",
-      "Cross whenever the next lane appears empty.",
-      "Wait for a designated opening with a single broken white line."
+      "When the next lane has a large enough gap.",
+      "When you are within 200 feet of your exit.",
+      "At an opening marked by a broken white line."
     ],
     correctIndex: 2,
     explanation: "Double solid white lines are a lane barrier. Wait for the permitted opening rather than crossing the barrier to reach another lane.",
@@ -3230,11 +3230,11 @@ window.DMV_QUESTIONS = [
     id: "ca-187",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "The white dashes alongside your freeway lane become much larger. What should you anticipate?",
+    prompt: "The white dashes next to your freeway lane become much larger. What does this mean?",
     choices: [
-      "The lane may end or become an exit lane; look for signs.",
-      "The lane has become a parking lane.",
-      "You may exceed the speed limit to stay in the lane."
+      "Your lane may end or become an exit lane.",
+      "Your lane is about to become a carpool lane.",
+      "Your lane is reserved for slower vehicles ahead."
     ],
     correctIndex: 0,
     explanation: "Large broken lane markings warn that your lane may end or lead off the freeway. Read the signs and plan a safe merge or exit.",
@@ -3249,11 +3249,11 @@ window.DMV_QUESTIONS = [
     id: "ca-188",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "You realize too late that you missed your turn. What should you do?",
+    prompt: "You realize you have missed your turn. What should you do?",
     choices: [
-      "Cut across the intersection to reach the intended street.",
-      "Keep driving until you can safely and legally turn around.",
-      "Stop suddenly in your lane and back up."
+      "Pull to the curb and back up to the corner.",
+      "Continue to a safe, legal place to turn around.",
+      "Stop and back up if the lane behind you is clear."
     ],
     correctIndex: 1,
     explanation: "A missed turn does not justify a sudden lane change, stop, or reversal. Continue to a place where changing direction is safe and lawful.",
@@ -3268,11 +3268,11 @@ window.DMV_QUESTIONS = [
     id: "ca-190",
     officialSample: false,
     category: "Right-of-Way & Turns",
-    prompt: "A bus-only lane runs beside your lane and you need to turn right. What does the handbook allow?",
+    prompt: "You need to turn right across a bus-only lane. What may you do?",
     choices: [
-      "You may cross the bus lane to make the right turn.",
-      "You may use the bus lane to bypass a long line of traffic.",
-      "You may park in the bus lane while waiting for a gap."
+      "Cross the bus lane to make your turn.",
+      "Drive in the bus lane for the last 200 feet.",
+      "Use the bus lane to pass traffic before turning."
     ],
     correctIndex: 0,
     explanation: "A bus-only lane is generally restricted to transit use, but it may be crossed to turn right. That exception does not permit using it to bypass traffic or park.",
@@ -3287,11 +3287,11 @@ window.DMV_QUESTIONS = [
     id: "ca-191",
     officialSample: false,
     category: "Right-of-Way & Turns",
-    prompt: "You are waiting to make a left turn across oncoming traffic. How should your front wheels be positioned while you wait?",
+    prompt: "Which way should your front wheels point while you wait to turn left across traffic?",
     choices: [
-      "Already turned left into the path you plan to take.",
-      "Straight ahead until it is safe to begin the turn.",
-      "Pointed toward the oncoming lane to reduce turning time."
+      "Slightly to the left.",
+      "Straight ahead.",
+      "Slightly to the right."
     ],
     correctIndex: 1,
     explanation: "Keeping the wheels straight reduces the chance of being pushed into oncoming traffic if struck from behind. Turn the wheels when it is safe to start the turn.",
@@ -3306,11 +3306,11 @@ window.DMV_QUESTIONS = [
     id: "ca-192",
     officialSample: false,
     category: "Right-of-Way & Turns",
-    prompt: "You want to turn left and an oncoming driver has a right-turn signal on. What should you do before relying on that signal?",
+    prompt: "You want to turn left. An oncoming car is signaling a right turn. When can you rely on that signal?",
     choices: [
-      "Turn immediately because the signal guarantees its route.",
-      "Move into its lane to make it turn sooner.",
-      "Wait for the vehicle to start its turn."
+      "When the car starts to slow down.",
+      "When the car moves near the curb.",
+      "When the car starts to turn."
     ],
     correctIndex: 2,
     explanation: "A signal may have been left on accidentally or may refer to a turn beyond you. Wait for the oncoming vehicle to actually begin turning before relying on its signal.",
@@ -3325,11 +3325,11 @@ window.DMV_QUESTIONS = [
     id: "ca-194",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "Another vehicle begins passing you. What should you do?",
+    prompt: "Another driver starts to pass you. What should you do?",
     choices: [
-      "Accelerate to shorten the time it spends beside you.",
-      "Keep your lane position and speed while allowing it to pass.",
-      "Move left to prevent it from completing the pass."
+      "Move onto the shoulder and slow down.",
+      "Keep your speed and position in your lane.",
+      "Move to the right edge of your lane and brake."
     ],
     correctIndex: 1,
     explanation: "Allow the other vehicle to complete its pass without changing your lane position or speeding up. Predictable movement helps the passing driver judge the available space.",
@@ -3344,11 +3344,11 @@ window.DMV_QUESTIONS = [
     id: "ca-196",
     officialSample: false,
     category: "Signs & Signals",
-    prompt: "A railroad gate has risen, but the crossing’s red warning lights still flash. What should you do?",
+    prompt: "A railroad gate has gone up but the red lights are still flashing. When may you cross?",
     choices: [
-      "Wait until the red lights stop flashing before proceeding.",
-      "Proceed as soon as the gate is high enough.",
-      "Drive around the gate if no train is visible."
+      "When the lights stop flashing and the tracks are clear.",
+      "When the gate is fully raised and you see no other train.",
+      "When the train clears the road and the crossing bell stops."
     ],
     correctIndex: 0,
     explanation: "Raised gates alone do not authorize crossing while red lights continue flashing. Wait until those warning lights stop and the crossing is safe.",
@@ -3363,11 +3363,11 @@ window.DMV_QUESTIONS = [
     id: "ca-197",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "A lane is closed ahead by work-zone cones. How should you merge?",
+    prompt: "Cones close your lane ahead in a work zone. How should you merge?",
     choices: [
-      "Drive between the cones to reach the front of the line.",
-      "Merge when safe without crossing the cones or drums.",
-      "Ignore the cones if no worker is standing beside them."
+      "Drive between the cones at the first available gap.",
+      "Merge when safe before reaching the cones.",
+      "Follow the closed lane until you reach the workers."
     ],
     correctIndex: 1,
     explanation: "Cones and drums define the work zone’s traffic path. Merge safely as directed instead of crossing those barriers.",
@@ -3382,10 +3382,10 @@ window.DMV_QUESTIONS = [
     id: "ca-198",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "Someone is injured in your collision. Apart from any DMV report, when must a report be made to law enforcement?",
+    prompt: "Someone is injured in a collision you are involved in. How soon must you report it to law enforcement?",
     choices: [
-      "Only when the injured person requests it.",
-      "Within 30 days.",
+      "Within 10 days.",
+      "Within 48 hours.",
       "Within 24 hours."
     ],
     correctIndex: 2,
@@ -3401,14 +3401,14 @@ window.DMV_QUESTIONS = [
     id: "ca-199",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "Which minimum liability coverage amounts does the handbook list for injury to one person, injury to more than one person, and property damage?",
+    prompt: "What are California’s minimum liability insurance limits for injury to one person, injury to several people and property damage, in that order?",
     choices: [
       "$30,000 / $60,000 / $15,000.",
       "$15,000 / $30,000 / $5,000.",
-      "$10,000 / $20,000 / $10,000."
+      "$25,000 / $50,000 / $10,000."
     ],
     correctIndex: 0,
-    explanation: "The handbook lists minimum liability limits of $30,000 for one death or injury, $60,000 for multiple deaths or injuries, and $15,000 for property damage. These are minimum coverage amounts, not limits on potential damages.",
+    explanation: "California requires at least $30,000 for injury or death to one person, $60,000 for injury or death to more than one person and $15,000 for property damage. Actual damages may exceed these amounts.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 76",
     studyTopic: "ca-199",
     curriculumArea: "insurance-collisions",
@@ -3420,11 +3420,11 @@ window.DMV_QUESTIONS = [
     id: "ca-200",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "You are involved in a collision without proper insurance, but the other driver caused it. Can your driving privilege still be suspended?",
+    prompt: "You are driving without the required insurance when another driver causes a collision with you. Can DMV suspend your driving privilege?",
     choices: [
-      "No; only the at-fault driver must have insurance.",
-      "Yes; the insurance-related suspension does not depend on who was at fault.",
-      "No; lack of insurance is ignored when another driver causes the crash."
+      "No, because the other driver caused the collision.",
+      "Yes, even though you were not at fault.",
+      "Only if the other driver also lacks insurance."
     ],
     correctIndex: 1,
     explanation: "Proper insurance is required even if you did not cause the collision. The handbook describes a suspension of up to four years for being involved without the required coverage.",
@@ -3439,14 +3439,14 @@ window.DMV_QUESTIONS = [
     id: "ca-201",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "Who takes on financial responsibility for a driver younger than 18?",
+    prompt: "Who assumes financial responsibility for a driver under 18?",
     choices: [
-      "Only the professional driving instructor.",
-      "The DMV once it issues a permit.",
-      "The driver’s parents or guardians."
+      "The driving instructor.",
+      "The licensing agency.",
+      "The parent or guardian."
     ],
     correctIndex: 2,
-    explanation: "Parents or guardians assume financial responsibility for drivers younger than 18. Issuing a permit does not transfer that responsibility to DMV or the instructor.",
+    explanation: "Parents or guardians take on financial responsibility for drivers under 18, including paying for collision damage. A permit does not transfer that responsibility to DMV or an instructor.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 76",
     studyTopic: "ca-201",
     curriculumArea: "insurance-collisions",
@@ -3458,14 +3458,14 @@ window.DMV_QUESTIONS = [
     id: "ca-203",
     officialSample: false,
     category: "Teen Permit & Alcohol/Drugs",
-    prompt: "A provisional driver has a qualifying medical need to travel during restricted hours and cannot reasonably find other transportation. Whose signed note must the driver carry?",
+    prompt: "As a provisional driver, you qualify for a medical exception to the nighttime restriction. Whose signed note must you carry?",
     choices: [
-      "A friend’s note saying the trip is necessary.",
-      "The physician’s note describing the condition and expected recovery date.",
-      "A note the driver writes and signs alone."
+      "Your parent’s or guardian’s.",
+      "Your physician’s.",
+      "Your driving instructor’s."
     ],
     correctIndex: 1,
-    explanation: "The medical exception requires a genuine need and no reasonable alternative transportation. The physician’s note must identify the condition and expected recovery date.",
+    explanation: "The medical exception applies when you have a medical need and cannot reasonably find another way to travel. Your physician must sign a note stating your condition and expected recovery date.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 4",
     studyTopic: "ca-203",
     curriculumArea: "teen-rules",
@@ -3478,14 +3478,14 @@ window.DMV_QUESTIONS = [
     id: "ca-204",
     officialSample: false,
     category: "Teen Permit & Alcohol/Drugs",
-    prompt: "A provisional driver must drive for work during restricted hours. What documentation does the handbook require for the work exception?",
+    prompt: "You have a provisional license and must drive during restricted hours for work. What must you carry?",
     choices: [
-      "A verbal promise to explain the trip later.",
-      "Any receipt showing the driver bought fuel.",
-      "A signed employer note confirming employment."
+      "A copy of your work schedule.",
+      "A signed note from your parent.",
+      "A signed note from your employer."
     ],
     correctIndex: 2,
-    explanation: "The work exception requires documentation from the employer confirming employment. A driver’s unsupported explanation does not meet the note requirement.",
+    explanation: "Your employer must sign a note confirming your employment. Explaining why you need to drive for work does not take the place of the note.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 4",
     studyTopic: "ca-204",
     curriculumArea: "teen-rules",
@@ -3498,14 +3498,14 @@ window.DMV_QUESTIONS = [
     id: "ca-205",
     officialSample: false,
     category: "Teen Permit & Alcohol/Drugs",
-    prompt: "A driver is impaired by alcohol even though a measured BAC is below the legal limit. Can the driver still face DUI consequences?",
+    prompt: "Your blood alcohol concentration (BAC) is below the legal limit. When can you still be convicted of driving under the influence?",
     choices: [
-      "Yes; impairment can support a DUI arrest and conviction.",
-      "No; being below the limit always makes driving lawful.",
-      "No; DUI applies only after a collision."
+      "When alcohol impairs your driving.",
+      "Only after an injury collision.",
+      "Only if you also took medication."
     ],
     correctIndex: 0,
-    explanation: "A BAC below a numerical limit does not establish that a driver is safe or unimpaired. A driver whose ability is affected can face DUI consequences even without a BAC measurement.",
+    explanation: "Alcohol can impair your ability to drive below the legal BAC limit. You can be arrested and convicted of DUI based on impairment even without a BAC measurement.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 73",
     studyTopic: "ca-205",
     curriculumArea: "alcohol-drugs",
@@ -3517,14 +3517,14 @@ window.DMV_QUESTIONS = [
     id: "ca-207",
     officialSample: false,
     category: "Teen Permit & Alcohol/Drugs",
-    prompt: "A 17-year-old is convicted of operating a bicycle while under the influence of alcohol or drugs. Could this affect their motor-vehicle driving privilege?",
+    prompt: "A 17-year-old is convicted of riding a bicycle under the influence of alcohol or drugs. What can happen to their driving privilege?",
     choices: [
-      "No; bicycle offenses can never affect a driver’s license.",
-      "Only if the bicycle has an electric motor.",
-      "Yes; it may be suspended or delayed for one year."
+      "It can be restricted to daytime driving for a year.",
+      "It can be affected only if the bicycle has a motor.",
+      "It can be suspended or delayed for a year."
     ],
     correctIndex: 2,
-    explanation: "For ages 13 through 20, a bicycle DUI conviction can affect the future or existing motor-vehicle driving privilege. The handbook describes a possible one-year suspension or delay.",
+    explanation: "A bicycle DUI conviction from age 13 through 20 can result in a one-year suspension of your driving privilege. If you are not yet eligible to drive, eligibility can be delayed for a year.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 72",
     studyTopic: "ca-207",
     curriculumArea: "alcohol-drugs",
@@ -3536,14 +3536,14 @@ window.DMV_QUESTIONS = [
     id: "ca-208",
     officialSample: false,
     category: "Teen Permit & Alcohol/Drugs",
-    prompt: "The handbook lists an alcohol-transport exception for an under-21 driver working for someone with an off-site liquor sales license. What does that exception permit?",
+    prompt: "You are 19 and work for a store licensed to sell alcohol for use off the premises. What may you transport alone for work?",
     choices: [
-      "Carrying alcoholic beverages in closed containers for that employment.",
-      "Drinking the alcohol while driving.",
-      "Carrying any open container on the passenger seat during a personal trip."
+      "Alcohol in closed containers.",
+      "Open bottles in a locked trunk.",
+      "Open bottles in a sealed cooler."
     ],
     correctIndex: 0,
-    explanation: "The handbook permits carrying alcoholic beverages in closed containers when working for someone with an off-site liquor sales license. This does not permit drinking while driving.",
+    explanation: "If your employer holds an off-site liquor sales license, you may carry alcoholic beverages in closed containers for work. The exception does not allow drinking while driving.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 75",
     studyTopic: "ca-208",
     curriculumArea: "alcohol-drugs",
@@ -3555,14 +3555,14 @@ window.DMV_QUESTIONS = [
     id: "ca-210",
     officialSample: false,
     category: "Teen Permit & Alcohol/Drugs",
-    prompt: "Can a parent or guardian request cancellation of their teen’s driver’s license?",
+    prompt: "How can a parent or guardian ask DMV to cancel a minor’s driver’s license?",
     choices: [
-      "No; a teen’s license cannot be canceled at a parent’s request.",
-      "Only after the teen has three collisions.",
-      "Yes, by completing the DMV cancellation or surrender request form."
+      "By filing a collision report with DMV.",
+      "By signing the teen’s instruction permit.",
+      "By submitting DMV’s cancellation form."
     ],
     correctIndex: 2,
-    explanation: "A parent or guardian can request cancellation using DMV’s Request for Cancellation or Surrender of a Driver License or ID Card form. The handbook does not require a history of collisions for that request.",
+    explanation: "A parent or guardian can complete DMV’s Request for Cancellation or Surrender of a Driver License or ID Card. The teen does not need a history of collisions.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 4",
     studyTopic: "ca-210",
     curriculumArea: "teen-rules",
@@ -3575,14 +3575,14 @@ window.DMV_QUESTIONS = [
     id: "ca-211",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "You are carrying loose items in a pickup bed. What must you do before driving?",
+    prompt: "You are hauling loose items in the bed of a pickup. What should you do before driving?",
     choices: [
-      "Secure the load so it does not create a safety hazard.",
-      "Rely on the weight of the items to keep them in place.",
-      "Secure the load only if you will drive on a freeway."
+      "Secure the items so they cannot create a hazard.",
+      "Place the heaviest items on top of the others.",
+      "Stack the items against the closed tailgate."
     ],
     correctIndex: 0,
-    explanation: "The handbook prohibits driving with an unsecured load that is a safety hazard. Secure loose cargo before entering traffic.",
+    explanation: "Secure loose cargo before entering traffic. You may not drive with an unsecured load that poses a safety hazard.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 52",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont2/",
     reviewedOn: "2026-12-22",
@@ -3594,14 +3594,14 @@ window.DMV_QUESTIONS = [
     id: "ca-212",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "A load blocks your view ahead or to the sides of your vehicle. May you drive if the load is securely tied down?",
+    prompt: "A load is tied down but blocks your view to the side. What should you do before driving?",
     choices: [
-      "No; the load must not prevent control of the vehicle or block those views.",
-      "Yes; securing the load is the only requirement.",
-      "Yes; use the horn when entering intersections."
+      "Rearrange the load to clear your view.",
+      "Tighten the straps to prevent shifting.",
+      "Plan a route that avoids lane changes."
     ],
     correctIndex: 0,
-    explanation: "A secured load can still make the vehicle unsafe. The handbook also prohibits overloading that prevents control or obstructs the view ahead or to the sides.",
+    explanation: "Even a secured load must allow you to control the vehicle and see ahead and to both sides.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 52",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont2/",
     reviewedOn: "2026-12-22",
@@ -3613,14 +3613,14 @@ window.DMV_QUESTIONS = [
     id: "ca-213",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Cargo extends more than four feet beyond the rear bumper. How must it be marked in daylight and at night?",
+    prompt: "Your load extends more than four feet past the rear bumper. How must you mark it by day and at night?",
     choices: [
-      "A 12-inch square red or fluorescent orange flag in daylight, and two red lights at night.",
-      "A white cloth in daylight, with no marker needed at night.",
-      "A flag of any size at all times; lights are never required."
+      "A red or fluorescent orange flag by day and two red lights at night.",
+      "A red or fluorescent orange flag by day and one white light at night.",
+      "Two red reflectors by day and a flashing amber light at night."
     ],
     correctIndex: 0,
-    explanation: "For cargo projecting more than four feet behind the rear bumper, the handbook specifies a 12-inch red or fluorescent orange square flag in daylight and two red lights at night. Securing the load does not remove the marking requirement.",
+    explanation: "Even when tied down, a load extending more than four feet past the rear bumper needs a 12-inch square red or fluorescent orange flag in daylight and two red lights at night.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 52",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont2/",
     reviewedOn: "2026-12-22",
@@ -3632,14 +3632,14 @@ window.DMV_QUESTIONS = [
     id: "ca-215",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "How must an animal be transported in the back of a pickup or other truck?",
+    prompt: "How should you transport a dog in the open bed of a pickup?",
     choices: [
-      "Properly secured to prevent it from falling, jumping, or being thrown out.",
-      "Loose, as long as the tailgate is closed.",
-      "Held by a passenger who is not restrained."
+      "Secure it so it cannot fall or jump out.",
+      "Let it ride loose behind a closed tailgate.",
+      "Let it ride loose if it stays near the cab."
     ],
     correctIndex: 0,
-    explanation: "The handbook requires animals in the back of a truck to be properly secured. A closed tailgate alone does not secure the animal.",
+    explanation: "Secure any animal riding in the back of a truck so it cannot fall, jump, or be thrown out. A closed tailgate alone is insufficient.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 52",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont2/",
     reviewedOn: "2026-12-22",
@@ -3651,14 +3651,14 @@ window.DMV_QUESTIONS = [
     id: "ca-216",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "According to the handbook, when may a person ride in the back of a pickup or other truck?",
+    prompt: "When may a passenger ride in the bed of a pickup?",
     choices: [
-      "When secure seats and seat belts are provided and the person uses them.",
-      "When they sit on the floor and hold the sides.",
-      "Whenever the trip is shorter than one mile."
+      "When buckled into a securely mounted seat.",
+      "When seated on the floor behind the cab.",
+      "When seated below the sides on a short trip."
     ],
     correctIndex: 0,
-    explanation: "The handbook requires secure seats and safety belts for people riding in the back of a truck. Passengers must wear their belts; a short trip does not replace these protections.",
+    explanation: "Anyone riding in the back of a truck needs a secure seat and must wear a safety belt, even on a short trip.",
     source: "CA Driver’s Handbook (rev. 6/2025) · pp. 52, 65",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont2/",
     reviewedOn: "2026-12-22",
@@ -3670,14 +3670,14 @@ window.DMV_QUESTIONS = [
     id: "ca-217",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Before opening your parked vehicle’s door into traffic, what should you do?",
+    prompt: "Before opening your car door on the traffic side, what should you do?",
     choices: [
-      "Check your blind spots for approaching road users.",
-      "Rely only on the sound of approaching vehicles.",
-      "Open the door partway so traffic will move around it."
+      "Check your blind spots for approaching traffic.",
+      "Check only your mirror for approaching traffic.",
+      "Open the door slightly to alert passing drivers."
     ],
     correctIndex: 0,
-    explanation: "Bicyclists or other vehicles may be in a blind spot beside your car. The handbook includes opening a car door among the times to check blind spots.",
+    explanation: "Look for bicyclists and other vehicles in your blind spots before opening the door. A mirror check alone can miss someone riding next to you.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 58",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/",
     reviewedOn: "2026-12-22",
@@ -3689,14 +3689,14 @@ window.DMV_QUESTIONS = [
     id: "ca-218",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Your 15-year-old passenger is not wearing a seat belt. Can you, as the driver, also receive a ticket?",
+    prompt: "Your 15-year-old passenger is not wearing a seat belt. Can you receive a ticket as the driver?",
     choices: [
-      "Yes; a driver can also be ticketed for an unbelted passenger under 16.",
-      "No; only the passenger can receive a ticket.",
-      "No; passengers need belts only on freeways."
+      "Yes, even if the passenger is in the back seat.",
+      "Only if the passenger sits in the front seat.",
+      "No, only the passenger can receive a ticket."
     ],
     correctIndex: 0,
-    explanation: "You and your passengers must wear seat belts. The handbook says the driver can also receive a ticket when a passenger under 16 is unbelted.",
+    explanation: "You and your passengers must wear seat belts. You can also receive a ticket if a passenger under 16 is unbelted.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 65",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving-cont1/",
     reviewedOn: "2026-12-22",
@@ -3708,14 +3708,14 @@ window.DMV_QUESTIONS = [
     id: "ca-219",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Your vehicle has air bags. How should you use a lap-and-shoulder seat belt?",
+    prompt: "Your car has air bags. How should you wear your lap and shoulder belt?",
     choices: [
-      "Still wear it: keep the lap belt snug and low on your hips and the shoulder belt across your shoulder and chest.",
-      "Skip the belt because air bags replace it.",
-      "Wear the lap belt across your stomach and put the shoulder belt behind your back."
+      "Low across your hips and across your shoulder and chest.",
+      "Across your stomach and across your shoulder and chest.",
+      "Low across your hips and under your arm across your chest."
     ],
     correctIndex: 0,
-    explanation: "Air bags help protect you along with a seat belt; they do not replace it. Keep the lap belt snug and low across your hips and the shoulder harness across your shoulder and chest with little to no slack. Do not put it under your arm or behind your back.",
+    explanation: "Air bags work with seat belts. Keep the lap belt snug and low across your hips and the shoulder strap across your shoulder and chest with little or no slack. Never put it under your arm or behind your back.",
     source: "CA Driver’s Handbook (rev. 6/2025) · pp. 65, 67",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving-cont1/",
     reviewedOn: "2026-12-22",
@@ -3727,14 +3727,14 @@ window.DMV_QUESTIONS = [
     id: "ca-221",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "How can fatigue and drowsiness affect your driving?",
+    prompt: "What are two possible effects of drowsiness on your driving?",
     choices: [
-      "They can affect vision and increase the time needed to react to hazards.",
-      "They improve distance judgment by making you more relaxed.",
-      "They affect comfort but do not affect reaction time."
+      "It can impair your vision and slow your reactions.",
+      "It can sharpen your vision but slow your reactions.",
+      "It can impair your vision but speed up your reactions."
     ],
     correctIndex: 0,
-    explanation: "Fatigue can reduce the ability to see and respond to danger. Feeling sleepy is a driving-safety concern, even without alcohol or drugs.",
+    explanation: "Fatigue can make it harder to see and take longer to react to hazards, even without alcohol or drugs.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 9",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/introduction-to-driving/",
     reviewedOn: "2026-12-22",
@@ -3746,14 +3746,14 @@ window.DMV_QUESTIONS = [
     id: "ca-222",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "A medicine is sold without a prescription. What should you know before driving after taking it?",
+    prompt: "You plan to drive after taking an over-the-counter medicine. What should you do?",
     choices: [
-      "Its effects; over-the-counter medicines can make you sleepy or unsafe to drive.",
-      "Nonprescription medicines never affect driving.",
-      "It is safe if you take it with coffee."
+      "Check how the medicine can affect your driving.",
+      "Assume the recommended dose is safe for driving.",
+      "Drive as usual if you took the medicine with food."
     ],
     correctIndex: 0,
-    explanation: "Both prescription and over-the-counter medicines can impair driving. The handbook makes you responsible for knowing the effects of the medicines you take.",
+    explanation: "You are responsible for knowing how your medicines affect you. Prescription and over-the-counter drugs can make you sleepy or otherwise impair your driving.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 9",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/introduction-to-driving/",
     reviewedOn: "2026-12-22",
@@ -3765,14 +3765,14 @@ window.DMV_QUESTIONS = [
     id: "ca-223",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "When turning while backing up and looking behind you, where does the handbook say to place your steering hand?",
+    prompt: "You are backing up while turning and looking behind you. Where should you place your steering hand?",
     choices: [
-      "At the 12 o’clock position.",
-      "At the 6 o’clock position only.",
-      "Outside the window to signal throughout the maneuver."
+      "At 12 o’clock.",
+      "At 6 o’clock.",
+      "At 9 o’clock."
     ],
     correctIndex: 0,
-    explanation: "Turning while backing up is one of the limited situations where the handbook permits one-hand steering. It specifies the 12 o’clock position so you can look behind you.",
+    explanation: "Turning while backing up is one of the few times you may steer with one hand. Place it at 12 o’clock so you can look behind you.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 10",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/introduction-to-driving/",
     reviewedOn: "2026-12-22",
@@ -3784,14 +3784,14 @@ window.DMV_QUESTIONS = [
     id: "ca-225",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Before backing in a straight line, how should you check for approaching vehicles and pedestrians?",
+    prompt: "How should you check for vehicles and pedestrians before backing straight out of a parking space?",
     choices: [
-      "Look in the rearview mirror and over your shoulder to check blind spots.",
-      "Use only the rearview mirror.",
-      "Begin backing before looking so others know your intention."
+      "Use your rearview mirror and look over your shoulder.",
+      "Check both side mirrors and the rearview mirror only.",
+      "Look over your shoulder after you start moving backward."
     ],
     correctIndex: 0,
-    explanation: "Mirrors do not show every area around the vehicle. The handbook’s backing procedure combines a traffic check with looking in the mirror and over your shoulder.",
+    explanation: "Check traffic and blind spots before backing. Look in the rearview mirror and over your shoulder because mirrors alone can miss vehicles and pedestrians.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 27",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads-cont1/",
     reviewedOn: "2026-12-22",
@@ -3803,14 +3803,14 @@ window.DMV_QUESTIONS = [
     id: "ca-227",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "When must you avoid entering the opposing lane to pass on a two-lane road?",
+    prompt: "On a two-lane road, how close to a bridge may you use the oncoming lane to pass?",
     choices: [
-      "When a hill or curve hides approaching traffic, or within 100 feet of an intersection, bridge, tunnel or railroad crossing.",
-      "Only inside an intersection; a hidden view beyond a hill does not affect passing.",
-      "Only when another driver signals you not to pass."
+      "100 feet.",
+      "50 feet.",
+      "25 feet."
     ],
     correctIndex: 0,
-    explanation: "Do not pass when a hill or curve hides approaching traffic, within 100 feet of an intersection, bridge, tunnel, railroad crossing or other hazardous area, or at crossroads and driveways. You also need enough space to return to your lane.",
+    explanation: "Do not pass within 100 feet of a bridge, intersection, tunnel, railroad crossing or other hazardous area. Avoid passing at crossroads and driveways or where a hill or curve hides traffic. Leave enough space to return to your lane.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 24",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/",
     reviewedOn: "2026-12-22",
@@ -3822,14 +3822,14 @@ window.DMV_QUESTIONS = [
     id: "ca-229",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "You need to move across several lanes of highway traffic. How should you do it?",
+    prompt: "You need to move across several lanes on a highway. How should you change lanes?",
     choices: [
-      "Signal, check mirrors and look over your shoulder, then cross one lane at a time and check blind spots each time.",
-      "Signal once and cross all the lanes in one sweeping movement.",
-      "Move across several lanes before looking for other vehicles."
+      "Move one lane at a time and check blind spots each time.",
+      "Check blind spots once and cross the lanes in one move.",
+      "Move one lane at a time and rely on mirrors after the first move."
     ],
     correctIndex: 0,
-    explanation: "Before changing lanes, check mirrors, traffic beside and behind you, and look over your shoulder toward the lane you plan to enter. For several lanes, signal and cross them one at a time, repeating the blind-spot check for vehicles, motorcyclists, bicyclists and pedestrians. Mirrors alone are not enough.",
+    explanation: "For each lane change, signal, check your mirrors and nearby traffic, and look over your shoulder toward the next lane. Check blind spots for drivers, motorcyclists, bicyclists, and pedestrians each time.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 23",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/",
     reviewedOn: "2026-12-22",
@@ -3841,14 +3841,14 @@ window.DMV_QUESTIONS = [
     id: "ca-230",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "A solid line separates your lane from the freeway exit you wanted. What does the handbook tell you?",
+    prompt: "A solid line now separates your lane from the freeway exit you wanted. What should you do?",
     choices: [
-      "Do not cross the solid line to exit.",
-      "Cross it if you have already turned on your signal.",
-      "Stop in your lane until another driver lets you cross it."
+      "Stay on the freeway and take the next exit.",
+      "Signal and cross the solid line if it is clear.",
+      "Slow down and wait for a gap to cross the line."
     ],
     correctIndex: 0,
-    explanation: "Plan your exit in advance. The handbook prohibits crossing solid lines when exiting; a missed exit does not justify a sudden prohibited maneuver.",
+    explanation: "Plan your exit early. Do not cross a solid line to reach an exit you missed.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 23",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/",
     reviewedOn: "2026-12-22",
@@ -3860,14 +3860,14 @@ window.DMV_QUESTIONS = [
     id: "ca-233",
     officialSample: false,
     category: "Right-of-Way & Turns",
-    prompt: "A dedicated right-turn lane has a traffic light on its right curb. Which instruction applies?",
+    prompt: "You are in a separate right-turn lane with a traffic light on its right curb. Which signal should you follow?",
     choices: [
-      "Obey that light and yield to pedestrians in the crosswalk.",
-      "Ignore it because dedicated turn lanes never require a stop.",
-      "Follow only the signal controlling vehicles going straight."
+      "The light on the right curb of your lane.",
+      "The light for traffic going straight ahead.",
+      "The light facing traffic on the cross street."
     ],
     correctIndex: 0,
-    explanation: "A separate right-turn lane can have its own control. The handbook says to obey a light or sign on its right curb and always yield to pedestrians when turning.",
+    explanation: "Obey the light or sign on the right curb of a separate right-turn lane. Always yield to pedestrians in the crosswalk when turning.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 19",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/",
     reviewedOn: "2026-12-22",
@@ -3879,14 +3879,14 @@ window.DMV_QUESTIONS = [
     id: "ca-235",
     officialSample: false,
     category: "Right-of-Way & Turns",
-    prompt: "You turn left from a two-way street onto a one-way street with three or more lanes in your new direction. With no contrary signs or arrows, where may you finish?",
+    prompt: "You turn left from a two-way street onto a three-lane one-way street. Unless signs or arrows say otherwise, where may you finish?",
     choices: [
-      "In any lane that is open.",
-      "Only in the lane nearest the right curb.",
-      "In a lane facing oncoming traffic."
+      "In any open lane.",
+      "In the left lane only.",
+      "In the right lane only."
     ],
     correctIndex: 0,
-    explanation: "Start from the lane closest to the middle of the two-way street. For this turn onto a one-way street with three or more lanes in the new direction, the handbook permits ending in any open lane.",
+    explanation: "Start from the lane nearest the center of the two-way street. When the one-way street has three or more lanes in your direction, you may finish in any open lane.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 21",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/",
     reviewedOn: "2026-12-22",
@@ -3900,12 +3900,12 @@ window.DMV_QUESTIONS = [
     category: "Right-of-Way & Turns",
     prompt: "You miss your exit in a roundabout. What should you do?",
     choices: [
-      "Continue around until you reach the exit again.",
-      "Stop and reverse to the missed exit.",
-      "Cut across the central island to reach it."
+      "Continue around to the same exit.",
+      "Stop and back up when traffic clears.",
+      "Stop and wait for a gap to turn back."
     ],
     correctIndex: 0,
-    explanation: "Continue in the roundabout’s direction of travel and return to the exit. Do not stop, reverse, or make a sudden cut across traffic to recover a missed exit.",
+    explanation: "Keep moving in the direction of traffic until you reach your exit again. Do not stop, reverse, or cut across traffic.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 40",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/",
     reviewedOn: "2026-12-22",
@@ -3917,14 +3917,14 @@ window.DMV_QUESTIONS = [
     id: "ca-237",
     officialSample: false,
     category: "Right-of-Way & Turns",
-    prompt: "In the handbook’s illustrated two-lane roundabout, with no different signs or lane markings, you plan to go straight. What lane guidance applies?",
+    prompt: "You plan to go straight through a two-lane roundabout. No signs or markings direct you to a particular lane. Which lane should you use?",
     choices: [
-      "Choose either entry lane and exit in the lane you entered.",
-      "Enter in the right lane and always move left before exiting.",
-      "Use only the left lane and cross to the right lane at the exit."
+      "Enter in either lane and exit in that same lane.",
+      "Enter in the right lane and exit in the left lane.",
+      "Enter in the left lane and exit in the right lane."
     ],
     correctIndex: 0,
-    explanation: "For going straight, the handbook permits either entry lane and instructs you to exit in that same lane. Watch the signs and markings guiding the roundabout.",
+    explanation: "Follow the signs and lane markings. In a two-lane roundabout like the one shown in the handbook, you may go straight from either lane and should leave in the lane you entered.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 40",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/",
     reviewedOn: "2026-12-22",
@@ -3936,14 +3936,14 @@ window.DMV_QUESTIONS = [
     id: "ca-238",
     officialSample: false,
     category: "Signs & Signals",
-    prompt: "You are waiting to cross on foot when the DON’T WALK signal is flashing. Should you begin crossing?",
+    prompt: "You are at the curb. The DON’T WALK signal is flashing and there is no countdown timer. What should you do?",
     choices: [
-      "No; do not start crossing while it flashes.",
-      "Yes; flashing means everyone should start crossing quickly.",
-      "Yes; the signal applies only to vehicles."
+      "Wait for the WALK signal before starting across.",
+      "Start across if you can reach the other side quickly.",
+      "Start across if all approaching traffic has stopped."
     ],
     correctIndex: 0,
-    explanation: "A flashing pedestrian signal means do not start crossing. A person already crossing should finish; drivers must allow that person to get across safely.",
+    explanation: "With no countdown, do not start crossing while DON’T WALK flashes. People already crossing should finish, and drivers must yield to them.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 35",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/",
     reviewedOn: "2026-12-22",
@@ -3955,14 +3955,14 @@ window.DMV_QUESTIONS = [
     id: "ca-239",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "What does the orange-and-red triangle on the back of a vehicle help identify?",
+    prompt: "What does an orange and red triangle on the rear of a vehicle mean?",
     choices: [
-      "A slow-moving vehicle, often traveling at 25 mph or less.",
-      "A vehicle that may ignore traffic signals.",
-      "A truck carrying only flammable materials."
+      "The vehicle moves slowly.",
+      "The vehicle carries hazardous cargo.",
+      "The vehicle makes frequent stops."
     ],
     correctIndex: 0,
-    explanation: "The handbook shows this triangle on slow-moving vehicles such as road-maintenance equipment. Anticipate that they may take longer to accelerate or lose speed on hills.",
+    explanation: "The triangle identifies a slow-moving vehicle, such as road maintenance equipment traveling at 25 mph or less. It may accelerate slowly or lose speed on hills.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 45",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/",
     reviewedOn: "2026-12-22",
@@ -3974,14 +3974,14 @@ window.DMV_QUESTIONS = [
     id: "ca-240",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "An emergency vehicle ahead is using its siren or flashing lights. What minimum following distance does the handbook require you to keep?",
+    prompt: "An emergency vehicle ahead has its siren or flashing lights on. How far behind it must you stay?",
     choices: [
-      "300 feet.",
-      "100 feet.",
-      "50 feet."
+      "At least 300 feet.",
+      "At least 100 feet.",
+      "At least 50 feet."
     ],
     correctIndex: 0,
-    explanation: "The handbook prohibits following within 300 feet of a fire engine, law-enforcement vehicle, ambulance, or other emergency vehicle using its siren or flashing lights.",
+    explanation: "Do not follow within 300 feet of a fire engine, police vehicle, ambulance, or other emergency vehicle using a siren or flashing lights.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 45",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/",
     reviewedOn: "2026-12-22",
@@ -3993,14 +3993,14 @@ window.DMV_QUESTIONS = [
     id: "ca-241",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "A neighborhood electric vehicle can reach only 25 mph. May it use a road with a speed limit greater than 35 mph?",
+    prompt: "What is the highest posted speed limit on a road where you may drive a neighborhood electric vehicle?",
     choices: [
-      "No; the handbook restricts these vehicles from roads posted above 35 mph.",
-      "Yes; it may use any road if it stays in the right lane.",
-      "Yes; switching on its hazard lights removes the restriction."
+      "35 mph.",
+      "40 mph.",
+      "45 mph."
     ],
     correctIndex: 0,
-    explanation: "Neighborhood electric and low-speed vehicles have a maximum speed of 25 mph. The handbook restricts them from roads with a speed limit greater than 35 mph.",
+    explanation: "Neighborhood electric vehicles and low-speed vehicles have a top speed of 25 mph. They may not travel on roads with speed limits above 35 mph.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 46",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/",
     reviewedOn: "2026-12-22",
@@ -4012,14 +4012,14 @@ window.DMV_QUESTIONS = [
     id: "ca-242",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "A 16-year-old rides a bicycle. What does the handbook require regarding a helmet?",
+    prompt: "When must a 16-year-old bicyclist wear a helmet?",
     choices: [
-      "The rider must wear a helmet.",
-      "A helmet is required only after sunset.",
-      "A helmet is optional when using a bike lane."
+      "On every ride, including in a bike lane.",
+      "Only when riding outside a bike lane.",
+      "Only when riding between sunset and sunrise."
     ],
     correctIndex: 0,
-    explanation: "The handbook requires bicyclists under 18 to wear a helmet. Riding in a bicycle lane does not remove that responsibility.",
+    explanation: "Bicyclists under 18 must wear a helmet, even in a bicycle lane.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 47",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/",
     reviewedOn: "2026-12-22",
@@ -4031,14 +4031,14 @@ window.DMV_QUESTIONS = [
     id: "ca-243",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "At night, what front light must a bicycle have according to the handbook?",
+    prompt: "What front light is required on a bicycle at night?",
     choices: [
       "A white light visible from 300 feet.",
-      "A red light visible from 100 feet.",
-      "No front light if the rider wears a reflective jacket."
+      "A white light visible from 100 feet.",
+      "A red light visible from 300 feet."
     ],
     correctIndex: 0,
-    explanation: "The handbook lists a front lamp with a white light visible from 300 feet among required nighttime bicycle equipment. Reflective clothing does not replace the lamp.",
+    explanation: "A bicycle needs a white front light visible from 300 feet at night. Reflective clothing cannot replace the light.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 47",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/",
     reviewedOn: "2026-12-22",
@@ -4050,14 +4050,14 @@ window.DMV_QUESTIONS = [
     id: "ca-244",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "What do shared-roadway bicycle markings tell a driver?",
+    prompt: "What do shared roadway bicycle markings mean?",
     choices: [
-      "Bicyclists can occupy the lane.",
-      "The lane is closed to bicycles.",
-      "Drivers may pass bicyclists without leaving space."
+      "Bicyclists may use the traffic lane.",
+      "Only bicyclists may use the lane.",
+      "Bicyclists must ride on the shoulder."
     ],
     correctIndex: 0,
-    explanation: "Shared-roadway markings alert drivers that bicyclists may occupy the lane and help bicyclists maintain a safe position. They do not remove passing-clearance requirements.",
+    explanation: "These markings remind drivers that bicyclists can occupy the lane and help riders choose a safe position. Drivers must still allow room when passing.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 17",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/",
     reviewedOn: "2026-12-22",
@@ -4069,14 +4069,14 @@ window.DMV_QUESTIONS = [
     id: "ca-245",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Before reducing your speed, why should you check traffic behind you?",
+    prompt: "Why should you check the traffic behind you before slowing down?",
     choices: [
-      "Knowing what is behind can help you avoid a rear-end collision.",
-      "The rearview mirror shows every blind spot.",
-      "Drivers behind you are always able to stop in time."
+      "To help prevent a rear-end collision.",
+      "To see if you can skip signaling a turn.",
+      "To decide who has the right-of-way."
     ],
     correctIndex: 0,
-    explanation: "The handbook includes reducing speed among the times to check traffic behind. Rear awareness helps you plan a safe slowdown.",
+    explanation: "Knowing how closely another vehicle is following helps you plan a safe slowdown and avoid a rear-end collision.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 59",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/",
     reviewedOn: "2026-12-22",
@@ -4088,14 +4088,14 @@ window.DMV_QUESTIONS = [
     id: "ca-246",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "A vehicle merges too closely in front of you. What should you do to restore space?",
+    prompt: "A driver merges too closely in front of you. How should you create more following distance?",
     choices: [
-      "Take your foot off the accelerator.",
-      "Accelerate to follow it more closely.",
-      "Move closer and flash your high beams."
+      "Ease off the accelerator.",
+      "Match the other vehicle’s speed.",
+      "Flash your lights at the driver."
     ],
     correctIndex: 0,
-    explanation: "Easing off the accelerator creates space ahead. Do not respond to a close merge by following even more closely.",
+    explanation: "Taking your foot off the accelerator allows a gap to open. Avoid following the merging vehicle too closely.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 57",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/",
     reviewedOn: "2026-12-22",
@@ -4107,14 +4107,14 @@ window.DMV_QUESTIONS = [
     id: "ca-247",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "You leave a brightly lit area and enter a dark road at night. How should you adjust?",
+    prompt: "You leave a brightly lit parking lot for a dark road at night. What should you do?",
     choices: [
-      "Drive slowly until your eyes adjust to the darkness.",
-      "Speed up to get through the dark area quickly.",
-      "Look directly into oncoming headlights to adjust your eyes."
+      "Drive slowly until your eyes adjust.",
+      "Match the speed of traffic right away.",
+      "Look toward oncoming lights to adjust."
     ],
     correctIndex: 0,
-    explanation: "Your eyes need time to adjust when leaving bright lighting. The handbook says to drive slowly during that adjustment.",
+    explanation: "Your eyes need time to adjust to darkness. Drive slowly during that time.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 59",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/",
     reviewedOn: "2026-12-22",
@@ -4126,14 +4126,14 @@ window.DMV_QUESTIONS = [
     id: "ca-248",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "At night or in heavy fog, how should your speed relate to the distance you can see ahead?",
+    prompt: "At night or in heavy fog, how should you choose a safe speed?",
     choices: [
-      "Be able to stop within the visible distance; at night, stay within the distance lit by your headlights.",
-      "Stopping distance may exceed the visible distance if the road looks straight.",
-      "Only the posted limit matters, regardless of visibility."
+      "Make sure you can stop within the distance you can see.",
+      "Match the speed of the vehicle whose lights you can see.",
+      "Keep to the posted speed if the road appears straight."
     ],
     correctIndex: 0,
-    explanation: "At night, make sure you can stop within the distance lit by your headlights. In heavy fog, drive slowly enough to stop within the space you can see ahead. Postpone the trip or pull off safely if visibility makes driving unsafe.",
+    explanation: "At night you need room to stop within the area lit by your headlights. In heavy fog, slow enough to stop within sight. Delay your trip or pull off safely if you cannot see well enough to drive.",
     source: "CA Driver’s Handbook (rev. 6/2025) · pp. 59, 64",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/",
     reviewedOn: "2026-12-22",
@@ -4145,14 +4145,14 @@ window.DMV_QUESTIONS = [
     id: "ca-249",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Why should you be especially cautious on bridges and overpasses in freezing conditions?",
+    prompt: "Why should you be especially careful on bridges and overpasses in freezing weather?",
     choices: [
-      "They tend to freeze before the rest of the road and may have icy spots.",
-      "Their surfaces always remain warmer than nearby roads.",
-      "Ice cannot form on an elevated roadway."
+      "They can freeze before the rest of the road.",
+      "They usually freeze after the rest of the road.",
+      "They develop ice only when snow is falling."
     ],
     correctIndex: 0,
-    explanation: "An otherwise clear road can lead onto an icy bridge or overpass. The handbook warns that these structures tend to freeze before the rest of the road.",
+    explanation: "Bridges and overpasses tend to freeze first. You can encounter icy spots even when the road leading up to a bridge is clear.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 61",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/",
     reviewedOn: "2026-12-22",
@@ -4164,14 +4164,14 @@ window.DMV_QUESTIONS = [
     id: "ca-250",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "On a slippery road, when does the handbook recommend shifting to a low gear for a steep hill?",
+    prompt: "On a slippery road, when should you shift to a low gear for a steep downhill grade?",
     choices: [
-      "Before going down the hill.",
-      "Only after the vehicle begins to skid.",
-      "Only after reaching the bottom of the hill."
+      "Before you begin the descent.",
+      "Halfway down the hill.",
+      "When the tires begin to skid."
     ],
     correctIndex: 0,
-    explanation: "Prepare before the descent. The handbook lists shifting to low gear before going down a steep hill as a way to help prevent skidding.",
+    explanation: "Shifting to low gear before going down a steep hill helps prevent skidding on slippery roads.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 60",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/",
     reviewedOn: "2026-12-22",
@@ -4183,14 +4183,14 @@ window.DMV_QUESTIONS = [
     id: "ca-252",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Which step does the handbook recommend to help manage sun glare?",
+    prompt: "How can you reduce glare from the sun while driving?",
     choices: [
-      "Keep the inside and outside of the windshield clean.",
-      "Follow the vehicle ahead more closely to use its shadow.",
-      "Leave dust on the windshield to reduce brightness."
+      "Clean both sides of your windshield.",
+      "Use high beams when facing the sun.",
+      "Drive close behind a taller vehicle."
     ],
     correctIndex: 0,
-    explanation: "A clean windshield is one of the handbook’s glare precautions. It also recommends keeping space around the vehicle and watching carefully for pedestrians.",
+    explanation: "Keep the windshield clean inside and out to reduce glare. Leave space around your vehicle and watch carefully for pedestrians.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 60",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/",
     reviewedOn: "2026-12-22",
@@ -4202,14 +4202,14 @@ window.DMV_QUESTIONS = [
     id: "ca-253",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "You can see a collision or hazard ahead. Which action can warn drivers behind you?",
+    prompt: "You see a collision ahead. How can you warn drivers behind you?",
     choices: [
       "Turn on your emergency flashers.",
-      "Accelerate toward the hazard.",
-      "Turn off all lights so other drivers can see past you."
+      "Switch on your high beams.",
+      "Turn on your left turn signal."
     ],
     correctIndex: 0,
-    explanation: "The handbook lists emergency flashers, light brake-pedal taps, or a hand signal as ways to warn following drivers of a hazard ahead.",
+    explanation: "Emergency flashers, light taps on the brake pedal, or a hand signal can warn drivers behind you of a collision or other hazard.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 12",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/introduction-to-driving/",
     reviewedOn: "2026-12-22",
@@ -4221,14 +4221,14 @@ window.DMV_QUESTIONS = [
     id: "ca-254",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "May you throw a lit cigarette or another glowing substance from your vehicle?",
+    prompt: "When may you throw a lit cigarette from your vehicle?",
     choices: [
-      "No; the handbook prohibits throwing flaming or glowing substances from a vehicle.",
-      "Yes; if no other vehicle is nearby.",
-      "Yes; if you throw it onto a paved shoulder."
+      "Under no circumstances.",
+      "When the shoulder is paved.",
+      "When no traffic is nearby."
     ],
     correctIndex: 0,
-    explanation: "The handbook prohibits throwing a cigarette, cigar, or any other flaming or glowing substance from a vehicle. An empty or paved shoulder does not make it acceptable.",
+    explanation: "Never throw a cigarette, cigar, or any other flaming or glowing substance from your vehicle, even onto an empty paved shoulder.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 52",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont2/",
     reviewedOn: "2026-12-22",
@@ -4240,14 +4240,14 @@ window.DMV_QUESTIONS = [
     id: "ca-255",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "You signed a traffic ticket promising to appear in court, then fail to appear. What may DMV do?",
+    prompt: "You sign a traffic ticket but fail to appear in court as promised. What may DMV do?",
     choices: [
       "Suspend your driving privilege until you appear.",
-      "Automatically remove the ticket after 30 days.",
-      "Treat the signature as payment of the fine."
+      "Restrict your driving to work trips for 30 days.",
+      "Remove the citation when your license expires."
     ],
     correctIndex: 0,
-    explanation: "Signing a citation is a promise to appear. The handbook says failure to appear may result in suspension until you appear and places the failure on your driving record.",
+    explanation: "Signing a traffic ticket is a promise to appear in court. Failure to appear goes on your driving record and may lead to suspension until you appear.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 54",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont2/",
     reviewedOn: "2026-12-22",
@@ -4266,7 +4266,7 @@ window.DMV_QUESTIONS = [
       "30 days."
     ],
     correctIndex: 0,
-    explanation: "The handbook gives a buyer 10 days to transfer ownership. Do not confuse that with the seller’s separate five-day notification requirement.",
+    explanation: "The buyer has 10 days to transfer ownership. The seller has a separate five-day deadline to notify DMV.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 79",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/vehicle-registration-requirements/",
     reviewedOn: "2026-12-22",
@@ -4278,14 +4278,14 @@ window.DMV_QUESTIONS = [
     id: "ca-257",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "You become a California resident or get a job in California. How long does the handbook give you to register an out-of-state vehicle?",
+    prompt: "You become a California resident or get a job in California. How long do you have to register your out-of-state vehicle?",
     choices: [
       "20 days.",
-      "60 days.",
-      "One year."
+      "30 days.",
+      "60 days."
     ],
     correctIndex: 0,
-    explanation: "The handbook specifies 20 days after becoming a resident or getting a job in California for registering an out-of-state vehicle.",
+    explanation: "Register your out-of-state vehicle within 20 days of becoming a California resident or getting a job in California.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 79",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/vehicle-registration-requirements/",
     reviewedOn: "2026-12-22",
@@ -4297,14 +4297,14 @@ window.DMV_QUESTIONS = [
     id: "ca-258",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "An officer gives you a Notice of Priority Reexamination with the top box checked. How soon must you contact DMV to begin the process?",
+    prompt: "An officer gives you a Notice of Priority Reexamination with the top box checked. How soon must you contact DMV?",
     choices: [
       "Within five working days.",
-      "Within 30 calendar days.",
-      "Only when your license is due for renewal."
+      "Within ten working days.",
+      "Within 30 calendar days."
     ],
     correctIndex: 0,
-    explanation: "Read the notice carefully. The handbook says failing to contact DMV within five working days will automatically suspend your driving privilege.",
+    explanation: "Contact DMV within five working days to start the process. Missing that deadline automatically suspends your driving privilege.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 81",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/driver-safety/",
     reviewedOn: "2026-12-22",
@@ -4316,14 +4316,14 @@ window.DMV_QUESTIONS = [
     id: "ca-259",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "You know someone who no longer drives safely. What form does the handbook identify for requesting a DMV review?",
+    prompt: "You know someone who can no longer drive safely. Which form can you send DMV to request a review of their driving ability?",
     choices: [
-      "Request for Driver Reexamination, DS 699.",
-      "Report of Traffic Accident, SR 1.",
+      "Request for Driver Reexamination (DS 699).",
+      "Report of Traffic Accident (SR 1).",
       "Notice of Transfer and Release of Liability."
     ],
     correctIndex: 0,
-    explanation: "DS 699 requests review of a driver’s qualifications. It is different from the collision report and vehicle-sale forms.",
+    explanation: "Use DS 699 to ask DMV to review a driver’s qualifications. The other forms report a collision or a transfer of vehicle ownership.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 56",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont2/",
     reviewedOn: "2026-12-22",
@@ -4335,14 +4335,14 @@ window.DMV_QUESTIONS = [
     id: "ca-260",
     officialSample: false,
     category: "Teen Permit & Alcohol/Drugs",
-    prompt: "A minor fails the DMV knowledge test. How long must they wait before retaking it?",
+    prompt: "If you are under 18 and fail the knowledge test, how long must you wait to try again, excluding the day you failed?",
     choices: [
-      "Seven days, not counting the day of the failure.",
-      "Until the next business day.",
-      "Fourteen days, not counting the day of the failure."
+      "Seven days.",
+      "One day.",
+      "Fourteen days."
     ],
     correctIndex: 0,
-    explanation: "The knowledge-test retake waiting period for minors is seven days, excluding the failure day. Do not confuse it with the separate behind-the-wheel retest waiting period.",
+    explanation: "Minors must wait seven days to retake the knowledge test. The day of the failed attempt does not count. The behind-the-wheel test has a separate waiting period.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 5",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/the-testing-process/",
     reviewedOn: "2026-12-22",
@@ -4355,14 +4355,14 @@ window.DMV_QUESTIONS = [
     id: "ca-261",
     officialSample: false,
     category: "Teen Permit & Alcohol/Drugs",
-    prompt: "A 16-year-old has just received an instruction permit. What must happen before they use it to practice driving?",
+    prompt: "You are 16 and just received your instruction permit. When can you start using it?",
     choices: [
-      "Begin behind-the-wheel training with an instructor who validates the permit.",
-      "Drive alone for one hour to activate the permit.",
-      "Wait one day, then practice alone on residential roads."
+      "When an instructor starts your driving lessons and validates it.",
+      "When a parent signs your practice log and agrees to supervise you.",
+      "When a licensed driver age 25 or older agrees to ride with you."
     ],
     correctIndex: 0,
-    explanation: "The handbook says to wait to use a minor’s instruction permit until behind-the-wheel training begins and the instructor validates it. Receiving the permit alone does not authorize driving alone.",
+    explanation: "A minor must begin behind-the-wheel training with an instructor who validates the permit. Receiving a permit does not allow you to drive alone.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 3",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/getting-an-instruction-permit-and-drivers-license/",
     reviewedOn: "2026-12-22",
@@ -4375,14 +4375,14 @@ window.DMV_QUESTIONS = [
     id: "ca-262",
     officialSample: false,
     category: "Teen Permit & Alcohol/Drugs",
-    prompt: "A provisional driver qualifies for an exception because of schooling or a school activity. Whose signed note must they carry?",
+    prompt: "You need to drive during restricted hours for a school activity. Who must sign the note you carry with your provisional license?",
     choices: [
-      "The school principal’s, dean’s, or designee’s note.",
-      "A classmate’s note confirming the activity.",
-      "A note signed only by the student."
+      "Your principal, dean, or their designee.",
+      "Your parent or legal guardian.",
+      "Your driving instructor acting on their own."
     ],
     correctIndex: 0,
-    explanation: "The handbook requires a signed note from the principal, dean, or designee for the schooling or school-activity exception.",
+    explanation: "The school exception covers classes and school activities. Carry a note signed by your principal, dean, or someone they designate.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 4",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/getting-an-instruction-permit-and-drivers-license/",
     reviewedOn: "2026-12-22",
@@ -4395,14 +4395,14 @@ window.DMV_QUESTIONS = [
     id: "ca-263",
     officialSample: false,
     category: "Teen Permit & Alcohol/Drugs",
-    prompt: "A provisional driver must drive an immediate family member under a qualifying exception. What documentation does the handbook require?",
+    prompt: "You have a provisional license and must drive an immediate family member during restricted hours. Who must sign your note?",
     choices: [
-      "A parent or guardian’s signed note stating the reason, the family member, and when the need will end.",
-      "Only a verbal request from the family member.",
-      "A note signed by any passenger under 20."
+      "Your parent or legal guardian.",
+      "Your driving instructor.",
+      "A licensed driver who is at least 25."
     ],
     correctIndex: 0,
-    explanation: "The immediate-family exception requires the parent or legal guardian’s signed note with the reason, the family member, and the date the need ends.",
+    explanation: "Your parent or legal guardian must sign a note identifying the family member, why you need to drive, and the date the need will end.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 4",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/getting-an-instruction-permit-and-drivers-license/",
     reviewedOn: "2026-12-22",
@@ -4415,14 +4415,14 @@ window.DMV_QUESTIONS = [
     id: "ca-264",
     officialSample: false,
     category: "Teen Permit & Alcohol/Drugs",
-    prompt: "A provisional driver turns 18 while a suspension or probation sentence is still in effect. Does the birthday end that penalty?",
+    prompt: "Your provisional license is suspended. What happens if you turn 18 before the suspension ends?",
     choices: [
-      "No; turning 18 does not erase or end an existing restriction, suspension, or probation sentence.",
-      "Yes; every provisional-license penalty ends automatically at 18.",
-      "Yes; provided the driver has paid for a replacement license card."
+      "The suspension remains in effect.",
+      "The suspension ends on your birthday.",
+      "The suspension becomes a warning."
     ],
     correctIndex: 0,
-    explanation: "Age 18 ends ordinary provisional status, but the handbook says existing restrictions, suspensions, and probation sentences continue.",
+    explanation: "Turning 18 ends ordinary provisional status. It does not cancel an existing restriction, suspension, or probation sentence.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 55",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont2/",
     reviewedOn: "2026-12-22",
@@ -4435,14 +4435,14 @@ window.DMV_QUESTIONS = [
     id: "ca-265",
     officialSample: false,
     category: "Right-of-Way & Turns",
-    prompt: "You face a circular red light, with no sign prohibiting a right turn. What must you do before turning right?",
+    prompt: "You want to turn right at a circular red light. No sign prohibits the turn. When may you turn?",
     choices: [
-      "Stop completely, check for traffic and pedestrians, and turn only when safe.",
-      "Slow down and turn without stopping if the crosswalk is empty.",
-      "Turn immediately because right turns always have priority."
+      "After stopping fully and yielding to others.",
+      "After slowing down if there is no cross traffic.",
+      "Only after the light changes to green."
     ],
     correctIndex: 0,
-    explanation: "A right turn on a circular red light requires a complete stop and the same safety checks as other right turns. A red arrow is a different signal and prohibits the turn until green.",
+    explanation: "Stop completely and check for pedestrians, bicyclists, and other traffic. Turn only when safe. A red arrow prohibits the turn until you get a green signal.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 18",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/",
     reviewedOn: "2026-12-22",
@@ -4454,14 +4454,14 @@ window.DMV_QUESTIONS = [
     id: "ca-267",
     officialSample: false,
     category: "Signs & Signals",
-    prompt: "Your left arm is extended straight out of the driver’s window. Which hand-and-arm signal is this?",
+    prompt: "A driver extends their left arm straight out of the window. What does this signal mean?",
     choices: [
       "Left turn.",
       "Right turn.",
       "Slow or stop."
     ],
     correctIndex: 0,
-    explanation: "The handbook’s hand-signal diagram shows a straight left arm for a left turn, a bent-up arm for a right turn, and a bent-down arm for slowing or stopping.",
+    explanation: "A straight left arm signals a left turn. Bending it upward signals a right turn, and bending it downward signals slowing or stopping.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 10",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/introduction-to-driving/",
     reviewedOn: "2026-12-22",
@@ -4473,14 +4473,14 @@ window.DMV_QUESTIONS = [
     id: "ca-268",
     officialSample: false,
     category: "Parking & Speed Limits",
-    prompt: "You are towing a trailer. What maximum speed does the handbook specify, subject to lower posted limits and safe conditions?",
+    prompt: "You are towing a trailer on a freeway posted at 65 mph. In ideal conditions, what is your maximum speed?",
     choices: [
       "55 mph.",
-      "65 mph.",
-      "70 mph if other traffic is moving that fast."
+      "60 mph.",
+      "65 mph."
     ],
     correctIndex: 0,
-    explanation: "The handbook specifies 55 mph for vehicles towing trailers. A posted or condition-dependent lower speed still applies when necessary.",
+    explanation: "The maximum speed while towing a trailer is 55 mph. Obey any lower posted limit and slow down further when conditions require it.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 67",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving-cont2/",
     reviewedOn: "2026-12-22",
@@ -4492,14 +4492,14 @@ window.DMV_QUESTIONS = [
     id: "ca-269",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Compared with an empty truck, what should you expect from a large truck carrying a load?",
+    prompt: "How does carrying a full load affect a large truck’s stopping distance at the same speed?",
     choices: [
-      "It takes longer to stop; do not cut in front and suddenly slow down.",
-      "It always stops in a shorter distance.",
-      "It can stop as quickly as a small passenger car in every condition."
+      "It takes more distance to stop.",
+      "It takes less distance to stop.",
+      "It takes the same distance to stop."
     ],
     correctIndex: 0,
-    explanation: "The handbook says a loaded large truck takes longer to stop than an empty one. Avoid moving in front of a truck and suddenly slowing or stopping.",
+    explanation: "A loaded truck needs more room to stop than an empty truck. Do not pull in front of a truck and suddenly slow down or stop.",
     source: "CA Driver’s Handbook (rev.6/2025) · pp.42–43",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/",
     reviewedOn: "2026-12-22",
@@ -4511,14 +4511,14 @@ window.DMV_QUESTIONS = [
     id: "ca-270",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Crossing devices or a person warns that a train is coming. How far from the nearest track must you stop?",
+    prompt: "A railroad signal or a person warns you that a train is coming. What is the minimum stopping distance from the nearest track?",
     choices: [
-      "At least 15 feet.",
-      "Within 5 feet.",
-      "With the front wheels just touching the nearest rail."
+      "15 feet.",
+      "5 feet.",
+      "10 feet."
     ],
     correctIndex: 0,
-    explanation: "The handbook requires stopping at least 15 feet from the nearest track when crossing devices or a person warns that a train is coming. Wait until you can cross safely.",
+    explanation: "Stop at least 15 feet from the nearest track and wait until you can cross safely.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 51",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/",
     reviewedOn: "2026-12-22",
@@ -4530,14 +4530,14 @@ window.DMV_QUESTIONS = [
     id: "ca-271",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "On a two-lane road, a bicyclist is ahead on your right and a vehicle is approaching in the opposite lane. How should you handle the two hazards?",
+    prompt: "On a two-lane road, a bicyclist is ahead on your right. An oncoming car leaves too little room to pass safely. What should you do?",
     choices: [
-      "Slow down, let the oncoming vehicle pass, then pass the bicyclist only when there is safe space.",
-      "Squeeze between both at the same time without slowing.",
-      "Honk and require the bicyclist to leave the roadway."
+      "Slow down and let the car pass before passing the bicyclist.",
+      "Speed up to pass the bicyclist before the car reaches you.",
+      "Sound your horn so the bicyclist moves onto the shoulder."
     ],
     correctIndex: 0,
-    explanation: "The handbook recommends handling one danger at a time. Let the oncoming vehicle pass before moving left to provide safe bicycle clearance.",
+    explanation: "Handle one hazard at a time. Let the oncoming car pass, then move left to pass the bicyclist only when you have enough room.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 68",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving-cont2/",
     reviewedOn: "2026-12-22",
@@ -4549,14 +4549,14 @@ window.DMV_QUESTIONS = [
     id: "ca-272",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "What should you carry when driving in snowy areas?",
+    prompt: "What should you carry for better tire traction when driving in snowy areas?",
     choices: [
-      "The correct number and type of snow chains for your vehicle.",
-      "Any single chain, regardless of tire or vehicle type.",
-      "Only a tow rope, because chains do not increase traction."
+      "The right number and type of chains for your vehicle.",
+      "One tire chain to use on whichever wheel slips first.",
+      "Chains of any size for the two front tires."
     ],
     correctIndex: 0,
-    explanation: "Snow chains give tires more traction. The handbook says to carry the correct number and type for the vehicle.",
+    explanation: "Snow chains improve traction. Carry the correct number and type for the vehicle you are driving.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 62",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/",
     reviewedOn: "2026-12-22",
@@ -4568,14 +4568,14 @@ window.DMV_QUESTIONS = [
     id: "ca-273",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "Railroad gates remain lowered, but you do not see a train. What should you do?",
+    prompt: "Railroad gates stay down, but you see no train approaching. What should you do?",
     choices: [
-      "Do not go around the gates; call the posted railroad emergency number or 911.",
-      "Drive around the gates after waiting one minute.",
-      "Lift the gate if another driver watches for trains."
+      "Stay stopped and call the posted railroad emergency number or 911.",
+      "Wait one minute and go around the gates if the tracks look clear.",
+      "Ask a passenger to check both directions before driving around the gates."
     ],
     correctIndex: 0,
-    explanation: "Lowered gates are not permission to proceed simply because no train is visible. The handbook directs you to call the posted railroad emergency number or 911.",
+    explanation: "Never go around lowered gates or under gates that are coming down. If they stay down with no train in sight, call the posted railroad emergency number or 911.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 51",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/",
     reviewedOn: "2026-12-22",
@@ -4587,14 +4587,14 @@ window.DMV_QUESTIONS = [
     id: "ca-275",
     officialSample: false,
     category: "Rules of the Road",
-    prompt: "Traffic speeds differ between lanes. What does the handbook recommend about repeatedly switching lanes?",
+    prompt: "Traffic in the next lane speeds up and slows down repeatedly. What is the safest way to proceed?",
     choices: [
-      "Stay in one lane as much as possible and do not weave in and out of traffic.",
-      "Keep switching to whichever lane is momentarily fastest.",
-      "Use the center left-turn lane to bypass slow traffic."
+      "Stay in your lane as much as possible.",
+      "Switch lanes whenever the other lane moves faster.",
+      "Change lanes each time traffic ahead slows."
     ],
     correctIndex: 0,
-    explanation: "The handbook tells drivers to stay in one lane as much as possible. Last-minute lane or direction changes may increase collision risk.",
+    explanation: "Avoid weaving in and out of traffic. Last-minute changes in lane or direction can increase your risk of a collision.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 15",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/",
     reviewedOn: "2026-12-22",
@@ -4606,20 +4606,806 @@ window.DMV_QUESTIONS = [
     id: "ca-276",
     officialSample: false,
     category: "Safe Driving & Sharing the Road",
-    prompt: "During a traffic stop, an officer asks permission to search your vehicle. If you do not consent, what does the handbook say you may do?",
+    prompt: "An officer asks permission to search your vehicle during a traffic stop. What should you do if you do not consent?",
     choices: [
-      "Clearly say you do not give permission, but do not resist or obstruct if the officer proceeds under legal authority.",
-      "Physically block the officer from searching under any circumstances.",
-      "Drive away before the officer answers your objection."
+      "Clearly refuse permission without obstructing the officer.",
+      "Stay silent because you cannot refuse a search request.",
+      "Prevent the search until the officer shows a written warrant."
     ],
     correctIndex: 0,
-    explanation: "The handbook distinguishes declining a request for consent from resisting an officer. An officer may have legal authority to search in some circumstances even without consent.",
+    explanation: "You may clearly state that you do not consent. An officer may have legal authority to search without your permission. Do not resist or obstruct the search.",
     source: "CA Driver’s Handbook (rev. 6/2025) · p. 30",
     sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads-cont1/",
     reviewedOn: "2026-12-22",
     curriculumArea: "safe-driving",
     studyTopic: "ca-276",
     handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads-cont1/"
+  },
+  {
+    id: "ca-277",
+    officialSample: false,
+    category: "Signs & Signals",
+    prompt: "The light turns solid yellow as you approach an intersection. What should you do?",
+    choices: [
+      "Continue at the same speed until the light turns red.",
+      "Stop if you can do so safely.",
+      "Slow down and enter if no one is crossing."
+    ],
+    correctIndex: 1,
+    explanation: "A steady yellow light warns that red is next. Stop if you can do so safely. If you cannot, cross cautiously.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 33",
+    curriculumArea: "signs-signals",
+    studyTopic: "ca-277",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/"
+  },
+  {
+    id: "ca-278",
+    officialSample: false,
+    category: "Signs & Signals",
+    prompt: "Your green left arrow changes to a steady yellow arrow. What does this mean?",
+    choices: [
+      "Your protected turn is ending.",
+      "You may turn after a full stop.",
+      "Oncoming traffic now has a green light."
+    ],
+    correctIndex: 0,
+    explanation: "The protected turn is ending. If you are already in the intersection or cannot stop safely, finish your turn cautiously. Watch for the next signal.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 33",
+    curriculumArea: "signs-signals",
+    studyTopic: "ca-278",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/"
+  },
+  {
+    id: "ca-279",
+    officialSample: false,
+    category: "Right-of-Way & Turns",
+    prompt: "You stop at a four-way stop. A car on your right stops just after you. You are both going straight. Who should go first?",
+    choices: [
+      "The driver on your right.",
+      "The driver on the wider street.",
+      "You, since you stopped first."
+    ],
+    correctIndex: 2,
+    explanation: "After stopping, the first vehicle to arrive goes first. Yield to the driver on your right if you arrive at the same time. Proceed only when safe.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 39",
+    curriculumArea: "right-of-way",
+    studyTopic: "ca-279",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/"
+  },
+  {
+    id: "ca-280",
+    officialSample: false,
+    category: "Safe Driving & Sharing the Road",
+    prompt: "You enter a mountain tunnel on a sunny afternoon. Which lights should you use?",
+    choices: [
+      "Parking lights.",
+      "Headlights.",
+      "Emergency flashers."
+    ],
+    correctIndex: 1,
+    explanation: "Use headlights in tunnels and on mountain roads even in daylight. Parking lights alone are insufficient.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 11",
+    curriculumArea: "safe-driving",
+    studyTopic: "ca-280",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/introduction-to-driving/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/introduction-to-driving/"
+  },
+  {
+    id: "ca-281",
+    officialSample: false,
+    category: "Right-of-Way & Turns",
+    prompt: "You are parked at the curb and see no other traffic. When should you signal?",
+    choices: [
+      "Before you pull away from the curb.",
+      "After you enter the traffic lane.",
+      "Only when another vehicle approaches."
+    ],
+    correctIndex: 0,
+    explanation: "Signal before pulling up to or away from the curb, even when you see no other vehicles.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 11",
+    curriculumArea: "right-of-way",
+    studyTopic: "ca-281",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/introduction-to-driving/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/introduction-to-driving/"
+  },
+  {
+    id: "ca-282",
+    officialSample: false,
+    category: "Safe Driving & Sharing the Road",
+    prompt: "A collision causes $1,500 in property damage. How long do you have to file an SR 1 with DMV?",
+    choices: [
+      "5 days.",
+      "30 days.",
+      "10 days."
+    ],
+    correctIndex: 2,
+    explanation: "Each driver must report the collision to DMV within 10 days when damage exceeds $1,000 or anyone is injured or killed. A police report does not replace the SR 1.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 78",
+    curriculumArea: "insurance-collisions",
+    studyTopic: "ca-282",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/financial-responsibility-insurance-requirements-and-collisions/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/financial-responsibility-insurance-requirements-and-collisions/"
+  },
+  {
+    id: "ca-283",
+    officialSample: false,
+    category: "Teen Permit & Alcohol/Drugs",
+    prompt: "In your first year as a minor driver, you have two at-fault collisions and one traffic conviction. What penalty applies?",
+    choices: [
+      "A 30-day restriction and a year of probation.",
+      "A six-month suspension and a year of probation.",
+      "A one-year suspension and six months of probation."
+    ],
+    correctIndex: 1,
+    explanation: "Three at-fault collisions, traffic violation convictions, or a combination of three result in a six-month suspension and one year of probation.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 55",
+    curriculumArea: "teen-rules",
+    studyTopic: "ca-283",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont2/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont2/",
+    studyStrand: "teen-responsibilities"
+  },
+  {
+    id: "ca-284",
+    officialSample: false,
+    category: "Teen Permit & Alcohol/Drugs",
+    prompt: "You are 19 and taking a sealed bottle of wine to a family dinner. Who must be with you in the car?",
+    choices: [
+      "Someone at least 21 years old.",
+      "Someone at least 18 years old.",
+      "A licensed driver of any age."
+    ],
+    correctIndex: 0,
+    explanation: "For this personal trip, a driver under 21 needs someone 21 or older in the vehicle even if the bottle is unopened. The employment exception does not apply.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 75",
+    curriculumArea: "alcohol-drugs",
+    studyTopic: "ca-284",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/alcohol-and-drugs/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/alcohol-and-drugs/"
+  },
+  {
+    id: "ca-285",
+    officialSample: false,
+    category: "Teen Permit & Alcohol/Drugs",
+    prompt: "You are under 21. A preliminary breath test shows a blood alcohol concentration of 0.05%. What test may an officer require next?",
+    choices: [
+      "A urine test only.",
+      "A saliva test only.",
+      "A breath or blood test."
+    ],
+    correctIndex: 2,
+    explanation: "A preliminary reading of 0.05% or higher can lead to a further breath or blood test. The under-21 driving limit is already reached at 0.01%.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 75",
+    curriculumArea: "alcohol-drugs",
+    studyTopic: "ca-285",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/alcohol-and-drugs/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/alcohol-and-drugs/"
+  },
+  {
+    id: "ca-286",
+    officialSample: false,
+    category: "Teen Permit & Alcohol/Drugs",
+    prompt: "What is the minimum age for a regular California Class C instruction permit?",
+    choices: [
+      "15 years old.",
+      "15½ years old.",
+      "16 years old."
+    ],
+    correctIndex: 1,
+    explanation: "The minimum permit age is 15½. A minor must be at least 16 for a provisional driver’s license.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 3",
+    curriculumArea: "teen-rules",
+    studyTopic: "ca-286",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/getting-an-instruction-permit-and-drivers-license/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/getting-an-instruction-permit-and-drivers-license/",
+    studyStrand: "permit-practice"
+  },
+  {
+    id: "ca-287",
+    officialSample: false,
+    category: "Teen Permit & Alcohol/Drugs",
+    prompt: "Your parents share joint custody of you. Who must sign your application for an instruction permit?",
+    choices: [
+      "Both parents.",
+      "Either parent.",
+      "Your driving instructor."
+    ],
+    correctIndex: 0,
+    explanation: "When parents or guardians share joint custody, both must sign the minor’s application.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 3",
+    curriculumArea: "teen-rules",
+    studyTopic: "ca-287",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/getting-an-instruction-permit-and-drivers-license/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/getting-an-instruction-permit-and-drivers-license/",
+    studyStrand: "permit-practice"
+  },
+  {
+    id: "ca-288",
+    officialSample: false,
+    category: "Teen Permit & Alcohol/Drugs",
+    prompt: "You are 17 and have a provisional license. Which activity is prohibited?",
+    choices: [
+      "Driving yourself to a daytime job.",
+      "Driving to school before noon.",
+      "Driving passengers for pay."
+    ],
+    correctIndex: 2,
+    explanation: "A provisional license does not authorize driving for pay. Commuting to a job is different from being paid to drive. Ordinary provisional restrictions still apply.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 4",
+    curriculumArea: "teen-rules",
+    studyTopic: "ca-288",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/getting-an-instruction-permit-and-drivers-license/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/getting-an-instruction-permit-and-drivers-license/",
+    studyStrand: "provisional-limits"
+  },
+  {
+    id: "ca-289",
+    officialSample: false,
+    category: "Safe Driving & Sharing the Road",
+    prompt: "How much should you normally reduce your speed when the road is wet?",
+    choices: [
+      "1 to 2 mph.",
+      "5 to 10 mph.",
+      "15 to 20 mph."
+    ],
+    correctIndex: 1,
+    explanation: "The handbook recommends slowing by 5 to 10 mph on a wet road. Slow further when needed for safety.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 61",
+    curriculumArea: "safe-driving",
+    studyTopic: "ca-289",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/"
+  },
+  {
+    id: "ca-290",
+    officialSample: false,
+    category: "Safe Driving & Sharing the Road",
+    prompt: "How much should you reduce your normal driving speed on packed snow?",
+    choices: [
+      "By one-half.",
+      "By one-fourth.",
+      "By one-third."
+    ],
+    correctIndex: 0,
+    explanation: "Reduce your speed by half on packed snow. If you normally drive 40 mph, slow to 20 mph or less if conditions require it.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 61",
+    curriculumArea: "safe-driving",
+    studyTopic: "ca-290",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/"
+  },
+  {
+    id: "ca-291",
+    officialSample: false,
+    category: "Safe Driving & Sharing the Road",
+    prompt: "What is the highest speed the handbook recommends on ice?",
+    choices: [
+      "15 mph.",
+      "10 mph.",
+      "5 mph."
+    ],
+    correctIndex: 2,
+    explanation: "If you must drive on ice, slow to 5 mph or less and leave extra space ahead.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 61",
+    curriculumArea: "safe-driving",
+    studyTopic: "ca-291",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/"
+  },
+  {
+    id: "ca-292",
+    officialSample: false,
+    category: "Rules of the Road",
+    prompt: "You are entering traffic from a stop on a city street. About how much space should you allow?",
+    choices: [
+      "About 50 feet.",
+      "About 150 feet.",
+      "About 300 feet."
+    ],
+    correctIndex: 1,
+    explanation: "Allow about half a block (150 feet) on a city street and a full block (300 feet) on a highway. You need space to reach traffic speed.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 24",
+    curriculumArea: "lanes-passing",
+    studyTopic: "ca-292",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/"
+  },
+  {
+    id: "ca-293",
+    officialSample: false,
+    category: "Rules of the Road",
+    prompt: "Before passing on a two-lane road, what minimum distance should you allow to the next hill or curve?",
+    choices: [
+      "At least one-third of a mile.",
+      "At least 300 feet.",
+      "At least one-tenth of a mile."
+    ],
+    correctIndex: 0,
+    explanation: "Allow at least one-third of a mile before a hill or curve. Do not pass if you cannot see approaching traffic or lack room to return to your lane.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 24",
+    curriculumArea: "lanes-passing",
+    studyTopic: "ca-293",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/"
+  },
+  {
+    id: "ca-294",
+    officialSample: false,
+    category: "Signs & Signals",
+    prompt: "At night, the pavement reflectors ahead shine red in your headlights. What does this mean?",
+    choices: [
+      "A lane ends ahead.",
+      "You are going the wrong way.",
+      "You are entering a work zone."
+    ],
+    correctIndex: 1,
+    explanation: "Red road reflectors facing you warn that you are traveling against traffic. Get out of the path of oncoming vehicles as soon as you can safely do so.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 38",
+    curriculumArea: "signs-signals",
+    studyTopic: "ca-294",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/"
+  },
+  {
+    id: "ca-295",
+    officialSample: false,
+    category: "Safe Driving & Sharing the Road",
+    prompt: "A flagger at a road construction site signals you to stop. The lane ahead looks clear. What should you do?",
+    choices: [
+      "Continue at the work zone speed limit.",
+      "Wait for a police officer to signal.",
+      "Stop as the flagger directs."
+    ],
+    correctIndex: 2,
+    explanation: "Follow the flagger’s instructions. Workers may know about hazards you cannot see.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 49",
+    curriculumArea: "sharing-road",
+    studyTopic: "ca-295",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/"
+  },
+  {
+    id: "ca-296",
+    officialSample: false,
+    category: "Safe Driving & Sharing the Road",
+    prompt: "A pedestrian is crossing your lane where there is no crosswalk. What should you do?",
+    choices: [
+      "Slow down or stop to let the person cross.",
+      "Sound your horn and keep your speed.",
+      "Change lanes and pass in front of the person."
+    ],
+    correctIndex: 0,
+    explanation: "Use caution and slow down or stop so the pedestrian can finish crossing safely, even where there is no crosswalk.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 41",
+    curriculumArea: "sharing-road",
+    studyTopic: "ca-296",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/"
+  },
+  {
+    id: "ca-297",
+    officialSample: false,
+    category: "Safe Driving & Sharing the Road",
+    prompt: "You approach a crosswalk with warning lights that are off. What should you do?",
+    choices: [
+      "Watch for pedestrians only if the lights flash.",
+      "Check for pedestrians and be ready to stop.",
+      "Stop and wait for the lights to flash."
+    ],
+    correctIndex: 1,
+    explanation: "Look for pedestrians whether or not the lights are flashing. Be ready to stop and yield.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 41",
+    curriculumArea: "sharing-road",
+    studyTopic: "ca-297",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/"
+  },
+  {
+    id: "ca-298",
+    officialSample: false,
+    category: "Teen Permit & Alcohol/Drugs",
+    prompt: "Who may eat a cannabis product while traveling in an ordinary private passenger car?",
+    choices: [
+      "An adult passenger in the back seat.",
+      "Any passenger who is at least 21.",
+      "Neither the driver nor the passengers."
+    ],
+    correctIndex: 2,
+    explanation: "Drivers and passengers in an ordinary car may not smoke or eat cannabis while traveling. Legal purchase does not permit use in the car.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 72",
+    curriculumArea: "alcohol-drugs",
+    studyTopic: "ca-298",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/alcohol-and-drugs/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/alcohol-and-drugs/"
+  },
+  {
+    id: "ca-299",
+    officialSample: false,
+    category: "Safe Driving & Sharing the Road",
+    prompt: "How does following another vehicle too closely affect your driving?",
+    choices: [
+      "It limits your view of the road ahead.",
+      "It shortens the distance you need to stop.",
+      "It gives you more time to react to a stop."
+    ],
+    correctIndex: 0,
+    explanation: "The vehicle ahead blocks your view and leaves you less time to react if the driver brakes suddenly.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 57",
+    curriculumArea: "safe-driving",
+    studyTopic: "ca-299",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/"
+  },
+  {
+    id: "ca-300",
+    officialSample: false,
+    category: "Safe Driving & Sharing the Road",
+    prompt: "On a clear day with good visibility, when must you turn on your headlights at the latest?",
+    choices: [
+      "30 minutes before sunset.",
+      "30 minutes after sunset.",
+      "One hour after sunset."
+    ],
+    correctIndex: 1,
+    explanation: "Headlights are required from 30 minutes after sunset until 30 minutes before sunrise. Turn them on sooner if darkness or weather makes it hard to see.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 11",
+    curriculumArea: "safe-driving",
+    studyTopic: "ca-300",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/introduction-to-driving/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/introduction-to-driving/"
+  },
+  {
+    id: "ca-301",
+    officialSample: false,
+    category: "Teen Permit & Alcohol/Drugs",
+    prompt: "You are 16 and have had your license for three months. Without a supervisor or an exception, which friend may you drive to lunch?",
+    choices: [
+      "A 17-year-old.",
+      "A 19-year-old.",
+      "A 20-year-old."
+    ],
+    correctIndex: 2,
+    explanation: "In the first year, an unsupervised minor generally cannot carry passengers younger than 20. A 20-year-old friend is outside that restriction.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 4",
+    curriculumArea: "teen-rules",
+    studyTopic: "ca-301",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/getting-an-instruction-permit-and-drivers-license/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/getting-an-instruction-permit-and-drivers-license/",
+    studyStrand: "provisional-limits"
+  },
+  {
+    id: "ca-302",
+    officialSample: false,
+    category: "Safe Driving & Sharing the Road",
+    prompt: "At 55 mph, about how much stopping distance can a large truck need compared with a passenger car?",
+    choices: [
+      "400 feet for the truck and 300 for the car.",
+      "300 feet for the truck and 400 for the car.",
+      "300 feet for both the truck and the car."
+    ],
+    correctIndex: 0,
+    explanation: "At 55 mph, an average passenger vehicle can stop within 300 feet. A large truck may need up to 400 feet. Leave room when moving back into its lane.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 42",
+    curriculumArea: "sharing-road",
+    studyTopic: "ca-302",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/"
+  },
+  {
+    id: "ca-303",
+    officialSample: false,
+    category: "Safe Driving & Sharing the Road",
+    prompt: "You are already in the correct freeway lane. How long before your exit should you signal?",
+    choices: [
+      "Two seconds.",
+      "Five seconds.",
+      "Ten seconds."
+    ],
+    correctIndex: 1,
+    explanation: "Signal five seconds before you exit, about 400 feet at typical freeway speeds. Stay within your lane markings.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 23",
+    curriculumArea: "lanes-passing",
+    studyTopic: "ca-303",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/"
+  },
+  {
+    id: "ca-304",
+    officialSample: false,
+    category: "Safe Driving & Sharing the Road",
+    prompt: "It is raining hard enough to require windshield wipers during the day. Which lights must you use?",
+    choices: [
+      "Parking lights.",
+      "High beams.",
+      "Low beams."
+    ],
+    correctIndex: 2,
+    explanation: "Use low-beam headlights whenever rain, fog or snow requires your windshield wipers. This applies in daylight too.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 11",
+    curriculumArea: "safe-driving",
+    studyTopic: "ca-304",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/introduction-to-driving/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/introduction-to-driving/"
+  },
+  {
+    id: "ca-305",
+    officialSample: false,
+    category: "Teen Permit & Alcohol/Drugs",
+    prompt: "How old must you be to get a regular provisional Class C driver’s license in California?",
+    choices: [
+      "16 years old.",
+      "15½ years old.",
+      "16½ years old."
+    ],
+    correctIndex: 0,
+    explanation: "The minimum age for the license is 16. You must also meet the training, permit and test requirements.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 3",
+    curriculumArea: "teen-rules",
+    studyTopic: "ca-305",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/getting-an-instruction-permit-and-drivers-license/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/getting-an-instruction-permit-and-drivers-license/",
+    studyStrand: "permit-practice"
+  },
+  {
+    id: "ca-306",
+    officialSample: false,
+    category: "Rules of the Road",
+    prompt: "You plan to turn left into a driveway. What is the maximum distance you may drive in the center left-turn lane?",
+    choices: [
+      "100 feet.",
+      "200 feet.",
+      "300 feet."
+    ],
+    correctIndex: 1,
+    explanation: "Use the center lane for no more than 200 feet to prepare for a left turn or legal U-turn. Do not use it to pass.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 16",
+    curriculumArea: "lanes-passing",
+    studyTopic: "ca-306",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/"
+  },
+  {
+    id: "ca-307",
+    officialSample: false,
+    category: "Parking & Speed Limits",
+    prompt: "You are parking before a crosswalk with a curb extension. Unless posted otherwise, what is the minimum clearance?",
+    choices: [
+      "5 feet.",
+      "10 feet.",
+      "15 feet."
+    ],
+    correctIndex: 2,
+    explanation: "Leave at least 15 feet before a crosswalk with a curb extension. Without a curb extension the usual clearance is 20 feet.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 28",
+    curriculumArea: "speed-parking",
+    studyTopic: "ca-307",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads-cont1/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads-cont1/"
+  },
+  {
+    id: "ca-308",
+    officialSample: false,
+    category: "Parking & Speed Limits",
+    prompt: "Under ideal conditions, what is the usual maximum speed for a car on most California highways unless posted otherwise?",
+    choices: [
+      "55 mph.",
+      "65 mph.",
+      "70 mph."
+    ],
+    correctIndex: 1,
+    explanation: "The usual maximum is 65 mph. A two-lane undivided highway normally has a 55 mph limit. Vehicles towing trailers are also limited to 55 mph.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 67",
+    curriculumArea: "speed-parking",
+    studyTopic: "ca-308",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving-cont2/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving-cont2/"
+  },
+  {
+    id: "ca-309",
+    officialSample: false,
+    category: "Rules of the Road",
+    prompt: "You are towing a trailer on a freeway with four lanes in your direction. No lane is marked for slow traffic. Which lanes may you use?",
+    choices: [
+      "Either of the two middle lanes.",
+      "Only the lane farthest to the right.",
+      "Either of the two right lanes."
+    ],
+    correctIndex: 2,
+    explanation: "When there are at least four lanes in your direction and none is designated for slower traffic, use only the two farthest right. This also applies to trucks with three or more axles.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 50",
+    curriculumArea: "lanes-passing",
+    studyTopic: "ca-309",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/"
+  },
+  {
+    id: "ca-310",
+    officialSample: false,
+    category: "Safe Driving & Sharing the Road",
+    prompt: "A bicyclist is riding on a two-way street and plans to turn left. Which direction should the bicyclist ride before turning?",
+    choices: [
+      "With traffic on the street.",
+      "Against traffic near the left curb.",
+      "Either way if the street is clear."
+    ],
+    correctIndex: 0,
+    explanation: "Ride with traffic. Check over your shoulder and signal before moving over to make a left turn.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 47",
+    curriculumArea: "sharing-road",
+    studyTopic: "ca-310",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/"
+  },
+  {
+    id: "ca-311",
+    officialSample: false,
+    category: "Safe Driving & Sharing the Road",
+    prompt: "When may a bicyclist ride on a city sidewalk?",
+    choices: [
+      "Whenever the street has no bicycle lane.",
+      "When the city allows sidewalk riding.",
+      "Whenever the speed limit exceeds 25 mph."
+    ],
+    correctIndex: 1,
+    explanation: "Check local rules. A city can allow bicyclists to use the sidewalk. A missing bike lane alone does not give permission.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 47",
+    curriculumArea: "sharing-road",
+    studyTopic: "ca-311",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/"
+  },
+  {
+    id: "ca-312",
+    officialSample: false,
+    category: "Safe Driving & Sharing the Road",
+    prompt: "You pass a stopped school bus from behind while its red lights are flashing. What is the maximum fine?",
+    choices: [
+      "$250.",
+      "$500.",
+      "$1,000."
+    ],
+    correctIndex: 2,
+    explanation: "Failing to stop can result in a fine of up to $1,000 and suspension of your driving privilege for one year.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 51",
+    curriculumArea: "sharing-road",
+    studyTopic: "ca-312",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/"
+  },
+  {
+    id: "ca-313",
+    officialSample: false,
+    category: "Safe Driving & Sharing the Road",
+    prompt: "What is the maximum fine for abandoning an animal on a highway?",
+    choices: [
+      "$1,000.",
+      "$500.",
+      "$250."
+    ],
+    correctIndex: 0,
+    explanation: "Abandoning an animal on a highway can bring a fine of up to $1,000, up to six months in jail, or both.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 52",
+    curriculumArea: "sharing-road",
+    studyTopic: "ca-313",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont2/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont2/"
+  },
+  {
+    id: "ca-314",
+    officialSample: false,
+    category: "Teen Permit & Alcohol/Drugs",
+    prompt: "Which single event can lead to DMV action against your provisional license in the first year?",
+    choices: [
+      "Another driver hits your legally parked car.",
+      "You are found at fault in a collision.",
+      "You are a passenger in a friend’s collision."
+    ],
+    correctIndex: 1,
+    explanation: "One at-fault collision or one traffic violation conviction can trigger DMV action. Being involved in a collision does not by itself mean you were at fault.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 55",
+    curriculumArea: "teen-rules",
+    studyTopic: "ca-314",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont2/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont2/",
+    studyStrand: "teen-responsibilities"
+  },
+  {
+    id: "ca-315",
+    officialSample: false,
+    category: "Safe Driving & Sharing the Road",
+    prompt: "No one was hurt in a collision. You must file an SR 1 with DMV if the property damage exceeds what amount?",
+    choices: [
+      "$500.",
+      "$750.",
+      "$1,000."
+    ],
+    correctIndex: 2,
+    explanation: "The property damage threshold is more than $1,000. Any injury or death also requires a report, regardless of the amount of damage.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 78",
+    curriculumArea: "insurance-collisions",
+    studyTopic: "ca-315",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/financial-responsibility-insurance-requirements-and-collisions/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/financial-responsibility-insurance-requirements-and-collisions/"
+  },
+  {
+    id: "ca-316",
+    officialSample: false,
+    category: "Safe Driving & Sharing the Road",
+    prompt: "At night, how far away must a bicycle’s rear red light or red reflector be visible?",
+    choices: [
+      "500 feet.",
+      "300 feet.",
+      "200 feet."
+    ],
+    correctIndex: 0,
+    explanation: "The rear red light or reflector must be visible from 500 feet. The white front lamp must be visible from 300 feet.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 47",
+    curriculumArea: "sharing-road",
+    studyTopic: "ca-316",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/"
+  },
+  {
+    id: "ca-317",
+    officialSample: false,
+    category: "Safe Driving & Sharing the Road",
+    prompt: "How far away must a bicycle’s pedal, shoe or ankle reflectors be visible at night?",
+    choices: [
+      "100 feet.",
+      "200 feet.",
+      "300 feet."
+    ],
+    correctIndex: 1,
+    explanation: "White or yellow reflectors on the pedals, shoes or ankles must be visible from 200 feet.",
+    source: "CA Driver’s Handbook (rev. 6/2025) · p. 47",
+    curriculumArea: "sharing-road",
+    studyTopic: "ca-317",
+    sourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/",
+    reviewedOn: "2026-12-22",
+    handbookSourceUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/"
   }
 ];
 
