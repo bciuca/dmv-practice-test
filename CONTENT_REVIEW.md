@@ -1,13 +1,13 @@
 # Question content review
 
-Checked December 22, 2026. The current bank has **276 questions**, individually reviewed against the current handbook. The [teaching-material audit](content-audit/README.md) records the official source checklist, all fifteen curriculum areas, and evidence for every answer. Earlier research below covers December 22, 2025–December 22, 2026; anecdotal reports did not supply the answers.
+Checked December 22, 2026. The current bank has **240 questions**, reduced from 276 by consolidating 36 redundant variants while preserving their distinct handbook rules. The [audit](content-audit/README.md) records the teaching-topic checklist, evidence for every remaining answer, and coverage for every retired ID. Earlier research below covers December 22, 2025–December 22, 2026; anecdotal reports did not supply the answers.
 
 ## Confirmed sources and limits
 
 - [DMV learner’s permits](https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/learners-permits/) publishes an **80%** knowledge-test passing score for minors and adults but no current question count. The app retains 46/38 and 36/30 as practice lengths and stricter study targets, not official format claims.
 - [DMV test preparation](https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/preparing-for-knowledge-and-drive-tests/) says questions come from the handbook and DMV staff can identify the handbook page for a missed answer. Study the rules and exceptions throughout the handbook, rather than memorizing samples.
 - [Handbook testing process](https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/the-testing-process/) gives three attempts before reapplying. Minors wait seven days after a failed knowledge test, excluding the failure day. Renewal eLearning is a separate program.
-- The [sample hub](https://www.dmv.ca.gov/portal/driver-education-and-safety/educational-materials/sample-driver-license-dl-knowledge-tests/) currently links four English Class C quizzes, ten questions each, with repeated items. The revised pool has 37 adaptations tied to these pages; wording and explanations are this project’s. These are current examples, with no verified individual publication dates or claim of live-bank access.
+- The [sample hub](https://www.dmv.ca.gov/portal/driver-education-and-safety/educational-materials/sample-driver-license-dl-knowledge-tests/) currently links four English Class C quizzes, ten questions each, with repeated items. The deduplicated pool retains 32 adaptations, reduced from 37; wording and explanations are this project’s. These are current examples, with no verified individual publication dates or claim of live-bank access.
 
 | Official public sample | Demonstrated content |
 | --- | --- |
@@ -17,6 +17,8 @@ Checked December 22, 2026. The current bank has **276 questions**, individually 
 | [Test 4](https://www.dmv.ca.gov/portal/driver-education-and-safety/educational-materials/sample-driver-license-dl-knowledge-tests/sample-class-c-written-test-4/) | Trucks, headsets, railroad clearance, tailgaters, unsafe speed, poor visibility, bike lanes, flashing yellow, pedestrians during signal changes, open containers |
 
 An [official 2006 research report](https://www.dmv.ca.gov/portal/uploads/2020/04/S2-221.pdf) supports the historical 46/minor and 36/adult counts, not their continued use. A privately hosted [AutoTest article](https://naujdigitalsolutions.com/en/autotest/news/california-permit-test-questions), updated November 29, 2026, asserts a November 19 DMV response with 45/minor and 40/adult counts. Its [attachment](https://naujdigitalsolutions.com/autotest/fuentes/dmv-public-records-act-response-2026-11-19.pdf) lacks identifying correspondence, date, request number, or signature in the inspected document. Its authenticity/date were not independently established; it does not justify a new “official” count.
+
+The December 2006 report documents a 342-item English adult pool and five minor forms of 46 items each; it does not establish today's bank size or 230 distinct minor questions. It does not print the exam question wording or answer choices. Appendices B–D give numbered-item statistics, including the provisional results in Appendix D, printed pp. 48–54.
 
 ## Recent examples and their reliability
 
@@ -39,7 +41,16 @@ The likely provider’s [San Jose page](https://www.a-zdrivingschool.com/san-jos
 
 DMV publishes an [official lesson-plan framework, OL 236](https://www.dmv.ca.gov/portal/file/driver-education-lesson-plan-pdf/), revision 1/2020. Its introduction requires detailed provider-developed course content for review, and its outline specifies fifteen subject areas. This framework and the [official instructional-video catalog](https://www.dmv.ca.gov/portal/driver-education-and-safety/educational-materials/videos-2/) guided the current coverage audit. They are broader than the Class C handbook; neither establishes that DMV distributes its live permit-test bank to schools.
 
-## Content changes
+## Current consolidation
+
+- Reviewed all 276 questions for repeated rules and consolidated 36, leaving 240. [Every removal](content-audit/DEDUPLICATION.md) has a retained destination and a coverage explanation.
+- The [subject crosswalk](content-audit/SUBJECT_COVERAGE.md) covers all 23 historical report categories, connects them to the current handbook and DMV's OL 236 outline, and classifies all 240 retained questions. Additional current-handbook topics include minor licensing, registration, traffic-stop rights and reexamination. This verifies whole-bank breadth; the old adult-test categories and weights are not claimed as today's minor-test blueprint.
+- Combined paired headlight distances, cargo day/night markers, and repeated steps of the same procedure. Preserved different outcomes and exceptions, including all hill-parking configurations, hand signals, school-bus rules, provisional-note requirements, and ABS/non-ABS braking.
+- All 240 remaining answers were checked against the handbook. A new official download remains byte-identical to the bundled revision 6/2025. Existing evidence was retained and supplemented for merged conditions; the new ledgers include the current bank hash.
+- Missed-question IDs for retired variants resolve to retained equivalents. Completed results remain; obsolete unfinished sessions are invalidated. Minor/adult practice lengths and editorial subject quotas are unchanged. The public-sample drill now has 32 questions with a 27-answer study target.
+- No layout, CSS, images or page structure changed. Only content/count labels, content-cache URLs, saved-content revision, and missed-ID migration changed outside the question/map data.
+
+## Earlier content audit
 
 - A fresh official handbook download is byte-identical to the bundled DL 600 revision 6/2025. All 276 final answers, alternatives, explanations, and handbook references received review. Evidence ledgers include supporting excerpts and a hash of the reviewed bank.
 - Expanded 210 to 276 questions with 66 original additions. Filled gaps in securing loads, projecting cargo, truck passengers and animals, seat-belt responsibility and fit, air bags, fatigue, medication, backing, lane changes, highway exits, turn destinations, roundabouts, railroads, night driving, weather, ownership, and teen requirements.
@@ -68,4 +79,4 @@ These weights provide breadth for study; DMV does not publish an equivalent blue
 
 Layout, styles, page structure, and production infrastructure are outside this content revision.
 
-Validation: JavaScript syntax and diff checks; all 276 question records, keyed answers, source metadata, sign IDs, maps, and evidence-ledger hashes checked. Matched 839 text anchors and 433 supporting excerpts to the fresh handbook PDF; 19 diagram references received visual review. Generated 2,000 minor/adult exams with correct counts, ten subject areas, unique topic families, required minor strands, and preserved answers after shuffling. All 276 questions were reachable; category, sample, missed, sign, and full-bank drills passed. Browser checks rendered all 276 paper questions and 828 choices, loaded every referenced image after a page refresh, and showed correct kiosk feedback and highlighted handbook content without console errors. Exact HTML comparison permits only three count-label edits and three cache-URL edits; CSS and page structure are unchanged. No unit tests were added.
+Current validation: JavaScript syntax and diff checks; all 276 original IDs accounted for, all 36 retirements resolve to retained IDs, and all 240 remaining keyed answers agree with their current evidence records. Matched 734 text anchors and 425 supporting excerpts to the current PDF; 19 unchanged diagram references retain the preceding visual review. All 23 historical categories and three additional subject groups have coverage, and all 240 questions are classified. Generated 2,000 minor/adult practice exams with correct lengths, ten editorial areas, required minor strands and preserved answers after shuffling; all 240 questions were reachable. Sample/sign/category/full-bank/missed drills passed, including migration of retired missed IDs without changing history. Browser checks showed the 240-question bank, 32-question sample preset, 46-question minor preset, all 240 paper questions/720 choices/images, correct feedback and highlighted handbook content, with no console errors. Exact HTML comparison permits only four count/target labels and three cache URLs; CSS and page structure are unchanged. No unit tests were added.

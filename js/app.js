@@ -15,7 +15,7 @@
 
   const STORAGE_KEY = "ca_dmv_permit_sim_v1";
   const ACTIVE_SESSION_KEY = "ca_dmv_active_session_v1";
-  const CONTENT_REVISION = "2026-12-22-handbook-audit-2";
+  const CONTENT_REVISION = "2026-12-22-handbook-deduplication-3";
   const KIOSK_PROFILE_SIG = "ca-c46-m7k2";
   const LETTERS = ["A", "B", "C"];
   const MAX_SKIPS = 3;
@@ -50,18 +50,18 @@
     },
     official_samples: {
       id: "official_samples",
-      profileCode: "DL600-O37-2612",
+      profileCode: "DL600-O32-2612",
       title: "DMV Public Sample Questions (Adapted)",
-      shortTitle: "DMV Sample Practice (37Q)",
-      count: 37,
-      passRequired: 31,
-      maxWrong: 6
+      shortTitle: "DMV Sample Practice (32Q)",
+      count: 32,
+      passRequired: 27,
+      maxWrong: 5
     },
     all_questions: {
       id: "all_questions",
-      profileCode: "DL600-ALL276",
-      title: "All 276 Questions (Full Bank Practice)",
-      shortTitle: "All 276 Questions",
+      profileCode: "DL600-ALL240",
+      title: "All 240 Questions (Full Bank Practice)",
+      shortTitle: "All 240 Questions",
       count: 0,
       passRequired: 0,
       maxWrong: 0,
@@ -103,9 +103,14 @@
       const raw = localStorage.getItem(STORAGE_KEY);
       if (raw) {
         const parsed = JSON.parse(raw);
+        const replacements = window.DMV_QUESTION_REPLACEMENTS || {};
+        const validIds = new Set((window.DMV_QUESTIONS || []).map((q) => q.id));
+        const missedIds = Array.isArray(parsed.missedIds)
+          ? parsed.missedIds.map((id) => replacements[id] || id).filter((id) => validIds.has(id))
+          : [];
         return {
           history: Array.isArray(parsed.history) ? parsed.history : [],
-          missedIds: Array.isArray(parsed.missedIds) ? parsed.missedIds : [],
+          missedIds: Array.from(new Set(missedIds)),
           fontSize: parsed.fontSize || "normal"
         };
       }

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   California Driver's Handbook Highlight & Section Coordinate Map (276/276)
+   California Driver's Handbook Highlight & Section Coordinate Map (240/240)
    Copyright (c) 2026 bciuca
    SPDX-License-Identifier: CC-BY-NC-SA-4.0 OR LicenseRef-Commercial
    Dual-licensed: Non-commercial use under CC BY-NC-SA 4.0 (see LICENSE).
@@ -116,15 +116,6 @@ window.DMV_HANDBOOK_MAP = {
     ],
     "highlight": "The speed limit is 25 mph, unless otherwise posted."
   },
-  "ca-010": {
-    "page": 45,
-    "printedPage": "39",
-    "section": [
-      "Intersections",
-      "signal light turns red."
-    ],
-    "highlight": "It is against the law to stop or block an intersection where there is not enough space to completely cross before the traffic signal light turns red."
-  },
   "ca-011": {
     "page": 33,
     "printedPage": "27",
@@ -133,15 +124,6 @@ window.DMV_HANDBOOK_MAP = {
       "if the brakes fail."
     ],
     "highlight": "Headed either uphill or downhill when there is no curb: Turn the wheels to the right so the vehicle will roll away from the center of the road if the brakes fail."
-  },
-  "ca-012": {
-    "page": 33,
-    "printedPage": "27",
-    "section": [
-      "Parking on a Hill",
-      "if the brakes fail."
-    ],
-    "highlight": "Remember to set the parking brake and leave the vehicle in park, or in gear for manual transmission."
   },
   "ca-013": {
     "page": 28,
@@ -211,15 +193,6 @@ window.DMV_HANDBOOK_MAP = {
       "except at designated openings."
     ],
     "highlight": "Two sets of solid double yellow lines spaced two or more feet apart are considered a barrier. Do not drive on or over this barrier, make a left turn, or make a U-turn across it, except at designated openings."
-  },
-  "ca-019": {
-    "page": 24,
-    "printedPage": "18",
-    "section": [
-      "Right Turns",
-      "Do not turn wide into another lane."
-    ],
-    "highlight": "Start signaling about 100 feet before the turn."
   },
   "ca-020": {
     "page": 73,
@@ -295,15 +268,6 @@ window.DMV_HANDBOOK_MAP = {
       0.166
     ]
   },
-  "ca-026": {
-    "page": 17,
-    "printedPage": "11",
-    "section": [
-      "Using Your Headlights",
-      "low on the horizon."
-    ],
-    "highlight": "When conditions (such as clouds, dust, smoke, or fog) prevent you from seeing other vehicles."
-  },
   "ca-027": {
     "page": 30,
     "printedPage": "24",
@@ -321,15 +285,6 @@ window.DMV_HANDBOOK_MAP = {
       "opposite direction in order to turn."
     ],
     "highlight": "This is why large vehicles and truck drivers must often swing wide to complete a turn."
-  },
-  "ca-029": {
-    "page": 63,
-    "printedPage": "57",
-    "section": [
-      "Scan Your Surroundings",
-      "10 seconds ahead of your vehicle."
-    ],
-    "highlight": "To give yourself time to react, avoid last minute moves and hazards, always keep your eyes moving and scan the road at least 10 seconds ahead of your vehicle."
   },
   "ca-030": {
     "page": 58,
@@ -383,15 +338,6 @@ window.DMV_HANDBOOK_MAP = {
       "signal light turns red."
     ],
     "highlight": "Turning left: Check for pedestrians. Give the right-of-way to any pedestrian or approaching vehicle that is close enough to be dangerous."
-  },
-  "ca-035": {
-    "page": 41,
-    "printedPage": "35",
-    "section": [
-      "Flashing DON’T WALK or Flashing Raised Hand",
-      "WALK light is flashing."
-    ],
-    "highlight": "Drivers must yield to pedestrians, even if the DON’T WALK light is flashing."
   },
   "ca-036": {
     "page": 19,
@@ -814,18 +760,10 @@ window.DMV_HANDBOOK_MAP = {
     "printedPage": "38",
     "section": [
       "Diamond-shaped Sign",
-      "Warns you of specific road conditions and dangers ahead."
-    ],
-    "highlight": "Warns you of specific road conditions and dangers ahead."
-  },
-  "ca-071": {
-    "page": 44,
-    "printedPage": "38",
-    "section": [
-      "Warning Signs",
       "school passenger loading zones."
     ],
-    "highlight": "Warns of conditions related to pedestrians, bicyclists, schools, playgrounds, school buses, and school passenger loading zones."
+    "highlight": "Warns you of specific road conditions and dangers ahead.",
+    "highlightEnd": "Warns of conditions related to pedestrians, bicyclists, schools, playgrounds, school buses, and school passenger loading zones."
   },
   "ca-072": {
     "page": 22,
@@ -835,13 +773,14 @@ window.DMV_HANDBOOK_MAP = {
       "Center Left Turn Lanes",
       "Turn when it is safe."
     ],
-    "highlight": "You may only drive for 200 feet in the center left turn lane.",
+    "highlight": "It is not a regular traffic lane or passing lane.",
     "sectionUnionBox": [
       0.653,
       0.405,
       0.275,
       0.228
-    ]
+    ],
+    "highlightEnd": "Merge completely into the center left turn lane so you do not block traffic."
   },
   "ca-073": {
     "page": 16,
@@ -963,15 +902,6 @@ window.DMV_HANDBOOK_MAP = {
     ],
     "highlight": "Yellow: Load and unload passengers and freight. Do not stop longer than the time posted. If you drive a noncommercial vehicle, you are usually required to stay with your vehicle."
   },
-  "ca-083": {
-    "page": 34,
-    "printedPage": "28",
-    "section": [
-      "Parking at Colored Curbs",
-      "dmv.ca.gov/disabled-person - parking ."
-    ],
-    "highlight": "Red: No stopping, standing, or parking. Buses may stop at a red zone marked for buses only."
-  },
   "ca-084": {
     "page": 34,
     "printedPage": "28",
@@ -1011,7 +941,8 @@ window.DMV_HANDBOOK_MAP = {
       "Parking on a Hill",
       "if the brakes fail."
     ],
-    "highlight": "Headed uphill: Turn your front wheels away from the curb (left- towards the center of the road) and let your vehicle roll back a few inches. The wheel should gently touch the curb."
+    "highlight": "Remember to set the parking brake and leave the vehicle in park, or in gear for manual transmission.",
+    "highlightEnd": "The wheel should gently touch the curb."
   },
   "ca-087": {
     "page": 33,
@@ -1071,15 +1002,6 @@ window.DMV_HANDBOOK_MAP = {
       0.166
     ]
   },
-  "ca-092": {
-    "page": 73,
-    "printedPage": "67",
-    "section": [
-      "Manage Your Speed",
-      "vehicles towing trailers."
-    ],
-    "highlight": "In California, you may never drive faster than is safe for the current road conditions. This is known as the Basic Speed Law."
-  },
   "ca-093": {
     "page": 45,
     "printedPage": "39",
@@ -1112,15 +1034,6 @@ window.DMV_HANDBOOK_MAP = {
       0.809,
       0.182
     ]
-  },
-  "ca-096": {
-    "page": 24,
-    "printedPage": "18",
-    "section": [
-      "Right Turns",
-      "Do not turn wide into another lane."
-    ],
-    "highlight": "You can drive in a bike lane within 200 feet from the turn. Check for bicyclists in your blind spots."
   },
   "ca-097": {
     "page": 26,
@@ -1184,19 +1097,13 @@ window.DMV_HANDBOOK_MAP = {
     "highlight": "Pedestrians using guide dogs or white canes have the right-of-way at all times."
   },
   "ca-103": {
-    "page": 47,
-    "printedPage": "41",
+    "page": 41,
+    "printedPage": "35",
     "section": [
-      "Pedestrians",
-      "be prepared to stop."
+      "Flashing DON’T WALK or Flashing Raised Hand",
+      "WALK light is flashing."
     ],
-    "highlight": "When there is a pedestrian crossing a roadway with or without a crosswalk, you must use caution, reduce your speed, or stop to allow the pedestrian to safely finish crossing.",
-    "sectionUnionBox": [
-      0.116,
-      0.219,
-      0.8,
-      0.144
-    ]
+    "highlight": "Drivers must yield to pedestrians, even if the DON’T WALK light is flashing."
   },
   "ca-104": {
     "page": 17,
@@ -1342,15 +1249,6 @@ window.DMV_HANDBOOK_MAP = {
     "highlight": "Drive slowly.",
     "highlightEnd": "Never drive using only your parking or fog lights."
   },
-  "ca-114": {
-    "page": 17,
-    "printedPage": "11",
-    "section": [
-      "Using Your Headlights",
-      "low on the horizon."
-    ],
-    "highlight": "In adverse weather. If you need to use your windshield wipers due to fog, rain, or snow, you must turn on your low-beam headlights."
-  },
   "ca-115": {
     "page": 17,
     "printedPage": "11",
@@ -1358,17 +1256,8 @@ window.DMV_HANDBOOK_MAP = {
       "Using Your Headlights",
       "low on the horizon."
     ],
-    "highlight": "Beginning 30 minutes after sunset.",
-    "highlightEnd": "Until 30 minutes before sunrise."
-  },
-  "ca-116": {
-    "page": 17,
-    "printedPage": "11",
-    "section": [
-      "Using Your Headlights",
-      "low on the horizon."
-    ],
-    "highlight": "Dim your high-beam headlights to low beams within 500 feet of a vehicle coming toward you or within 300 feet of a vehicle you are following."
+    "highlight": "It is illegal to drive using only parking lights.",
+    "highlightEnd": "When conditions (such as clouds, dust, smoke, or fog) prevent you from seeing other vehicles."
   },
   "ca-117": {
     "page": 65,
@@ -1378,21 +1267,6 @@ window.DMV_HANDBOOK_MAP = {
       "vehicle with a missing headlight."
     ],
     "highlight": "Look toward the right edge of your lane."
-  },
-  "ca-118": {
-    "page": 48,
-    "printedPage": "42",
-    "section": [
-      "Blind Spots (the No Zone)",
-      "the truck driver cannot see you."
-    ],
-    "highlight": "If you cannot see the truck's side mirrors, the truck driver cannot see you.",
-    "diagramBox": [
-      0.658,
-      0.498,
-      0.272,
-      0.312
-    ]
   },
   "ca-119": {
     "page": 54,
@@ -1496,7 +1370,8 @@ window.DMV_HANDBOOK_MAP = {
       "Hand-to-Hand Steering (Push/Pull)",
       "even when making turns."
     ],
-    "highlight": "Start with your hands at 9 and 3 o'clock or 8 and 4 o'clock."
+    "highlight": "Start with your hands at 9 and 3 o'clock or 8 and 4 o'clock.",
+    "highlightEnd": "Do not cross your hands over the middle of the steering wheel."
   },
   "ca-129": {
     "page": 14,
@@ -1560,7 +1435,8 @@ window.DMV_HANDBOOK_MAP = {
       "Blood Alcohol Concentration (BAC) Limits",
       "California Harbors and Navigation Code ."
     ],
-    "highlight": "0.01% or higher if you are under 21 years old."
+    "highlight": "0.01% or higher if you are under 21 years old.",
+    "highlightEnd": "0.01% or higher at any age if you are on DUI probation."
   },
   "ca-136": {
     "page": 79,
@@ -1587,7 +1463,8 @@ window.DMV_HANDBOOK_MAP = {
       "SECTION 9. Alcohol and Drugs",
       "once you are eligible to drive."
     ],
-    "highlight": "Taking any drug that affects your ability to drive. This includes prescriptions or over-the-counter medications."
+    "highlight": "It is illegal to drive while under the influence of alcohol or any drug that affects your ability to drive safely.",
+    "highlightEnd": "Taking any drug that affects your ability to drive. This includes prescriptions or over-the-counter medications."
   },
   "ca-139": {
     "page": 78,
@@ -1693,15 +1570,6 @@ window.DMV_HANDBOOK_MAP = {
       "in the same direction."
     ],
     "highlight": "Broken white lines separate traffic lanes on roads with two or more lanes in the same direction."
-  },
-  "ca-149": {
-    "page": 19,
-    "printedPage": "13",
-    "section": [
-      "Single Solid White Line",
-      "This includes one-way streets."
-    ],
-    "highlight": "A single solid white line marks traffic lanes going in the same direction."
   },
   "ca-150": {
     "page": 45,
@@ -1820,19 +1688,10 @@ window.DMV_HANDBOOK_MAP = {
     "mapRef": "clv-p70-161",
     "section": [
       "Law Enforcement Traffic Breaks",
-      "Keep a safe distance from the patrol vehicle ahead of you."
+      "turns off their emergency lights and traffic conditions allow you to return to your normal speed."
     ],
-    "highlight": "Slowly decrease your speed to the same speed as the officer."
-  },
-  "ca-162": {
-    "page": 70,
-    "printedPage": "64",
-    "mapRef": "clv-p70-162",
-    "section": [
-      "Law Enforcement Traffic Breaks",
-      "Do not speed up until the officer turns off their emergency lights and traffic conditions allow you to return to your normal speed."
-    ],
-    "highlight": "Not drive past the patrol vehicle."
+    "highlight": "Slowly decrease your speed to the same speed as the officer.",
+    "highlightEnd": "Not drive past the patrol vehicle."
   },
   "ca-163": {
     "page": 75,
@@ -1842,17 +1701,8 @@ window.DMV_HANDBOOK_MAP = {
       "If Your Vehicle Becomes Disabled on the Freeway",
       "An area for you to safely stay away from freeway lanes."
     ],
-    "highlight": "Stay inside your vehicle with your seat belt on until help arrives."
-  },
-  "ca-164": {
-    "page": 75,
-    "printedPage": "69",
-    "mapRef": "clv-p75-164",
-    "section": [
-      "If Your Vehicle Becomes Disabled on the Freeway",
-      "Exit on the right side so you are away from traffic if you must get out of the vehicle."
-    ],
-    "highlight": "Exit on the right side so you are away from traffic if you must get out of the vehicle."
+    "highlight": "Exit on the right side so you are away from traffic if you must get out of the vehicle.",
+    "highlightEnd": "Stay inside your vehicle with your seat belt on until help arrives."
   },
   "ca-165": {
     "page": 76,
@@ -1894,16 +1744,6 @@ window.DMV_HANDBOOK_MAP = {
     ],
     "highlight": "Carbon monoxide is a deadly odorless gas released from a vehicle’s exhaust pipe."
   },
-  "ca-169": {
-    "page": 48,
-    "printedPage": "42",
-    "mapRef": "clv-p48-169",
-    "section": [
-      "Pedestrians Who Are Blind",
-      "Do not honk your horn at a blind person."
-    ],
-    "highlight": "Do not honk your horn at a blind person."
-  },
   "ca-170": {
     "page": 48,
     "printedPage": "42",
@@ -1923,16 +1763,6 @@ window.DMV_HANDBOOK_MAP = {
       "Do not pass a vehicle stopped at a crosswalk."
     ],
     "highlight": "Do not pass a vehicle stopped at a crosswalk."
-  },
-  "ca-172": {
-    "page": 47,
-    "printedPage": "41",
-    "mapRef": "clv-p47-172",
-    "section": [
-      "Pedestrians",
-      "Always allow pedestrians enough time to safely cross a street as some groups such as seniors, people with small children, and people with disabilities may require extra time."
-    ],
-    "highlight": "Always allow pedestrians enough time to safely cross a street as some groups such as seniors, people with small children, and people with disabilities may require extra time."
   },
   "ca-173": {
     "page": 49,
@@ -1973,16 +1803,6 @@ window.DMV_HANDBOOK_MAP = {
       "Never try to pass a motorcycle in the same lane as you."
     ],
     "highlight": "Never try to pass a motorcycle in the same lane as you."
-  },
-  "ca-177": {
-    "page": 51,
-    "printedPage": "45",
-    "mapRef": "clv-p51-177",
-    "section": [
-      "Emergency Vehicles",
-      "Drive to the right as soon as it is safe and stop."
-    ],
-    "highlight": "If you are in an intersection when you see an emergency vehicle, continue through the intersection."
   },
   "ca-178": {
     "page": 51,
@@ -2099,16 +1919,6 @@ window.DMV_HANDBOOK_MAP = {
     ],
     "highlight": "If you miss a turn, keep driving until you can safely and legally turn around."
   },
-  "ca-189": {
-    "page": 22,
-    "printedPage": "16",
-    "mapRef": "clv-p22-189",
-    "section": [
-      "Center Left Turn Lanes",
-      "It is not a regular traffic lane or passing lane."
-    ],
-    "highlight": "It is not a regular traffic lane or passing lane."
-  },
   "ca-190": {
     "page": 24,
     "printedPage": "18",
@@ -2139,16 +1949,6 @@ window.DMV_HANDBOOK_MAP = {
     ],
     "highlight": "Wait for the vehicle to start its turn before beginning the left turn."
   },
-  "ca-193": {
-    "page": 30,
-    "printedPage": "24",
-    "mapRef": "clv-p30-193",
-    "section": [
-      "Passing",
-      "If you are approaching a hill or curve and cannot see if other traffic is approaching."
-    ],
-    "highlight": "If you are approaching a hill or curve and cannot see if other traffic is approaching."
-  },
   "ca-194": {
     "page": 31,
     "printedPage": "25",
@@ -2158,16 +1958,6 @@ window.DMV_HANDBOOK_MAP = {
       "Maintain your lane position and your speed."
     ],
     "highlight": "Maintain your lane position and your speed."
-  },
-  "ca-195": {
-    "page": 26,
-    "printedPage": "20",
-    "mapRef": "clv-p26-195",
-    "section": [
-      "U-TURN",
-      "Never use a fire station driveway to turn around."
-    ],
-    "highlight": "Never use a fire station driveway to turn around."
   },
   "ca-196": {
     "page": 57,
@@ -2230,16 +2020,6 @@ window.DMV_HANDBOOK_MAP = {
     ],
     "highlight": "Parents or guardians take on financial responsibility for drivers younger than 18 years old and pay for damages if the driver is involved in a collision."
   },
-  "ca-202": {
-    "page": 77,
-    "printedPage": "71",
-    "mapRef": "clv-p77-202",
-    "section": [
-      "Minors and Cell Phones",
-      "Minors may use a cell phone to make a call for emergency assistance."
-    ],
-    "highlight": "Minors may use a cell phone to make a call for emergency assistance."
-  },
   "ca-203": {
     "page": 10,
     "printedPage": "4",
@@ -2270,16 +2050,6 @@ window.DMV_HANDBOOK_MAP = {
     ],
     "highlight": "Depending on how badly you are impaired, you may be arrested and convicted of a DUI even without a BAC measurement."
   },
-  "ca-206": {
-    "page": 78,
-    "printedPage": "72",
-    "mapRef": "clv-p78-206",
-    "section": [
-      "SECTION 9. Alcohol and Drugs",
-      "This includes medications like cough syrup."
-    ],
-    "highlight": "This includes medications like cough syrup."
-  },
   "ca-207": {
     "page": 78,
     "printedPage": "72",
@@ -2298,16 +2068,6 @@ window.DMV_HANDBOOK_MAP = {
       "If you are working for someone with an off-site liquor sales license, you may carry alcoholic beverages in closed containers."
     ],
     "highlight": "If you are working for someone with an off-site liquor sales license, you may carry alcoholic beverages in closed containers."
-  },
-  "ca-209": {
-    "page": 79,
-    "printedPage": "73",
-    "mapRef": "clv-p79-209",
-    "section": [
-      "Blood Alcohol Concentration (BAC) Limits",
-      "0.01% or higher at any age if you are on DUI probation."
-    ],
-    "highlight": "0.01% or higher at any age if you are on DUI probation."
   },
   "ca-210": {
     "page": 10,
@@ -2338,15 +2098,6 @@ window.DMV_HANDBOOK_MAP = {
     "highlight": "Not drive a vehicle so overloaded that you cannot control it, see ahead, or see to the sides of your vehicle."
   },
   "ca-213": {
-    "page": 58,
-    "printedPage": "52",
-    "section": [
-      "Other Important Roadway Information",
-      "Cargo that extends more than 4 feet from the back-rear bumper of the vehicle must display a 12-inch red or fluorescent orange square flag."
-    ],
-    "highlight": "Cargo that extends more than 4 feet from the back-rear bumper of the vehicle must display a 12-inch red or fluorescent orange square flag."
-  },
-  "ca-214": {
     "page": 58,
     "printedPage": "52",
     "section": [
@@ -2403,15 +2154,6 @@ window.DMV_HANDBOOK_MAP = {
     "highlight": "Wear the shoulder harness across your shoulder and chest.",
     "highlightEnd": "Adjust the lap belt so that it is snug and lies low across your hips."
   },
-  "ca-220": {
-    "page": 73,
-    "printedPage": "67",
-    "section": [
-      "Air Bags",
-      "Air bags are a valuable safety feature on many vehicles. They can help keep you safer than a seat belt alone."
-    ],
-    "highlight": "Air bags are a valuable safety feature on many vehicles. They can help keep you safer than a seat belt alone."
-  },
   "ca-221": {
     "page": 15,
     "printedPage": "9",
@@ -2439,16 +2181,6 @@ window.DMV_HANDBOOK_MAP = {
     ],
     "highlight": "When you are turning while backing up to see where you are going behind you. Place your hand at the 12 o’clock position on the steering wheel."
   },
-  "ca-224": {
-    "page": 15,
-    "printedPage": "9",
-    "section": [
-      "Hand-to-Hand Steering (Push/Pull)",
-      "Do not cross your hands over the middle of the steering wheel."
-    ],
-    "highlight": "Start with your hands at 9 and 3 o’clock or 8 and 4 o’clock.",
-    "highlightEnd": "Do not cross your hands over the middle of the steering wheel."
-  },
   "ca-225": {
     "page": 33,
     "printedPage": "27",
@@ -2458,16 +2190,6 @@ window.DMV_HANDBOOK_MAP = {
     ],
     "highlight": "Check your blind spots. Look in your rearview mirror and over your shoulder for approaching vehicles and pedestrians."
   },
-  "ca-226": {
-    "page": 31,
-    "printedPage": "25",
-    "section": [
-      "How to Pass",
-      "Never drive off the paved or main-traveled part of the road to pass."
-    ],
-    "highlight": "The driver ahead of you is turning left and you can safely pass on the right.",
-    "highlightEnd": "Never drive off the paved or main-traveled part of the road to pass."
-  },
   "ca-227": {
     "page": 30,
     "printedPage": "24",
@@ -2475,17 +2197,8 @@ window.DMV_HANDBOOK_MAP = {
       "Passing",
       "Within 100 feet of an intersection, bridge, tunnel, railroad crossing, or other hazardous area."
     ],
-    "highlight": "Within 100 feet of an intersection, bridge, tunnel, railroad crossing, or other hazardous area."
-  },
-  "ca-228": {
-    "page": 21,
-    "printedPage": "15",
-    "section": [
-      "Changing Lanes",
-      "Check your blind spots for other vehicles, motorcyclists, and bicyclists. Do not let the vehicle drift into another lane."
-    ],
-    "highlight": "Look over your shoulder in the direction you plan to move to make sure the lane is clear.",
-    "highlightEnd": "Check your blind spots for other vehicles, motorcyclists, and bicyclists. Do not let the vehicle drift into another lane."
+    "highlight": "If you are approaching a hill or curve and cannot see if other traffic is approaching.",
+    "highlightEnd": "Within 100 feet of an intersection, bridge, tunnel, railroad crossing, or other hazardous area."
   },
   "ca-229": {
     "page": 29,
@@ -2505,25 +2218,6 @@ window.DMV_HANDBOOK_MAP = {
     ],
     "highlight": "Do not cross over any solid lines when exiting."
   },
-  "ca-231": {
-    "page": 29,
-    "printedPage": "23",
-    "section": [
-      "Exiting",
-      "When in the proper lane, signal five seconds (approximately 400 feet) before you exit."
-    ],
-    "highlight": "When in the proper lane, signal five seconds (approximately 400 feet) before you exit."
-  },
-  "ca-232": {
-    "page": 22,
-    "printedPage": "16",
-    "section": [
-      "Center Left Turn Lanes",
-      "Merge completely into the center left turn lane so you do not block traffic."
-    ],
-    "highlight": "You may only drive for 200 feet in the center left turn lane.",
-    "highlightEnd": "Merge completely into the center left turn lane so you do not block traffic."
-  },
   "ca-233": {
     "page": 25,
     "printedPage": "19",
@@ -2532,16 +2226,6 @@ window.DMV_HANDBOOK_MAP = {
       "If there is a traffic light or sign on the right curb of the right turn lane, you must obey that light or sign. Always yield to pedestrians in a crosswalk when turning."
     ],
     "highlight": "If there is a traffic light or sign on the right curb of the right turn lane, you must obey that light or sign. Always yield to pedestrians in a crosswalk when turning."
-  },
-  "ca-234": {
-    "page": 27,
-    "printedPage": "21",
-    "section": [
-      "4. Left turn from a one-way street",
-      "middle of the street going in your vehicle’s direction."
-    ],
-    "highlight": "reduce the risk of collision, end the turn in the left lane closest to the",
-    "highlightEnd": "middle of the street going in your vehicle’s direction."
   },
   "ca-235": {
     "page": 27,
@@ -2691,16 +2375,6 @@ window.DMV_HANDBOOK_MAP = {
     ],
     "highlight": "Shift to low gear before going down a steep hill."
   },
-  "ca-251": {
-    "page": 70,
-    "printedPage": "64",
-    "section": [
-      "Fog or Heavy Smoke",
-      "Increase your following distance."
-    ],
-    "highlight": "Make sure you can stop within the space you can see ahead.",
-    "highlightEnd": "Increase your following distance."
-  },
   "ca-252": {
     "page": 66,
     "printedPage": "60",
@@ -2836,15 +2510,6 @@ window.DMV_HANDBOOK_MAP = {
     ],
     "highlight": "You may turn right at a red light after a complete stop unless there is a NO TURN ON RED sign. Follow the same steps listed above for right turns."
   },
-  "ca-266": {
-    "page": 19,
-    "printedPage": "13",
-    "section": [
-      "Double Solid Yellow Lines",
-      "Turning left across a single set of double yellow lines to enter or exit a driveway or private road or make a U-turn."
-    ],
-    "highlight": "Turning left across a single set of double yellow lines to enter or exit a driveway or private road or make a U-turn."
-  },
   "ca-267": {
     "page": 16,
     "printedPage": "10",
@@ -2917,15 +2582,6 @@ window.DMV_HANDBOOK_MAP = {
       "Do not go under lowering gates or around lowered gates. If the gates are lowered and you do not see a train approaching, call the posted railroad emergency toll-free number or 911."
     ],
     "highlight": "Do not go under lowering gates or around lowered gates. If the gates are lowered and you do not see a train approaching, call the posted railroad emergency toll-free number or 911."
-  },
-  "ca-274": {
-    "page": 17,
-    "printedPage": "11",
-    "section": [
-      "Using Your Headlights",
-      "When it is too dark to see from 1,000 feet away."
-    ],
-    "highlight": "When it is too dark to see from 1,000 feet away."
   },
   "ca-275": {
     "page": 21,
