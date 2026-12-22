@@ -823,9 +823,10 @@
   function startExam(overrideOptions) {
     const examType = (overrideOptions && overrideOptions.examType) || getSelectedExamType();
     const deliveryMode = (overrideOptions && overrideOptions.deliveryMode) || getSelectedDeliveryMode();
+    const selectedTopicOption = els.selectTopic.selectedOptions[0];
     const topicFilter = (overrideOptions && overrideOptions.topicFilter !== undefined)
       ? overrideOptions.topicFilter
-      : els.selectTopic.value;
+      : (selectedTopicOption && selectedTopicOption.dataset.href ? "all" : els.selectTopic.value);
 
     const built = buildExamQuestions(examType, topicFilter);
     if (!built.items.length) {
@@ -1786,15 +1787,24 @@
       switchView("home", { historyMode: "none" });
     });
 
-    // Opening a study aid must leave the selected practice section intact.
+    // Opening a study aid navigates in the same tab (avoids popup blockers)
+    // and keeps the selected practice section intact when returning.
     let practiceTopic = els.selectTopic.value;
     els.selectTopic.addEventListener("change", () => {
-      const href = els.selectTopic.selectedOptions[0].dataset.href;
+      const selected = els.selectTopic.selectedOptions[0];
+      const href = selected ? selected.dataset.href : "";
       if (href) {
         els.selectTopic.value = practiceTopic;
-        window.open(href, "_blank", "noopener,noreferrer");
+        window.location.assign(href);
       } else {
         practiceTopic = els.selectTopic.value;
+      }
+    });
+
+    window.addEventListener("pageshow", () => {
+      const selected = els.selectTopic.selectedOptions[0];
+      if (selected && selected.dataset.href) {
+        els.selectTopic.value = practiceTopic;
       }
     });
 
