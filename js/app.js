@@ -711,7 +711,7 @@
     } else {
       historyBaseCursor = session.viewCursor;
       historyMaxCursor = session.viewCursor;
-      renderKioskQuestion({ restoring: true });
+      renderKioskQuestion();
     }
 
     const qPosOpt = (targetView === "kiosk" && allowsQuestionNav(session)) ? { qPos: session.viewCursor } : {};
@@ -978,9 +978,8 @@
     }
   }
 
-  function renderKioskQuestion(opts) {
+  function renderKioskQuestion() {
     ensureSessionNavState(session);
-    const restoring = Boolean(opts && opts.restoring);
     const item = getCurrentKioskItem();
     if (!item) {
       finishExam();
@@ -990,13 +989,9 @@
     const atFrontier = isAtFrontier();
     const alreadyAnswered = item.userChoice !== null;
 
-    if (!restoring && !alreadyAnswered) {
-      session.selectedChoice = typeof item.draftChoice === "number" ? item.draftChoice : null;
-      session.confirmedCurrent = false;
-    } else if (alreadyAnswered) {
-      session.selectedChoice = item.userChoice;
-      session.confirmedCurrent = true;
-    }
+    // A restored session can still hold the previous question's selection.
+    session.selectedChoice = alreadyAnswered ? item.userChoice : (item.draftChoice ?? null);
+    session.confirmedCurrent = alreadyAnswered;
 
     const answeredSoFar = session.correctCount + session.wrongCount;
     const displayNum = Math.min(session.totalCount, session.viewCursor + 1);
@@ -1204,7 +1199,7 @@
     if (historyMode !== "none") {
       syncHistoryForView("kiosk", historyMode, { qPos: clamped });
     }
-    renderKioskQuestion({ restoring: true });
+    renderKioskQuestion();
     window.scrollTo({ top: 0, behavior: "instant" });
   }
 
@@ -1226,7 +1221,8 @@
       window.history.back();
     } else {
       const nextCursor = session.viewCursor - 1;
-      historyBaseCursor = Math.min(historyBaseCursor, nextCursor);
+      historyBaseCursor = nextCursor;
+      historyMaxCursor = nextCursor;
       goToVisitedCursor(nextCursor, { historyMode: "replace" });
     }
   }
@@ -1250,7 +1246,8 @@
       if (canUseHistoryForward) {
         window.history.forward();
       } else {
-        goToVisitedCursor(session.viewCursor + 1, { historyMode: "replace" });
+        historyMaxCursor = session.viewCursor + 1;
+        goToVisitedCursor(historyMaxCursor, { historyMode: "push" });
       }
       return;
     }
@@ -1900,6 +1897,8 @@
         const qid = els.btnSeeHandbookKiosk.dataset.questionId;
         if (qid && window.DMVHandbookViewer) {
           window.DMVHandbookViewer.openForQuestion(qid);
+          // The handbook's pushState replaces any forward question entries.
+          if (allowsQuestionNav(session)) historyMaxCursor = session.viewCursor;
         }
       });
     }
