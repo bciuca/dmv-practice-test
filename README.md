@@ -40,5 +40,6 @@ See [LICENSE](LICENSE) and [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) fo
 - **Sample questions** draw on California DMV sample tests. See the [DMV website's ownership terms](https://www.dmv.ca.gov/portal/conditions-of-use/) and [third-party notices](THIRD_PARTY_LICENSES.md).
 - **Mozilla PDF.js 6.5.438** (`assets/pdfjs/`): Copyright 2024 Mozilla Foundation, licensed under [Apache-2.0](assets/pdfjs/LICENSE). The bundled image and color components have separate notices.
 - **Traffic Sign SVGs** (`assets/signs/`): U.S. FHWA / MUTCD public-domain designs.
+- **Numbers to Memorize**: This was inspired from [South Bay Driving School's](https://southbaydriving.com/informations/numbers-to-memorize/) page. I updated the information to be to up to date with the current handbook as of December 2026.
 
 See [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md) for the complete file-by-file breakdown.
